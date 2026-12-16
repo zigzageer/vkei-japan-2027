@@ -64,9 +64,9 @@ PROMOTER_HOSTS = {
 
 FAVICON_HREF = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
-    "%3Crect width='32' height='32' rx='4' fill='%23F9F8F4'/%3E"
-    "%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23B8292F' stroke-width='2.5'/%3E"
-    "%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23B8292F'/%3E"
+    "%3Crect width='32' height='32' rx='4' fill='%23F2ECE1'/%3E"
+    "%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23C41E28' stroke-width='2.5'/%3E"
+    "%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23C41E28'/%3E"
     "%3C/svg%3E"
 )
 
@@ -271,7 +271,7 @@ def artist_for(artists, band):
     return artists.get(str(band or "").strip().lower())
 
 
-def badge_html(artists, band, size):
+def badge_html(artists, band, size, overlay_html=""):
     art = artist_for(artists, band) or {}
     img = str(art.get("image") or "")
     if img.startswith("assets/artists/"):
@@ -280,11 +280,12 @@ def badge_html(artists, band, size):
         )
     else:
         inner = emblem_svg.render_crest_svg(art, size)
-    return f'<span class="artist-badge" style="width:{size}px;height:{size}px">{inner}</span>'
+    return f'<span class="artist-badge" style="width:{size}px;height:{size}px">{inner}{overlay_html}</span>'
 
 
-def render_guide_date_header(date_str, dow, hol, hol_lbl):
+def render_guide_date_header(date_str, dow, hol, hol_lbl, show_count):
     parts = str(date_str or "").split("-")
+    year_str = parts[0] if len(parts) == 3 else "2027"
     day_num = parts[2] if len(parts) == 3 else str(date_str or "")
     try:
         m_idx = int(parts[1]) - 1 if len(parts) == 3 else -1
@@ -292,131 +293,142 @@ def render_guide_date_header(date_str, dow, hol, hol_lbl):
         m_idx = -1
     mon = MONTHS_SHORT[m_idx] if 0 <= m_idx < 12 else ""
     d_upper = str(dow or "").upper()
-    mon_dow = mon + (f" · {d_upper}" if d_upper else "")
+    mon_dow = f"{mon} {year_str}" + (f" · {d_upper}" if d_upper else "")
     kanji = dow_kanji(dow)
 
     hdr_cls = "date-hdr is-holiday" if hol else "date-hdr"
     kanji_cls = "date-kanji is-holiday" if hol else "date-kanji"
     kanji_html = f'<span class="{kanji_cls}">{esc(kanji)}</span>' if kanji else ""
     note_html = f'<span class="hdr-note">{esc(hol_lbl)}</span>' if hol_lbl else ""
+    count_lbl = f"{show_count:02d} SHOW" + ("" if show_count == 1 else "S")
 
     return (
         f'<div class="{hdr_cls}">'
         f'<span class="hdr-left">'
         f'<span class="date-num">{esc(day_num)}</span>'
+        f'<span class="date-stack">'
         f'<span class="date-mon-dow">{esc(mon_dow)}</span>'
+        f"{note_html}"
+        f"</span>"
         f"{kanji_html}"
         f"</span>"
-        f"{note_html}"
+        f'<span class="date-count">{esc(count_lbl)}</span>'
         f"</div>"
     )
 
 
 def render_guide_rows(concerts_slice, venue_by_id, artists):
-    parts = []
-    current_date = None
+    groups = []
+    group_map = {}
     for c in concerts_slice:
         d = str(c.get("date") or "")
-        if d != current_date:
-            if current_date is not None:
-                parts.append("</div>")
-            current_date = d
-            hol = is_holiday(c)
-            hol_lbl = holiday_label(c)
-            parts.append('<div class="date-group">')
-            parts.append(render_guide_date_header(d, c.get("dow"), hol, hol_lbl))
+        if d not in group_map:
+            group_map[d] = []
+            groups.append((d, group_map[d]))
+        group_map[d].append(c)
 
-        v = venue_by_id.get(c.get("venue_id"), {})
-        art = artist_for(artists, c.get("band")) or {}
-        start = str(c.get("start") or "").strip()
-        open_t = str(c.get("open") or "").strip()
-        start_disp = "TBA" if (not start or start.lower() == "tba") else start
-        open_html = (
-            f'<span class="t-open">op {esc(open_t)}</span>'
-            if open_t and open_t.lower() != "tba"
-            else ""
-        )
+    parts = []
+    for d, items in groups:
+        first_c = items[0]
+        hol = is_holiday(first_c)
+        hol_lbl = holiday_label(first_c)
+        parts.append('<div class="date-group">')
+        parts.append(render_guide_date_header(d, first_c.get("dow"), hol, hol_lbl, len(items)))
+        parts.append('<div class="date-grid">')
 
-        band = str(c.get("band") or "")
-        band_jp = str(c.get("band_jp") or "")
-        band_jp_html = (
-            f' <span class="band-jp">{esc(band_jp)}</span>'
-            if band_jp and band_jp != band
-            else ""
-        )
-        fest_html = '<span class="fest-stamp">FEST</span>' if art.get("kind") == "event" else ""
-        title = str(c.get("title") or "").strip()
-        title_html = f'<div class="g-title">{esc(title)}</div>' if title else ""
-
-        v_name = v.get("name") or "Venue TBA"
-        v_area = v.get("area") or ""
-        v_city = v.get("city") or ""
-        v_pref = v.get("prefecture") or ""
-        loc = ", ".join(
-            p for p in [
-                v_area if v_area != v_city else "",
-                v_city,
-                v_pref if v_pref != v_city else "",
-            ] if p
-        )
-        v_station = v.get("station") or ""
-        notes = str(c.get("notes") or "").strip()
-        price = str(c.get("price") or "").strip()
-        status = str(c.get("status") or "").strip()
-        is_sold_out = bool(c.get("sold_out") or "sold out" in status.lower())
-
-        badges = []
-        if is_overseas(c):
-            badges.append('<span class="tag tag-accent">Overseas OK</span>')
-        if c.get("fc_only"):
-            badges.append('<span class="tag">FC Only</span>')
-        if is_sold_out:
-            badges.append('<span class="tag">Sold Out</span>')
-        elif status and status.lower() not in ("confirmed", "on sale", "available"):
-            badges.append(f'<span class="tag">{esc(status)}</span>')
-
-        links = get_ticket_links(c)
-        links_html = ""
-        if links:
-            link_items = []
-            for lbl, u in links:
-                ov_cls = (
-                    "tkt-a is-accent"
-                    if ("eplus.tickets" in u.lower() or "overseas" in lbl.lower())
-                    else "tkt-a"
-                )
-                link_items.append(
-                    f'<a class="{ov_cls}" href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(lbl)}</a>'
-                )
-            links_html = '<div class="g-links">' + "".join(link_items) + "</div>"
-
-        parts.append(
-            '<article class="g-row">'
-            f'<div class="g-time"><span class="t-start">{esc(start_disp)}</span>{open_html}</div>'
-            + badge_html(artists, band, 36)
-            + '<div class="g-body">'
-            f'<div class="g-band">{esc(band)}{band_jp_html}{fest_html}</div>'
-            f"{title_html}"
-            f'<div class="g-venue"><strong>{esc(v_name)}</strong>'
-            + (f" · {esc(loc)}" if loc else "")
-            + (f'<div class="g-station">{esc(v_station)}</div>' if v_station else "")
-            + "</div>"
-            + (f'<div class="g-notes">{esc(notes)}</div>' if notes else "")
-            + (
-                '<div class="g-meta">'
-                + (f'<span class="g-price">{esc(price)}</span>' if price else "")
-                + "".join(badges)
-                + "</div>"
-                if (price or badges)
+        for c in items:
+            v = venue_by_id.get(c.get("venue_id"), {})
+            art = artist_for(artists, c.get("band")) or {}
+            start = str(c.get("start") or "").strip()
+            open_t = str(c.get("open") or "").strip()
+            start_disp = "TBA" if (not start or start.lower() == "tba") else start
+            open_html = (
+                f'<span class="t-open">op {esc(open_t)}</span>'
+                if open_t and open_t.lower() != "tba"
                 else ""
             )
-            + links_html
-            + "</div>"
-            "</article>"
-        )
 
-    if current_date is not None:
-        parts.append("</div>")
+            is_event = art.get("kind") == "event"
+            is_ov = is_overseas(c)
+            overlay = ""
+            if is_event:
+                overlay += '<span class="sleeve-stamp sleeve-stamp-fest">FEST</span>'
+            if is_ov:
+                ov_cls = "sleeve-stamp sleeve-stamp-overseas sleeve-stamp-bottom" if is_event else "sleeve-stamp sleeve-stamp-overseas"
+                overlay += f'<span class="{ov_cls}">OVERSEAS</span>'
+
+            band = str(c.get("band") or "")
+            band_jp = str(c.get("band_jp") or "")
+            band_jp_html = (
+                f' <span class="band-jp">{esc(band_jp)}</span>'
+                if band_jp and band_jp != band
+                else ""
+            )
+            title = str(c.get("title") or "").strip()
+            title_html = f'<div class="g-title">{esc(title)}</div>' if title else ""
+
+            v_name = v.get("name") or "Venue TBA"
+            v_city = v.get("city") or v.get("prefecture") or "Japan"
+            v_station = v.get("station") or ""
+            notes = str(c.get("notes") or "").strip()
+            price = str(c.get("price") or "").strip()
+            status = str(c.get("status") or "").strip()
+            is_sold_out = bool(c.get("sold_out") or "sold out" in status.lower())
+
+            badges = []
+            if c.get("fc_only"):
+                badges.append('<span class="tag">FC Only</span>')
+            if is_sold_out:
+                badges.append('<span class="tag tag-soldout">Sold Out</span>')
+            elif status and status.lower() not in ("confirmed", "on sale", "available"):
+                badges.append(f'<span class="tag">{esc(status)}</span>')
+
+            links = get_ticket_links(c)
+            links_html = ""
+            if links:
+                link_items = []
+                for lbl, u in links:
+                    ov_cls = (
+                        "tkt-a is-accent"
+                        if ("eplus.tickets" in u.lower() or "overseas" in lbl.lower())
+                        else "tkt-a"
+                    )
+                    link_items.append(
+                        f'<a class="{ov_cls}" href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(lbl)}</a>'
+                    )
+                links_html = '<div class="g-links">' + "".join(link_items) + "</div>"
+
+            price_html = (
+                f'<span class="g-price">{esc(price)}</span>'
+                if price
+                else '<span class="g-price is-tba">Price TBA</span>'
+            )
+
+            parts.append(
+                '<div class="g-col">'
+                '<article class="g-row">'
+                '<div class="g-main">'
+                + badge_html(artists, band, 56, overlay)
+                + '<div class="g-body">'
+                f'<div class="g-top"><span class="t-start">{esc(start_disp)}</span>{open_html}<span class="city-stamp">{esc(v_city.upper())}</span></div>'
+                f'<div class="g-band">{esc(band)}{band_jp_html}</div>'
+                f"{title_html}"
+                f'<div class="g-venue"><strong>{esc(v_name)}</strong>'
+                + (f' · <span class="g-station">{esc(v_station)}</span>' if v_station else "")
+                + "</div>"
+                + (f'<div class="g-notes">{esc(notes)}</div>' if notes else "")
+                + (f'<div class="g-tags">{"".join(badges)}</div>' if badges else "")
+                + "</div>"
+                + "</div>"
+                + '<div class="g-footer">'
+                + price_html
+                + links_html
+                + "</div>"
+                "</article>"
+                "</div>"
+            )
+
+        parts.append("</div></div>")
     return "\n".join(parts)
 
 
@@ -462,7 +474,7 @@ def build_guide_html(venues, concerts, tbd_tours, artists):
         jp = f" ({t['band_jp']})" if t.get("band_jp") and t.get("band_jp") != t.get("band") else ""
         tbd_parts.append(
             '<article class="tbd-item">'
-            + badge_html(artists, t.get("band"), 36)
+            + badge_html(artists, t.get("band"), 48)
             + '<div class="tbd-body">'
             f'<div class="tbd-head">{esc(t.get("band"))}{esc(jp)}'
             + (f' — {esc(t.get("title"))}' if t.get("title") else "")
@@ -477,17 +489,19 @@ def build_guide_html(venues, concerts, tbd_tours, artists):
 
     guide_css = """
 :root {
-  --bg: #F9F8F4;
-  --surface: #FFFFFF;
-  --surface-alt: #F1EEE8;
-  --hairline: #E2DDD3;
-  --hairline-strong: #C9C1B4;
-  --ink: #181716;
-  --secondary: #57534E;
-  --muted: #736E67;
-  --accent: #B8292F;
-  --accent-bg: #FDF2F2;
-  --accent-ink: #991F24;
+  --bg: #F2ECE1;
+  --surface: #FBF9F5;
+  --surface-alt: #E8E0D1;
+  --hairline: #CEC5B6;
+  --hairline-strong: #9C9180;
+  --ink: #141312;
+  --secondary: #4E4942;
+  --muted: #6F695F;
+  --accent: #C41E28;
+  --accent-bg: #F9E6E7;
+  --accent-ink: #A51720;
+  --indigo: #223247;
+  --indigo-bg: #E7ECF2;
   --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
   --font-serif: "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", Georgia, serif;
 }
@@ -495,20 +509,17 @@ def build_guide_html(venues, concerts, tbd_tours, artists):
 body {
   margin: 0;
   background-color: var(--bg);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 14px;
-  line-height: 1.45;
+  font-size: 13px;
+  line-height: 1.42;
   font-variant-numeric: tabular-nums;
 }
 a { color: var(--accent-ink); text-decoration: none; }
 a:hover { text-decoration: underline; }
-.wrap { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 14px; }
-.topbar {
-  background-color: var(--bg);
-  padding-top: 12px;
-}
+.wrap { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 14px; }
+.topbar { background-color: var(--bg); padding-top: 12px; }
 .masthead-brand {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -519,16 +530,17 @@ a:hover { text-decoration: underline; }
 }
 .brand-seal {
   display: inline-block;
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
   margin-right: 8px;
   line-height: 0;
   -ms-flex-negative: 0;
   flex-shrink: 0;
 }
+.brand-seal svg { display: block; width: 22px; height: 22px; }
 .top-title {
   font-family: var(--font-serif);
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.04em;
   margin: 0;
@@ -538,7 +550,7 @@ a:hover { text-decoration: underline; }
   display: inline-block;
   font-family: var(--font-serif);
   font-size: 10px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent-ink);
   border: 1px solid var(--hairline-strong);
   border-radius: 2px;
@@ -551,17 +563,17 @@ a:hover { text-decoration: underline; }
 .top-nav a {
   display: inline-block;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 3px 8px;
   margin-right: 6px;
   margin-bottom: 4px;
   border: 1px solid var(--hairline-strong);
-  border-radius: 3px;
+  border-radius: 2px;
   background-color: var(--surface);
   color: var(--ink);
 }
 .double-rule {
-  height: 5px;
+  height: 4px;
   border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--hairline-strong);
 }
@@ -572,9 +584,9 @@ h2 {
   letter-spacing: 0.04em;
   border-bottom: 2px solid var(--ink);
   padding-bottom: 5px;
-  margin: 24px 0 10px;
+  margin: 24px 0 12px;
 }
-.date-group { margin-bottom: 8px; }
+.date-group { margin-bottom: 14px; }
 .date-hdr {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -588,7 +600,7 @@ h2 {
   background-color: var(--surface-alt);
   border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--hairline-strong);
-  padding: 4px 8px;
+  padding: 6px 10px;
 }
 .date-hdr.is-holiday {
   background-color: var(--accent-bg);
@@ -599,130 +611,211 @@ h2 {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: baseline;
-  -ms-flex-align: baseline;
-  align-items: baseline;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
 }
 .date-num {
   font-family: var(--font-serif);
-  font-size: 16px;
+  font-size: 36px;
   font-weight: 700;
-  margin-right: 7px;
-  line-height: 1;
+  margin-right: 10px;
+  line-height: 0.9;
 }
+.date-stack { display: block; }
 .date-mon-dow {
+  display: block;
   font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+.hdr-note {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent-ink);
 }
 .date-kanji {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
-  padding: 0 4px;
-  margin-left: 6px;
-  border: 1px solid var(--hairline-strong);
+  width: 22px;
+  height: 22px;
+  line-height: 20px;
+  text-align: center;
+  margin-left: 9px;
+  border: 1px solid var(--ink);
   border-radius: 2px;
   background-color: var(--surface);
   color: var(--ink);
-  line-height: 1.4;
 }
 .date-kanji.is-holiday {
   background-color: var(--accent);
   border-color: var(--accent);
   color: #FFFFFF;
 }
-.hdr-note { font-size: 10px; font-weight: 600; color: var(--accent-ink); }
+.date-count {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+.date-grid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  margin: 8px -6px 0;
+}
+.g-col { width: 100%; padding: 0 6px 10px; display: -webkit-box; display: -ms-flexbox; display: flex; }
 .g-row {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  overflow: hidden;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.g-main {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: start;
   -ms-flex-align: start;
   align-items: flex-start;
-  padding: 9px 4px;
-  border-bottom: 1px solid var(--hairline);
-  page-break-inside: avoid;
-  break-inside: avoid;
 }
-.g-time { width: 54px; -ms-flex-negative: 0; flex-shrink: 0; padding-right: 8px; }
-.t-start { display: block; font-size: 13px; font-weight: 700; }
-.t-open { display: block; font-size: 10px; color: var(--muted); }
-.g-body { -webkit-box-flex: 1; -ms-flex: 1 1 auto; flex: 1 1 auto; min-width: 0; }
-.g-band { font-size: 14px; font-weight: 700; }
-.band-jp { font-size: 11px; font-weight: 500; color: var(--secondary); }
-.fest-stamp {
-  display: inline-block;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 1px 4px;
-  margin-left: 6px;
-  border: 1px solid var(--accent);
-  color: var(--accent-ink);
-  background-color: var(--accent-bg);
-  border-radius: 2px;
-  line-height: 1.2;
-  vertical-align: 1px;
-}
-.g-title { font-size: 12px; color: var(--secondary); margin-top: 1px; }
-.g-venue { font-size: 12px; margin-top: 2px; }
-.g-station { font-size: 11px; color: var(--muted); }
-.g-notes { font-size: 11px; color: var(--secondary); margin-top: 2px; }
-.g-meta { margin-top: 3px; font-size: 11px; }
-.g-price { color: var(--secondary); margin-right: 6px; }
-.tag {
-  display: inline-block;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 1px 5px;
-  border: 1px solid var(--hairline-strong);
-  border-radius: 2px;
-  margin-right: 4px;
-}
-.tag-accent { border-color: var(--accent); color: var(--accent-ink); background-color: var(--accent-bg); }
-.g-links { margin-top: 4px; }
-.tkt-a {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 600;
-  padding: 2px 6px;
-  margin-right: 5px;
-  margin-bottom: 3px;
-  border: 1px solid var(--hairline-strong);
-  border-radius: 2px;
-  background-color: var(--surface);
-  color: var(--ink);
-}
-.tkt-a.is-accent { border-color: var(--accent); background-color: var(--accent-bg); color: var(--accent-ink); }
-.tbd-item, .v-item {
-  padding: 8px 4px;
-  border-bottom: 1px solid var(--hairline);
-  page-break-inside: avoid;
-  break-inside: avoid;
-}
-.tbd-item { display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-align: start; -ms-flex-align: start; align-items: flex-start; }
-.tbd-body { -webkit-box-flex: 1; -ms-flex: 1 1 auto; flex: 1 1 auto; min-width: 0; }
 .artist-badge {
+  position: relative;
   display: block;
-  padding: 1px;
   overflow: hidden;
-  border: 1px solid var(--hairline-strong);
-  box-shadow: inset 0 0 0 1px var(--hairline);
+  border: 1px solid var(--hairline);
   border-radius: 2px;
-  background-color: var(--surface);
-  margin-right: 9px;
+  background-color: var(--ink);
+  margin: 8px 0 8px 8px;
   -ms-flex-negative: 0;
   flex-shrink: 0;
   line-height: 0;
 }
 .artist-thumb, .artist-crest { display: block; width: 100%; height: 100%; border: 0; -o-object-fit: cover; object-fit: cover; }
-.tbd-head, .v-name { font-size: 13px; font-weight: 700; }
+.sleeve-stamp {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 1px 3px;
+  border-radius: 2px;
+  line-height: 1.1;
+}
+.sleeve-stamp-fest { background-color: #141312; color: #FBF9F5; }
+.sleeve-stamp-overseas { background-color: var(--accent); color: #FFFFFF; }
+.sleeve-stamp-bottom { top: auto; bottom: 2px; }
+.g-body { -webkit-box-flex: 1; -ms-flex: 1 1 auto; flex: 1 1 auto; min-width: 0; padding: 7px 9px; word-wrap: break-word; }
+.g-top { margin-bottom: 2px; }
+.t-start { font-size: 12px; font-weight: 800; margin-right: 5px; }
+.t-open { font-size: 10px; color: var(--muted); margin-right: 6px; }
+.city-stamp {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 1px 4px;
+  border: 1px solid var(--indigo);
+  color: var(--indigo);
+  background-color: var(--indigo-bg);
+  border-radius: 2px;
+  line-height: 1.15;
+}
+.g-band { font-size: 15px; font-weight: 800; line-height: 1.25; }
+.band-jp { font-size: 11px; font-weight: 500; color: var(--muted); }
+.g-title { font-size: 11px; color: var(--secondary); margin-top: 2px; }
+.g-venue { font-size: 11px; margin-top: 3px; }
+.g-station { color: var(--indigo); font-weight: 600; }
+.g-notes { font-size: 11px; color: var(--secondary); margin-top: 3px; }
+.g-tags { margin-top: 3px; }
+.tag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 1px 5px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 2px;
+  margin-right: 4px;
+}
+.tag-soldout { border-color: var(--accent); color: var(--accent-ink); text-decoration: line-through; }
+.g-footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding: 5px 9px;
+  border-top: 1px dashed var(--hairline-strong);
+}
+.g-price { font-size: 11px; font-weight: 700; color: var(--ink); margin-right: 8px; }
+.g-price.is-tba { color: var(--muted); font-weight: 600; }
+.g-links { margin-left: auto; }
+.tkt-a {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  margin-left: 4px;
+  margin-bottom: 1px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background-color: transparent;
+  color: var(--ink);
+}
+.tkt-a.is-accent { border-color: var(--accent); background-color: var(--accent); color: #FFFFFF; }
+.tbd-item, .v-item {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--hairline);
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.tbd-item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  margin-bottom: 8px;
+  border-radius: 3px;
+}
+.tbd-item .artist-badge { margin-right: 10px; }
+.tbd-body { -webkit-box-flex: 1; -ms-flex: 1 1 auto; flex: 1 1 auto; min-width: 0; padding: 8px 10px 8px 0; }
+.tbd-head, .v-name { font-size: 13px; font-weight: 800; }
 .v-loc { font-weight: 500; color: var(--secondary); }
-.tbd-win { font-size: 11px; font-weight: 600; color: var(--accent-ink); }
+.tbd-win { font-size: 11px; font-weight: 700; color: var(--accent-ink); }
 .tbd-notes, .v-meta { font-size: 11px; color: var(--secondary); }
 .tbd-url, .v-links { font-size: 11px; margin-top: 2px; word-break: break-all; }
 .reg-head {
@@ -734,12 +827,15 @@ h2 {
   padding-bottom: 3px;
 }
 footer { margin: 24px 0 30px; font-size: 11px; color: var(--muted); border-top: 2px solid var(--ink); padding-top: 10px; }
+@media (min-width: 760px) {
+  .g-col { width: 50%; }
+}
 @media print {
-  body { background-color: #FFFFFF; background-image: none; color: #000000; font-size: 9.5pt; }
+  body { background-color: #FFFFFF; background-image: none; color: #000000; font-size: 9pt; }
   .no-print { display: none !important; }
   .wrap { max-width: none; padding: 0; }
   .date-hdr { background-color: #EFEFEF !important; color: #000000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .date-hdr.is-holiday { border-top: 1.5pt solid #B8292F; color: #B8292F !important; }
+  .date-hdr.is-holiday { border-top: 1.5pt solid #C41E28; color: #C41E28 !important; }
   a { color: #000000; text-decoration: underline; }
 }
 """.strip()

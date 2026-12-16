@@ -42,6 +42,37 @@
     '2027-05-05': 'Children’s Day · GW'
   };
 
+  var SPRING_HIGHLIGHTS = [
+    {
+      title: 'KUROYUME Zepp Tour',
+      band: 'Kuroyume',
+      query: 'Kuroyume',
+      dateLabel: 'MAR 05–13',
+      cityLabel: 'Nagoya · Tokyo'
+    },
+    {
+      title: 'SONOSEKAI 2027',
+      band: 'Arlequin / Plastic Tree / lynch. / DEZERT / Royz / Amai Bouryoku',
+      query: 'SONOSEKAI',
+      dateLabel: 'MAR 13',
+      cityLabel: 'EX THEATER · Tokyo'
+    },
+    {
+      title: 'OSAKA MUSE 40th',
+      band: "SHAZNA / PENICILLIN / Plastic Tree / FANTASTIC◇CIRCUS / wyse / D'espairsRay",
+      query: 'OSAKA MUSE 40th',
+      dateLabel: 'MAR 21–22',
+      cityLabel: 'SGC Ariake · Tokyo'
+    },
+    {
+      title: 'DAMNED LIQUIDROOM',
+      band: 'DAMNED',
+      query: 'DAMNED',
+      dateLabel: 'MAR 30',
+      cityLabel: 'LIQUIDROOM · Tokyo'
+    }
+  ];
+
   var CITY_BOUNDS = {
     Tokyo: [35.6812, 139.735, 12],
     Osaka: [34.675, 135.502, 13],
@@ -85,6 +116,7 @@
 
   var state = {
     view: 'shows',
+    layoutMode: 'gallery',
     dateTab: 'all',
     q: '',
     region: '',
@@ -95,6 +127,7 @@
     showAll: false,
     filtersOpen: false,
     savedIds: [],
+    expandedNotes: {},
     mapCity: 'all',
     tileSource: 'osm',
     selectedVenueId: ''
@@ -110,6 +143,8 @@
   var elViewMap = document.getElementById('view-map');
   var elSavedCount = document.getElementById('saved-count');
   var elSearchInput = document.getElementById('search-input');
+  var elBtnModeGallery = document.getElementById('btn-mode-gallery');
+  var elBtnModeList = document.getElementById('btn-mode-list');
   var elBtnFilters = document.getElementById('btn-filters');
   var elFilterBadge = document.getElementById('filter-badge');
   var elFiltersDrawer = document.getElementById('filters-drawer');
@@ -122,6 +157,7 @@
   var elSavedBarText = document.getElementById('saved-bar-text');
   var elBtnCopyShare = document.getElementById('btn-copy-share');
   var elBtnClearSaved = document.getElementById('btn-clear-saved');
+  var elHighlightsStrip = document.getElementById('highlights-strip');
   var elResultsSummary = document.getElementById('results-summary');
   var elVenueChip = document.getElementById('venue-chip');
   var elVenueChipText = document.getElementById('venue-chip-text');
@@ -165,6 +201,10 @@
 
   function lowerStr(s) {
     return String(s || '').toLowerCase();
+  }
+
+  function pad2(n) {
+    return n < 10 ? '0' + String(n) : String(n);
   }
 
   function escHtml(s) {
@@ -244,14 +284,14 @@
     }, 2400);
   }
 
-  // Artist badges & Swiss-Japanese kamon emblems (via VKEI_EMBLEMS)
+  // Artist badges & full-bleed risograph concert posters (via VKEI_EMBLEMS)
   var FALLBACK_PALETTE = [
-    ['#1A1918', '#F5F2EB', '#B8292F'],
-    ['#1F2D3D', '#F5F2EB', '#D9A441'],
-    ['#442329', '#F5F2EB', '#E0565B'],
+    ['#1A1918', '#F5F2EB', '#C41E28'],
+    ['#223247', '#F5F2EB', '#D9A441'],
+    ['#442329', '#F5F2EB', '#E83B42'],
     ['#29342B', '#F5F2EB', '#C9B36B'],
     ['#6B4C26', '#FBF6EA', '#1A1918'],
-    ['#B8292F', '#FBF6EA', '#1A1918']
+    ['#C41E28', '#FBF6EA', '#1A1918']
   ];
   var FALLBACK_SHAPES = ['eclipse', 'rings', 'diamond', 'hanko', 'slash', 'crescent', 'ripple', 'grid', 'sunburst', 'tanzaku'];
 
@@ -301,13 +341,12 @@
     }
     var lbl = escHtml(art.mono || art.abbr || '?');
     return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + size + '" height="' + size + '" viewBox="0 0 64 64" aria-hidden="true">' +
-      '<rect width="64" height="64" fill="' + escHtml(art.bg || '#1A1918') + '"/>' +
-      '<text x="32" y="39" text-anchor="middle" font-size="20" font-weight="700" fill="' + escHtml(art.fg || '#F5F2EB') + '">' + lbl + '</text></svg>';
+      '<rect width="64" height="64" fill="' + escHtml(art.bg || '#141312') + '"/>' +
+      '<text x="32" y="39" text-anchor="middle" font-size="20" font-weight="700" fill="' + escHtml(art.fg || '#FBF9F5') + '">' + lbl + '</text></svg>';
   }
 
-  function artistBadgeHtml(band, size, extraCls) {
+  function artistBadgeHtml(band, size, containerCls, overlayHtml) {
     var art = artistFor(band);
-    var cls = 'artist-badge' + (extraCls ? ' ' + extraCls : '');
     var inner;
     var img = art && art.image ? String(art.image) : '';
     if (img && img.indexOf('assets/artists/') === 0) {
@@ -315,22 +354,25 @@
     } else {
       inner = crestSvg(band, size);
     }
-    return '<span class="' + cls + '" data-badge-band="' + escHtml(band) + '" data-badge-size="' + size + '">' + inner + '</span>';
+    return '<span class="' + containerCls + '">' +
+      '<span class="artist-slot" data-badge-band="' + escHtml(band) + '" data-badge-size="' + size + '">' + inner + '</span>' +
+      (overlayHtml || '') +
+      '</span>';
   }
 
   // Broken <img> never shows: swap in VKEI_EMBLEMS.renderCrestSvg (error events do not bubble, so capture)
   function onBadgeImgError(e) {
     var t = e.target;
     if (!t || lowerStr(t.tagName) !== 'img' || !hasClass(t, 'artist-thumb')) return;
-    var badge = t.parentNode;
-    if (!badge || !badge.getAttribute) return;
-    var band = badge.getAttribute('data-badge-band') || '';
-    var size = parseInt(badge.getAttribute('data-badge-size'), 10) || 56;
+    var slot = t.parentNode;
+    if (!slot || !slot.getAttribute) return;
+    var band = slot.getAttribute('data-badge-band') || '';
+    var size = parseInt(slot.getAttribute('data-badge-size'), 10) || 96;
     var art = artistFor(band) || fallbackArtObj(band);
     if (window.VKEI_EMBLEMS && window.VKEI_EMBLEMS.renderCrestSvg) {
-      badge.innerHTML = window.VKEI_EMBLEMS.renderCrestSvg(art, size);
+      slot.innerHTML = window.VKEI_EMBLEMS.renderCrestSvg(art, size);
     } else {
-      badge.innerHTML = crestSvg(band, size);
+      slot.innerHTML = crestSvg(band, size);
     }
   }
 
@@ -346,7 +388,7 @@
     }
     var metaTheme = document.querySelector ? document.querySelector('meta[name="theme-color"]') : null;
     if (metaTheme) {
-      metaTheme.setAttribute('content', dark ? '#171614' : '#F9F8F4');
+      metaTheme.setAttribute('content', dark ? '#0D0C0B' : '#F2ECE1');
     }
   }
 
@@ -361,6 +403,36 @@
     syncThemeUi();
     if (mapInstance) {
       renderMapMarkers(true);
+    }
+  }
+
+  // Layout mode switcher (Gallery vs List)
+  function syncLayoutModeUi() {
+    var isList = state.layoutMode === 'list';
+    if (elBtnModeGallery) {
+      if (isList) {
+        removeClass(elBtnModeGallery, 'is-active');
+        elBtnModeGallery.setAttribute('aria-pressed', 'false');
+      } else {
+        addClass(elBtnModeGallery, 'is-active');
+        elBtnModeGallery.setAttribute('aria-pressed', 'true');
+      }
+    }
+    if (elBtnModeList) {
+      if (isList) {
+        addClass(elBtnModeList, 'is-active');
+        elBtnModeList.setAttribute('aria-pressed', 'true');
+      } else {
+        removeClass(elBtnModeList, 'is-active');
+        elBtnModeList.setAttribute('aria-pressed', 'false');
+      }
+    }
+    if (elScheduleList) {
+      if (isList) {
+        addClass(elScheduleList, 'is-list-mode');
+      } else {
+        removeClass(elScheduleList, 'is-list-mode');
+      }
     }
   }
 
@@ -830,11 +902,40 @@
     return out;
   }
 
-  // Rendering Shows
-  function renderTicketLinksHtml(c) {
+  // Featured Spring Highlights Strip (desktop >= 760px when viewing All & unfiltered)
+  function renderHighlightsStrip() {
+    if (!elHighlightsStrip) return;
+    if (state.dateTab !== 'all' || hasActiveFilters()) {
+      elHighlightsStrip.hidden = true;
+      elHighlightsStrip.innerHTML = '';
+      return;
+    }
+
+    var html = '<div class="highlights-head">Featured Spring Highlights</div><div class="highlights-grid">';
+    for (var k = 0; k < SPRING_HIGHLIGHTS.length; k++) {
+      var item = SPRING_HIGHLIGHTS[k];
+      html +=
+        '<div class="highlight-col">' +
+          '<button type="button" class="highlight-card" data-highlight-query="' + escHtml(item.query) + '">' +
+            artistBadgeHtml(item.band, 66, 'highlight-thumb', '') +
+            '<span class="highlight-meta">' +
+              '<span class="highlight-title">' + escHtml(item.title) + '</span>' +
+              '<span class="highlight-date">' + escHtml(item.dateLabel) + '</span>' +
+              '<span class="highlight-city">' + escHtml(item.cityLabel) + '</span>' +
+            '</span>' +
+          '</button>' +
+        '</div>';
+    }
+    html += '</div>';
+    elHighlightsStrip.innerHTML = html;
+    elHighlightsStrip.hidden = false;
+  }
+
+  // Rendering Ticket-Stub Cards
+  function renderTicketLinksHtml(c, clsName) {
     var links = getTicketLinks(c);
     if (links.length === 0) return '';
-    var html = '<div class="gig-links">';
+    var html = '<div class="' + (clsName || 'ticket-links') + '">';
     for (var k = 0; k < links.length; k++) {
       var lk = links[k];
       var isOv = lowerStr(lk.url).indexOf('eplus.tickets') !== -1 || lowerStr(lk.label).indexOf('overseas') !== -1;
@@ -844,7 +945,7 @@
     return html;
   }
 
-  function renderConcertRow(c) {
+  function renderConcertCard(c) {
     var v = getVenue(c.venue_id);
     var art = artistFor(c.band);
     var saved = isConcertSaved(c.id);
@@ -852,91 +953,124 @@
     var startStr = trimStr(c.start);
     var openStr = trimStr(c.open);
     var isTbaTime = !startStr || lowerStr(startStr) === 'tba';
-    var bandJp = (c.band_jp && c.band_jp !== c.band) ? '<span class="gig-band-jp">' + escHtml(c.band_jp) + '</span>' : '';
-    var festHtml = (art && art.kind === 'event') ? '<span class="fest-stamp" title="Multi-band bill / festival">FEST</span>' : '';
-    var titleHtml = c.title ? '<div class="gig-title">' + escHtml(c.title) + '</div>' : '';
+    var timeLabel = isTbaTime ? 'TBA' : startStr;
+
+    var isEvent = !!(art && art.kind === 'event');
+    var isOv = isOverseasConcert(c);
+    var stampHtml = '';
+    if (isEvent) {
+      stampHtml += '<span class="sleeve-stamp sleeve-stamp-fest">FEST</span>';
+    }
+    if (isOv) {
+      stampHtml += '<span class="sleeve-stamp sleeve-stamp-overseas' + (isEvent ? ' sleeve-stamp-bottom' : '') + '">OVERSEAS</span>';
+    }
+
+    var cityRaw = v ? (v.city || v.prefecture || '') : '';
+    var cityUpper = cityRaw ? cityRaw.toUpperCase() : 'JAPAN';
+    var cityStampHtml = '<span class="city-stamp">' + escHtml(cityUpper) + '</span>';
+
+    var bandJp = (c.band_jp && c.band_jp !== c.band) ? '<span class="ticket-band-jp">' + escHtml(c.band_jp) + '</span>' : '';
+    var titleHtml = c.title ? '<div class="ticket-title" title="' + escHtml(c.title) + '">' + escHtml(c.title) + '</div>' : '';
 
     var venueName = v ? v.name : 'Venue TBA';
-    var locParts = [];
-    if (v && v.area && v.area !== v.city) locParts.push(v.area);
-    if (v && v.city) locParts.push(v.city);
-    if (v && v.prefecture && v.prefecture !== v.city) locParts.push(v.prefecture);
-    var locStr = locParts.length > 0 ? ' · <span class="gig-city">' + escHtml(locParts.join(', ')) + '</span>' : '';
-    var stationHtml = (v && v.station) ? '<span class="gig-station">' + escHtml(v.station) + '</span>' : '';
-    var notesHtml = c.notes ? '<div class="gig-notes">' + escHtml(c.notes) + '</div>' : '';
+    var stationStr = (v && v.station) ? v.station : '';
+    var venueLineHtml =
+      '<div class="ticket-venue-row" title="' + escHtml(venueName + (stationStr ? ' · ' + stationStr : '')) + '">' +
+        '<span class="ticket-venue-name">' + escHtml(venueName) + '</span>' +
+        (stationStr ? ' · <span class="ticket-station">' + escHtml(stationStr) + '</span>' : '') +
+      '</div>';
 
+    var notesText = trimStr(c.notes);
+    var isExpanded = !!(notesText && state.expandedNotes[c.id]);
     var stLower = lowerStr(c.status);
     var isSoldOut = !!(c.sold_out || stLower.indexOf('sold out') !== -1);
     var isFcOnly = !!c.fc_only;
     var showStatusTag = !!(c.status && stLower !== 'confirmed' && stLower !== 'on sale' && stLower !== 'available' && !isSoldOut);
-    var metaHtml = '';
-    var hasMeta = !!(c.price || isOverseasConcert(c) || isSoldOut || isFcOnly || showStatusTag);
-    if (hasMeta) {
-      metaHtml += '<div class="gig-meta-row">';
-      if (c.price) {
-        metaHtml += '<span class="gig-price">' + escHtml(c.price) + '</span>';
-      }
-      if (isOverseasConcert(c)) {
-        metaHtml += '<span class="gig-tag gig-tag-overseas">Overseas OK</span>';
+
+    var detailsHtml = '';
+    if (notesText || isSoldOut || isFcOnly || showStatusTag) {
+      detailsHtml += '<div class="ticket-details-row">';
+      if (notesText) {
+        detailsHtml += '<button type="button" class="details-btn' + (isExpanded ? ' is-open' : '') + '" data-toggle-details="' + escHtml(c.id) + '" aria-expanded="' + (isExpanded ? 'true' : 'false') + '">' + (isExpanded ? 'Details −' : 'Details +') + '</button>';
       }
       if (isFcOnly) {
-        metaHtml += '<span class="gig-tag">FC Only</span>';
+        detailsHtml += '<span class="gig-tag">FC Only</span>';
       }
       if (isSoldOut) {
-        metaHtml += '<span class="gig-tag gig-tag-soldout">Sold Out</span>';
+        detailsHtml += '<span class="gig-tag gig-tag-soldout">Sold Out</span>';
       } else if (showStatusTag) {
-        metaHtml += '<span class="gig-tag">' + escHtml(c.status) + '</span>';
+        detailsHtml += '<span class="gig-tag">' + escHtml(c.status) + '</span>';
       }
-      metaHtml += '</div>';
+      detailsHtml += '</div>';
+      if (notesText) {
+        detailsHtml += '<div class="ticket-notes"' + (isExpanded ? '' : ' hidden') + '>' + escHtml(notesText) + '</div>';
+      }
     }
 
     var mapBtnHtml = canMap
       ? '<button type="button" class="map-row-btn" data-map-venue="' + escHtml(v.id) + '" aria-label="Show ' + escHtml(v.name) + ' on map">Map</button>'
       : '';
 
+    var priceText = trimStr(c.price);
+    var priceHtml = priceText
+      ? '<span class="ticket-price">' + escHtml(priceText) + '</span>'
+      : '<span class="ticket-price is-tba">Price TBA</span>';
+
     return (
-      '<article class="gig-row' + (saved ? ' is-saved' : '') + '">' +
-        '<div class="gig-time">' +
-          '<span class="gig-start' + (isTbaTime ? ' is-tba' : '') + '">' + escHtml(isTbaTime ? 'TBA' : startStr) + '</span>' +
-          (openStr && lowerStr(openStr) !== 'tba' ? '<span class="gig-open">op ' + escHtml(openStr) + '</span>' : '') +
-        '</div>' +
-        artistBadgeHtml(c.band, 56, 'gig-badge') +
-        '<div class="gig-main">' +
-          '<div class="gig-head"><span class="gig-band">' + escHtml(c.band) + '</span>' + bandJp + festHtml + '</div>' +
-          titleHtml +
-          '<div class="gig-venue-line"><span class="gig-venue-name">' + escHtml(venueName) + '</span>' + locStr + stationHtml + '</div>' +
-          notesHtml +
-          metaHtml +
-          renderTicketLinksHtml(c) +
-        '</div>' +
-        '<div class="gig-actions">' +
-          '<button type="button" class="save-btn' + (saved ? ' is-saved' : '') + '" data-save-id="' + escHtml(c.id) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="Save concert">' + (saved ? '★' : '☆') + '</button>' +
-          mapBtnHtml +
-        '</div>' +
-      '</article>'
+      '<div class="card-col">' +
+        '<article class="ticket-card' + (saved ? ' is-saved' : '') + '">' +
+          '<div class="ticket-main">' +
+            artistBadgeHtml(c.band, 96, 'ticket-sleeve', stampHtml) +
+            '<div class="ticket-body">' +
+              '<div class="ticket-top">' +
+                '<div class="ticket-top-left">' +
+                  '<span class="ticket-time' + (isTbaTime ? ' is-tba' : '') + '">' + escHtml(timeLabel) + '</span>' +
+                  (openStr && lowerStr(openStr) !== 'tba' ? '<span class="ticket-open">op ' + escHtml(openStr) + '</span>' : '') +
+                  cityStampHtml +
+                '</div>' +
+                '<div class="ticket-top-actions">' +
+                  mapBtnHtml +
+                  '<button type="button" class="save-btn' + (saved ? ' is-saved' : '') + '" data-save-id="' + escHtml(c.id) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="Save concert">' + (saved ? '★' : '☆') + '</button>' +
+                '</div>' +
+              '</div>' +
+              '<div class="ticket-band-row"><span class="ticket-band">' + escHtml(c.band) + '</span>' + bandJp + '</div>' +
+              titleHtml +
+              venueLineHtml +
+              detailsHtml +
+            '</div>' +
+          '</div>' +
+          '<div class="ticket-footer">' +
+            priceHtml +
+            renderTicketLinksHtml(c, 'ticket-links') +
+          '</div>' +
+        '</article>' +
+      '</div>'
     );
   }
 
-  function buildDateHeaderHtml(dateStr, dow, isHol, holLabel) {
+  function buildDateBannerHtml(dateStr, dow, isHol, holLabel, showCount) {
     var parts = String(dateStr || '').split('-');
+    var yearStr = parts.length === 3 ? parts[0] : '2027';
     var dayNum = parts.length === 3 ? parts[2] : dateStr;
     var mIdx = parts.length === 3 ? (parseInt(parts[1], 10) - 1) : -1;
     var mon = (mIdx >= 0 && mIdx < 12) ? MONTHS_SHORT[mIdx] : '';
     var dUpper = dow ? String(dow).toUpperCase() : '';
-    var monDow = mon + (dUpper ? ' · ' + dUpper : '');
+    var monYearDow = mon + ' ' + yearStr + (dUpper ? ' · ' + dUpper : '');
     var kanji = getDowKanji(dow);
+    var countLabel = pad2(showCount) + ' SHOW' + (showCount === 1 ? '' : 'S');
 
     return (
-      '<div class="date-header' + (isHol ? ' is-holiday' : '') + '">' +
-        '<div class="date-rail-inner">' +
-          '<div class="date-rail-left">' +
+      '<div class="date-banner' + (isHol ? ' is-holiday' : '') + '">' +
+        '<div class="date-banner-inner">' +
+          '<div class="date-banner-left">' +
             '<span class="date-num">' + escHtml(dayNum) + '</span>' +
-            '<div class="date-meta">' +
-              '<span class="date-mon-dow">' + escHtml(monDow) + '</span>' +
-              (kanji ? '<span class="date-kanji' + (isHol ? ' is-holiday' : '') + '">' + escHtml(kanji) + '</span>' : '') +
+            '<div class="date-stack">' +
+              '<span class="date-mon-dow">' + escHtml(monYearDow) + '</span>' +
+              (holLabel ? '<span class="date-holiday-lbl">' + escHtml(holLabel) + '</span>' : '') +
             '</div>' +
+            (kanji ? '<span class="date-kanji' + (isHol ? ' is-holiday' : '') + '">' + escHtml(kanji) + '</span>' : '') +
           '</div>' +
-          (holLabel ? '<span class="date-header-note">' + escHtml(holLabel) + '</span>' : '') +
+          '<span class="date-count">' + escHtml(countLabel) + '</span>' +
         '</div>' +
       '</div>'
     );
@@ -948,6 +1082,9 @@
     var activeFilters = hasActiveFilters();
     var autoExpand = state.showAll || activeFilters || state.dateTab !== 'all';
     var visible = autoExpand ? filtered : filtered.slice(0, INITIAL_LIMIT);
+
+    renderHighlightsStrip();
+    syncLayoutModeUi();
 
     // Sync filter badge & venue chip
     if (elFilterBadge) {
@@ -984,34 +1121,41 @@
       elScheduleList.innerHTML =
         '<div class="empty-state">' +
         (state.dateTab === 'saved'
-          ? 'Tap ☆ on any show to build your pocket itinerary, then copy a shareable link.'
+          ? 'Tap ☆ on any ticket stub to build your pocket itinerary, then copy a shareable link.'
           : 'No concerts match the current filters.') +
         '</div>';
       return;
     }
 
-    var html = '';
-    var currentDate = '';
-    var k, c, isGw, isHol, holLabel;
-
+    var groups = [];
+    var groupByDate = {};
+    var k, c, grp;
     for (k = 0; k < visible.length; k++) {
       c = visible[k];
-      if (c.date !== currentDate) {
-        if (currentDate !== '') {
-          html += '</div></div>';
-        }
-        currentDate = c.date;
-        isGw = isGoldenWeek(c);
-        isHol = isHolidayDate(c.date, c.dow, isGw);
-        holLabel = getHolidayLabel(c.date, c.dow, isGw);
-        html += '<div class="date-group">';
-        html += buildDateHeaderHtml(c.date, c.dow, isHol, holLabel);
-        html += '<div class="date-rows">';
+      if (!groupByDate.hasOwnProperty(c.date)) {
+        grp = { date: c.date, dow: c.dow, items: [] };
+        groupByDate[c.date] = grp;
+        groups.push(grp);
       }
-      html += renderConcertRow(c);
+      groupByDate[c.date].items.push(c);
     }
-    if (currentDate !== '') {
-      html += '</div></div>';
+
+    var html = '';
+    var g, j, firstC, isGw, isHol, holLabel;
+    for (g = 0; g < groups.length; g++) {
+      grp = groups[g];
+      firstC = grp.items[0];
+      isGw = isGoldenWeek(firstC);
+      isHol = isHolidayDate(grp.date, grp.dow, isGw);
+      holLabel = getHolidayLabel(grp.date, grp.dow, isGw);
+
+      html += '<section class="date-group">';
+      html += buildDateBannerHtml(grp.date, grp.dow, isHol, holLabel, grp.items.length);
+      html += '<div class="date-grid">';
+      for (j = 0; j < grp.items.length; j++) {
+        html += renderTicketSafeCard(grp.items[j]);
+      }
+      html += '</div></section>';
     }
 
     if (visible.length < total) {
@@ -1023,6 +1167,10 @@
     }
 
     elScheduleList.innerHTML = html;
+  }
+
+  function renderTicketSafeCard(c) {
+    return renderConcertCard(c);
   }
 
   function renderTbdTours() {
@@ -1042,15 +1190,17 @@
       if (t.window) winParts.push(t.window);
       if (citiesLine) winParts.push(citiesLine);
       html +=
-        '<article class="tbd-item">' +
-          artistBadgeHtml(t.band, 44, 'tbd-badge') +
-          '<div class="tbd-body">' +
-          '<div class="tbd-head">' + escHtml(bandLine + titleLine) + '</div>' +
-          (winParts.length > 0 ? '<div class="tbd-window">' + escHtml(winParts.join(' · ')) + '</div>' : '') +
-          (t.notes ? '<div class="tbd-notes">' + escHtml(t.notes) + '</div>' : '') +
-          (u ? '<a class="tbd-link" href="' + escHtml(u) + '" target="_blank" rel="noopener noreferrer">Official announcement →</a>' : '') +
-          '</div>' +
-        '</article>';
+        '<div class="tbd-col">' +
+          '<article class="tbd-item">' +
+            artistBadgeHtml(t.band, 48, 'tbd-badge', '') +
+            '<div class="tbd-body">' +
+              '<div class="tbd-head">' + escHtml(bandLine + titleLine) + '</div>' +
+              (winParts.length > 0 ? '<div class="tbd-window">' + escHtml(winParts.join(' · ')) + '</div>' : '') +
+              (t.notes ? '<div class="tbd-notes">' + escHtml(t.notes) + '</div>' : '') +
+              (u ? '<a class="tbd-link" href="' + escHtml(u) + '" target="_blank" rel="noopener noreferrer">Official announcement →</a>' : '') +
+            '</div>' +
+          '</article>' +
+        '</div>';
     }
     elTbdList.innerHTML = html;
   }
@@ -1219,8 +1369,8 @@
     markerLayer.clearLayers();
     markersByVenueId = {};
 
-    var accent = isDarkMode() ? '#E0565B' : '#B8292F';
-    var ink = isDarkMode() ? '#EFECE6' : '#181716';
+    var accent = isDarkMode() ? '#E83B42' : '#C41E28';
+    var ink = isDarkMode() ? '#F3EEE6' : '#141312';
     var bounds = [];
     var venueCount = 0;
 
@@ -1382,12 +1532,12 @@
       var timeStr = s.start ? s.start : 'TBA';
       showsHtml +=
         '<div class="sheet-show-item">' +
-          artistBadgeHtml(s.band, 32, 'sheet-badge') +
+          artistBadgeHtml(s.band, 36, 'sheet-badge', '') +
           '<div class="sheet-show-main">' +
             '<div class="sheet-show-date">' + escHtml(formatDateHeading(s.date, s.dow)) + ' · ' + escHtml(timeStr) + '</div>' +
             '<div class="sheet-show-band">' + escHtml(s.band) + '</div>' +
             (s.title ? '<div class="sheet-show-title">' + escHtml(s.title) + '</div>' : '') +
-            renderTicketLinksHtml(s) +
+            renderTicketLinksHtml(s, 'ticket-links') +
           '</div>' +
           '<button type="button" class="save-btn' + (saved ? ' is-saved' : '') + '" data-save-id="' + escHtml(s.id) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="Save concert">' + (saved ? '★' : '☆') + '</button>' +
         '</div>';
@@ -1437,6 +1587,20 @@
 
     elBtnTheme.addEventListener('click', toggleTheme);
 
+    // Gallery / List toggle
+    if (elBtnModeGallery) {
+      elBtnModeGallery.addEventListener('click', function () {
+        state.layoutMode = 'gallery';
+        syncLayoutModeUi();
+      });
+    }
+    if (elBtnModeList) {
+      elBtnModeList.addEventListener('click', function () {
+        state.layoutMode = 'list';
+        syncLayoutModeUi();
+      });
+    }
+
     // Date tabs
     var dateTabBtns = document.querySelectorAll('.date-tab');
     for (var k = 0; k < dateTabBtns.length; k++) {
@@ -1468,6 +1632,22 @@
         renderSchedule();
       }, 60);
     });
+
+    // Featured Spring Highlights Strip click
+    if (elHighlightsStrip) {
+      elHighlightsStrip.addEventListener('click', function (e) {
+        var btn = closestAttr(e.target, 'data-highlight-query');
+        if (!btn) return;
+        var q = btn.getAttribute('data-highlight-query') || '';
+        state.q = q;
+        state.dateTab = 'all';
+        syncDateTabsUi();
+        if (elSearchInput) {
+          elSearchInput.value = q;
+        }
+        renderSchedule();
+      });
+    }
 
     // Filters drawer toggle
     elBtnFilters.addEventListener('click', function () {
@@ -1532,6 +1712,26 @@
 
     // Delegated clicks inside Schedule list
     elScheduleList.addEventListener('click', function (e) {
+      var detailsBtn = closestAttr(e.target, 'data-toggle-details');
+      if (detailsBtn) {
+        var cid = detailsBtn.getAttribute('data-toggle-details');
+        var nextOpen = !state.expandedNotes[cid];
+        state.expandedNotes[cid] = nextOpen;
+        var card = detailsBtn.parentNode ? detailsBtn.parentNode.parentNode : null;
+        var noteEl = card ? card.querySelector('.ticket-notes') : null;
+        if (noteEl) {
+          noteEl.hidden = !nextOpen;
+        }
+        detailsBtn.textContent = nextOpen ? 'Details −' : 'Details +';
+        detailsBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+        if (nextOpen) {
+          addClass(detailsBtn, 'is-open');
+        } else {
+          removeClass(detailsBtn, 'is-open');
+        }
+        return;
+      }
+
       var saveBtn = closestAttr(e.target, 'data-save-id');
       if (saveBtn) {
         toggleSavedConcert(saveBtn.getAttribute('data-save-id'));
@@ -1644,6 +1844,7 @@
     }
     document.addEventListener('error', onBadgeImgError, true);
     syncThemeUi();
+    syncLayoutModeUi();
     loadSavedIds();
     updateSavedCountUi();
     syncDateTabsUi();

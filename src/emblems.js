@@ -5,10 +5,39 @@
   var DEFAULT_FG = '#F5F2EB';
   var DEFAULT_AC = '#B8292F';
 
+  var FONT_SERIF = "'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif";
+  var FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
+
   var SHAPE_ALIAS = {
     seal: 'hanko',
     crest: 'diamond',
     frame: 'tanzaku'
+  };
+
+  var SHAPE_KANJI = {
+    eclipse: '影',
+    rings: '響',
+    diamond: '華',
+    hanko: '祭',
+    slash: '黒',
+    crescent: '月',
+    ripple: '音',
+    grid: '夜',
+    sunburst: '光',
+    tanzaku: '紅'
+  };
+
+  var SHAPE_STAGE = {
+    eclipse:  { cx: 38, cy: 52, sx: 7,  sy: 12, sa: 'start', narrow: false },
+    rings:    { cx: 52, cy: 48, sx: 89, sy: 89, sa: 'end',   narrow: false },
+    diamond:  { cx: 48, cy: 48, sx: 89, sy: 13, sa: 'end',   narrow: true  },
+    hanko:    { cx: 48, cy: 39, sx: 78, sy: 20, sa: 'end',   narrow: false },
+    slash:    { cx: 48, cy: 48, sx: 7,  sy: 13, sa: 'start', narrow: false },
+    crescent: { cx: 46, cy: 48, sx: 7,  sy: 12, sa: 'start', narrow: false },
+    ripple:   { cx: 52, cy: 54, sx: 6,  sy: 12, sa: 'start', narrow: false },
+    grid:     { cx: 48, cy: 48, sx: 89, sy: 14, sa: 'end',   narrow: false },
+    sunburst: { cx: 48, cy: 46, sx: 7,  sy: 12, sa: 'start', narrow: false },
+    tanzaku:  { cx: 44, cy: 48, sx: 6,  sy: 13, sa: 'start', narrow: true  }
   };
 
   function escAttr(s) {
@@ -29,143 +58,207 @@
     if (SHAPE_ALIAS.hasOwnProperty(s)) {
       return SHAPE_ALIAS[s];
     }
-    return s;
+    if (SHAPE_STAGE.hasOwnProperty(s)) {
+      return s;
+    }
+    return 'eclipse';
+  }
+
+  function watermarkMarkup(shape, fg) {
+    var f = escAttr(fg);
+    var kanji = SHAPE_KANJI[shape] || '影';
+    if (shape === 'eclipse') {
+      return '<text x="90" y="88" text-anchor="end" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.13" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'rings') {
+      return '<text x="10" y="84" text-anchor="start" font-size="82" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'diamond') {
+      return '<text x="48" y="82" text-anchor="middle" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.13" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'hanko') {
+      return '<text x="52" y="70" text-anchor="middle" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'slash') {
+      return '<text x="8" y="78" text-anchor="start" font-size="86" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'crescent') {
+      return '<text x="88" y="86" text-anchor="end" font-size="86" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'ripple') {
+      return '<text x="6" y="90" text-anchor="start" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'grid') {
+      return '<text x="88" y="84" text-anchor="end" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'sunburst') {
+      return '<text x="88" y="88" text-anchor="end" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    return '<text x="44" y="84" text-anchor="middle" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
   }
 
   function motifMarkup(shape, bg, fg, ac) {
     var b = escAttr(bg);
     var f = escAttr(fg);
     var a = escAttr(ac);
+    var wm = watermarkMarkup(shape, fg);
 
     if (shape === 'eclipse') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="34" cy="30" r="21" fill="' + a + '" fill-opacity="0.18" stroke="' + a + '" stroke-width="2"/>' +
-        '<circle cx="29" cy="34" r="18" fill="' + b + '" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.32"/>' +
-        '<circle cx="50" cy="14" r="1.8" fill="' + a + '"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="44" y="0" width="52" height="54" fill="' + a + '"/>' +
+        '<circle cx="56" cy="40" r="36" fill="' + a + '" fill-opacity="0.28" stroke="' + a + '" stroke-width="2.5"/>' +
+        wm +
+        '<circle cx="38" cy="52" r="29" fill="' + b + '" stroke="' + f + '" stroke-width="1" stroke-opacity="0.45"/>' +
+        '<line x1="0" y1="16" x2="96" y2="16" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<line x1="44" y1="0" x2="44" y2="54" stroke="' + b + '" stroke-width="1.5"/>' +
+        '<circle cx="78" cy="10" r="2.2" fill="' + b + '"/>';
     }
     if (shape === 'rings') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="32" cy="32" r="26" fill="none" stroke="' + a + '" stroke-width="0.75" stroke-opacity="0.5"/>' +
-        '<circle cx="24" cy="32" r="16" fill="none" stroke="' + a + '" stroke-width="1.75"/>' +
-        '<circle cx="40" cy="32" r="16" fill="none" stroke="' + f + '" stroke-width="1.2" stroke-opacity="0.48"/>' +
-        '<circle cx="32" cy="32" r="12.5" fill="' + b + '"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="0" width="30" height="96" fill="' + a + '"/>' +
+        wm +
+        '<circle cx="52" cy="48" r="42" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<circle cx="52" cy="48" r="32" fill="none" stroke="' + a + '" stroke-width="3.5"/>' +
+        '<circle cx="52" cy="48" r="24" fill="' + b + '" stroke="' + f + '" stroke-width="1" stroke-opacity="0.55"/>' +
+        '<line x1="0" y1="48" x2="28" y2="48" stroke="' + b + '" stroke-width="1.5"/>' +
+        '<line x1="76" y1="48" x2="96" y2="48" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<line x1="52" y1="0" x2="52" y2="16" stroke="' + a + '" stroke-width="1.5"/>';
     }
     if (shape === 'diamond') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<rect x="4" y="4" width="56" height="56" fill="none" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.22"/>' +
-        '<polygon points="32,5 59,32 32,59 5,32" fill="none" stroke="' + a + '" stroke-width="2"/>' +
-        '<polygon points="32,12 52,32 32,52 12,32" fill="' + b + '" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
-        '<path d="M32 2v7M32 55v7M2 32h7M55 32h7" stroke="' + a + '" stroke-width="1.5"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<polygon points="0,0 44,0 0,44" fill="' + a + '"/>' +
+        '<polygon points="96,52 96,96 52,96" fill="' + a + '"/>' +
+        wm +
+        '<polygon points="48,10 86,48 48,86 10,48" fill="none" stroke="' + a + '" stroke-width="2.5"/>' +
+        '<polygon points="48,18 78,48 48,78 18,48" fill="' + b + '" stroke="' + f + '" stroke-width="0.95" stroke-opacity="0.5"/>' +
+        '<path d="M48 0v10M48 86v10M0 48h10M86 48h10" stroke="' + a + '" stroke-width="1.5"/>' +
+        '<line x1="0" y1="18" x2="96" y2="18" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.28"/>';
     }
     if (shape === 'hanko') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<path d="M10 6h44l4 4v44l-4 4H10l-4-4V10z" fill="none" stroke="' + a + '" stroke-width="2.75"/>' +
-        '<path d="M13 10h38l3 3v38l-3 3H13l-3-3V13z" fill="none" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.45"/>' +
-        '<path d="M5 17h5M54 17h5M5 47h5M54 47h5" stroke="' + b + '" stroke-width="1.75"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="70" width="96" height="26" fill="' + a + '"/>' +
+        wm +
+        '<path d="M10 6h76l4 4v56H6V10z" fill="' + b + '" stroke="' + a + '" stroke-width="3.75"/>' +
+        '<rect x="15" y="11" width="66" height="49" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
+        '<path d="M4 24h6M86 24h6M4 44h6M86 44h6" stroke="' + b + '" stroke-width="2.5"/>' +
+        '<rect x="10" y="81" width="24" height="3" fill="' + b + '"/>';
     }
     if (shape === 'slash') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<polygon points="38,0 64,0 64,26" fill="' + a + '"/>' +
-        '<polygon points="0,40 0,64 24,64" fill="' + a + '"/>' +
-        '<line x1="0" y1="36" x2="36" y2="0" stroke="' + f + '" stroke-width="1" stroke-opacity="0.35"/>' +
-        '<line x1="28" y1="64" x2="64" y2="28" stroke="' + f + '" stroke-width="1" stroke-opacity="0.35"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<polygon points="34,0 96,0 96,62" fill="' + a + '"/>' +
+        '<polygon points="0,58 0,96 38,96" fill="' + a + '"/>' +
+        wm +
+        '<line x1="0" y1="50" x2="50" y2="0" stroke="' + f + '" stroke-width="1.2" stroke-opacity="0.5"/>' +
+        '<line x1="46" y1="96" x2="96" y2="46" stroke="' + f + '" stroke-width="1.2" stroke-opacity="0.5"/>' +
+        '<line x1="0" y1="78" x2="96" y2="78" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.3"/>' +
+        '<circle cx="80" cy="16" r="2.2" fill="' + b + '"/>';
     }
     if (shape === 'crescent') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="32" cy="32" r="26" fill="none" stroke="' + f + '" stroke-width="0.65" stroke-opacity="0.25"/>' +
-        '<path d="M24 10A22 22 0 0 0 24 54A14 22 0 0 1 24 10z" fill="' + a + '"/>' +
-        '<path d="M40 10A22 22 0 0 1 40 54A14 22 0 0 0 40 10z" fill="' + f + '" fill-opacity="0.32"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="56" y="0" width="40" height="96" fill="' + a + '"/>' +
+        wm +
+        '<path d="M46 10A38 38 0 0 0 46 86A26 38 0 0 1 46 10z" fill="' + a + '"/>' +
+        '<path d="M56 14A34 34 0 0 1 56 82A22 34 0 0 0 56 14z" fill="' + b + '"/>' +
+        '<circle cx="46" cy="48" r="22" fill="' + b + '" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
+        '<line x1="0" y1="16" x2="56" y2="16" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.32"/>' +
+        '<line x1="56" y1="16" x2="96" y2="16" stroke="' + b + '" stroke-width="1.5"/>';
     }
     if (shape === 'ripple') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="32" cy="32" r="28" fill="none" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.24"/>' +
-        '<circle cx="32" cy="32" r="23" fill="none" stroke="' + a + '" stroke-width="1.4" stroke-opacity="0.85"/>' +
-        '<circle cx="32" cy="32" r="18" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
-        '<circle cx="32" cy="32" r="13.5" fill="' + b + '" stroke="' + a + '" stroke-width="1"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="0" width="96" height="18" fill="' + a + '"/>' +
+        '<rect x="0" y="0" width="26" height="18" fill="' + b + '"/>' +
+        wm +
+        '<circle cx="52" cy="54" r="48" fill="none" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.26"/>' +
+        '<circle cx="52" cy="54" r="39" fill="none" stroke="' + a + '" stroke-width="2.2"/>' +
+        '<circle cx="52" cy="54" r="30" fill="none" stroke="' + f + '" stroke-width="1" stroke-opacity="0.45"/>' +
+        '<circle cx="52" cy="54" r="22" fill="' + b + '" stroke="' + a + '" stroke-width="1.6"/>' +
+        '<line x1="0" y1="18" x2="96" y2="18" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.4"/>' +
+        '<line x1="0" y1="54" x2="30" y2="54" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.32"/>';
     }
     if (shape === 'grid') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<rect x="4" y="4" width="56" height="56" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
-        '<rect x="4" y="4" width="12" height="12" fill="' + a + '"/>' +
-        '<rect x="48" y="48" width="12" height="12" fill="' + a + '" fill-opacity="0.65"/>' +
-        '<line x1="16" y1="4" x2="16" y2="60" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="48" y1="4" x2="48" y2="60" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="4" y1="16" x2="60" y2="16" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="4" y1="48" x2="60" y2="48" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="4" y1="32" x2="16" y2="32" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="32" y1="48" x2="32" y2="60" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="0" width="22" height="22" fill="' + a + '"/>' +
+        '<rect x="74" y="22" width="22" height="26" fill="' + a + '"/>' +
+        '<rect x="74" y="74" width="22" height="22" fill="' + a + '"/>' +
+        wm +
+        '<line x1="22" y1="0" x2="22" y2="96" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="74" y1="0" x2="74" y2="96" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="0" y1="22" x2="96" y2="22" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="0" y1="74" x2="96" y2="74" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="0" y1="48" x2="22" y2="48" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<line x1="48" y1="74" x2="48" y2="96" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>';
     }
     if (shape === 'sunburst') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<g stroke="' + a + '" stroke-width="1.35" stroke-linecap="butt">' +
-        '<line x1="49.5" y1="32" x2="60.5" y2="32"/>' +
-        '<line x1="47.2" y1="40.8" x2="56.7" y2="46.2"/>' +
-        '<line x1="40.8" y1="47.2" x2="46.2" y2="56.7"/>' +
-        '<line x1="32" y1="49.5" x2="32" y2="60.5"/>' +
-        '<line x1="23.2" y1="47.2" x2="17.8" y2="56.7"/>' +
-        '<line x1="16.8" y1="40.8" x2="7.3" y2="46.2"/>' +
-        '<line x1="14.5" y1="32" x2="3.5" y2="32"/>' +
-        '<line x1="16.8" y1="23.2" x2="7.3" y2="17.8"/>' +
-        '<line x1="23.2" y1="16.8" x2="17.8" y2="7.3"/>' +
-        '<line x1="32" y1="14.5" x2="32" y2="3.5"/>' +
-        '<line x1="40.8" y1="16.8" x2="46.2" y2="7.3"/>' +
-        '<line x1="47.2" y1="23.2" x2="56.7" y2="17.8"/>' +
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="76" width="38" height="20" fill="' + a + '"/>' +
+        wm +
+        '<g stroke="' + a + '" stroke-width="2.4" stroke-linecap="butt">' +
+        '<line x1="48" y1="46" x2="106" y2="46"/>' +
+        '<line x1="48" y1="46" x2="98" y2="75"/>' +
+        '<line x1="48" y1="46" x2="77" y2="96"/>' +
+        '<line x1="48" y1="46" x2="48" y2="104"/>' +
+        '<line x1="48" y1="46" x2="19" y2="96"/>' +
+        '<line x1="48" y1="46" x2="-2" y2="75"/>' +
+        '<line x1="48" y1="46" x2="-10" y2="46"/>' +
+        '<line x1="48" y1="46" x2="-2" y2="17"/>' +
+        '<line x1="48" y1="46" x2="19" y2="-4"/>' +
+        '<line x1="48" y1="46" x2="48" y2="-12"/>' +
+        '<line x1="48" y1="46" x2="77" y2="-4"/>' +
+        '<line x1="48" y1="46" x2="98" y2="17"/>' +
         '</g>' +
-        '<circle cx="32" cy="32" r="15.5" fill="' + b + '" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.45"/>' +
-        '<circle cx="32" cy="19.5" r="1.5" fill="' + a + '"/>';
+        '<circle cx="48" cy="46" r="23" fill="' + b + '" stroke="' + f + '" stroke-width="1" stroke-opacity="0.55"/>' +
+        '<line x1="0" y1="76" x2="96" y2="76" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.4"/>' +
+        '<line x1="0" y1="16" x2="96" y2="16" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.25"/>' +
+        '<circle cx="48" cy="27" r="2.2" fill="' + a + '"/>';
     }
-    if (shape === 'tanzaku') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<line x1="8" y1="6" x2="8" y2="58" stroke="' + f + '" stroke-width="0.65" stroke-opacity="0.22"/>' +
-        '<line x1="56" y1="6" x2="56" y2="58" stroke="' + f + '" stroke-width="0.65" stroke-opacity="0.22"/>' +
-        '<rect x="14" y="5" width="36" height="54" fill="none" stroke="' + a + '" stroke-width="1.6"/>' +
-        '<line x1="18" y1="12" x2="46" y2="12" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.48"/>' +
-        '<line x1="18" y1="52" x2="46" y2="52" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.48"/>' +
-        '<circle cx="32" cy="8.5" r="1.2" fill="' + a + '"/>';
-    }
-
-    return '<rect width="64" height="64" fill="' + b + '"/>' +
-      '<circle cx="34" cy="30" r="21" fill="' + a + '" fill-opacity="0.18" stroke="' + a + '" stroke-width="2"/>' +
-      '<circle cx="29" cy="34" r="18" fill="' + b + '" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.32"/>' +
-      '<circle cx="50" cy="14" r="1.8" fill="' + a + '"/>';
+    return '<rect width="96" height="96" fill="' + b + '"/>' +
+      '<rect x="76" y="0" width="20" height="96" fill="' + a + '"/>' +
+      wm +
+      '<rect x="20" y="6" width="48" height="84" fill="' + b + '" stroke="' + a + '" stroke-width="2.2"/>' +
+      '<line x1="25" y1="18" x2="63" y2="18" stroke="' + f + '" stroke-width="1" stroke-opacity="0.5"/>' +
+      '<line x1="25" y1="78" x2="63" y2="78" stroke="' + f + '" stroke-width="1" stroke-opacity="0.5"/>' +
+      '<line x1="72" y1="6" x2="72" y2="90" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.32"/>' +
+      '<line x1="76" y1="18" x2="96" y2="18" stroke="' + b + '" stroke-width="1.5"/>' +
+      '<line x1="76" y1="78" x2="96" y2="78" stroke="' + b + '" stroke-width="1.5"/>' +
+      '<circle cx="44" cy="11.5" r="2" fill="' + a + '"/>';
   }
 
   function renderCrestSvg(art, size) {
     var data = art || {};
     var px = parseInt(size, 10) || 56;
     var shape = normalizeShape(data.shape);
+    var stage = SHAPE_STAGE[shape];
     var bg = data.bg || DEFAULT_BG;
     var fg = data.fg || DEFAULT_FG;
     var ac = data.accent || DEFAULT_AC;
     var label = String(data.mono || data.abbr || '音');
     var isJp = hasJapaneseOrSymbol(label);
     var len = label.length;
-    var fs = len <= 1 ? 26 : (len === 2 ? 20 : 14);
-    if ((shape === 'diamond' || shape === 'tanzaku') && len >= 2) {
-      fs = len === 2 ? 17 : 13;
+    var fs = len <= 1 ? 36 : (len === 2 ? 27 : 20);
+    if (stage.narrow && len >= 2) {
+      fs = len === 2 ? 23 : 18;
     }
-    var ty = 32 + Math.round(fs * 0.36);
-    var fontFamily = isJp
-      ? "'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif"
-      : "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
+    var ty = stage.cy + Math.round(fs * 0.35);
+    var fontFamily = isJp ? FONT_SERIF : FONT_SANS;
     var ls = (!isJp && len >= 2) ? ' letter-spacing="0.04em"' : '';
 
-    return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + px + '" height="' + px + '" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
+    return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + px + '" height="' + px + '" viewBox="0 0 96 96" overflow="hidden" aria-hidden="true" focusable="false">' +
       motifMarkup(shape, bg, fg, ac) +
-      '<text x="32" y="' + ty + '" text-anchor="middle" font-size="' + fs + '" font-weight="700"' + ls + ' fill="' + escAttr(fg) + '" font-family="' + fontFamily + '">' +
+      '<text x="' + stage.sx + '" y="' + stage.sy + '" text-anchor="' + stage.sa + '" font-size="7.5" font-weight="700" letter-spacing="0.08em" fill="' + escAttr(fg) + '" fill-opacity="0.74" font-family="' + FONT_SANS + '">&#39;27</text>' +
+      '<text x="' + stage.cx + '" y="' + ty + '" text-anchor="middle" font-size="' + fs + '" font-weight="700"' + ls + ' fill="' + escAttr(fg) + '" font-family="' + fontFamily + '">' +
       escAttr(label) + '</text></svg>';
   }
 
   function brandSealSvg() {
-    return '<svg class="brand-hanko" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">' +
-      '<path d="M2.5 1h15L19 2.5v15L17.5 19h-15L1 17.5v-15z" fill="#B8292F"/>' +
-      '<rect x="9.2" y="3.6" width="1.6" height="1.8" fill="#F9F8F4"/>' +
-      '<rect x="5" y="6" width="10" height="1.4" fill="#F9F8F4"/>' +
-      '<rect x="6.8" y="7.8" width="1.4" height="1.8" fill="#F9F8F4"/>' +
-      '<rect x="11.8" y="7.8" width="1.4" height="1.8" fill="#F9F8F4"/>' +
-      '<rect x="4" y="10" width="12" height="1.4" fill="#F9F8F4"/>' +
-      '<rect x="6.2" y="12.3" width="7.6" height="4.2" fill="none" stroke="#F9F8F4" stroke-width="1.3"/>' +
-      '<rect x="6.5" y="14" width="7" height="1" fill="#F9F8F4"/>' +
+    return '<svg class="brand-hanko" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false">' +
+      '<path d="M2.5 1h17L21 2.5v17L19.5 21h-17L1 19.5v-17z" fill="#C41E28"/>' +
+      '<rect x="10.1" y="3.5" width="1.8" height="2" fill="#FBF9F5"/>' +
+      '<rect x="5.2" y="6.3" width="11.6" height="1.6" fill="#FBF9F5"/>' +
+      '<rect x="7.3" y="8.3" width="1.6" height="2" fill="#FBF9F5"/>' +
+      '<rect x="13.1" y="8.3" width="1.6" height="2" fill="#FBF9F5"/>' +
+      '<rect x="4" y="10.7" width="14" height="1.6" fill="#FBF9F5"/>' +
+      '<rect x="6.6" y="13.4" width="8.8" height="4.8" fill="none" stroke="#FBF9F5" stroke-width="1.45"/>' +
+      '<rect x="7" y="15.2" width="8" height="1.15" fill="#FBF9F5"/>' +
       '</svg>';
   }
 

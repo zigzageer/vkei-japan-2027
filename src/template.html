@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>V-KEI ’27 · Japan Pocket Shiori &amp; Gig Timetable</title>
-  <meta name="description" content="Japan Visual Kei pocket gig timetable and live-house map for March 2027 and April 19 – May 5, 2027 (Golden Week), with JST times, station access, and direct ticket links.">
-  <meta property="og:title" content="V-KEI ’27 · Japan Pocket Shiori &amp; Gig Timetable">
+  <title>V-KEI ’27 · Tokyo Risograph &amp; Livehouse Ticket Gallery</title>
+  <meta name="description" content="Japan Visual Kei livehouse ticket gallery and venue map for March 2027 and April 19 – May 5, 2027 (Golden Week), with JST times, station access, and direct ticket links.">
+  <meta property="og:title" content="V-KEI ’27 · Tokyo Risograph &amp; Livehouse Ticket Gallery">
   <meta property="og:description" content="219 Visual Kei concerts across Japan for Mar &amp; Apr–May 2027 with JST times, station access, saved itinerary sharing, and interactive venue map.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#F9F8F4">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F9F8F4'/%3E%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23B8292F' stroke-width='2.5'/%3E%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23B8292F'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#F2ECE1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F2ECE1'/%3E%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23C41E28' stroke-width='2.5'/%3E%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23C41E28'/%3E%3C/svg%3E">
   <script>
   try {
     if (window.localStorage && window.localStorage.getItem('vkei27_theme') === 'dark') {
@@ -54,6 +54,10 @@
       <div class="search-row">
         <div class="search-field">
           <input type="search" id="search-input" class="search-input" placeholder="Band, venue, city, station..." aria-label="Search concerts" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+        </div>
+        <div class="view-switch" role="group" aria-label="Layout mode">
+          <button type="button" class="view-switch-btn is-active" id="btn-mode-gallery" data-layout-mode="gallery" aria-pressed="true">Gallery</button>
+          <button type="button" class="view-switch-btn" id="btn-mode-list" data-layout-mode="list" aria-pressed="false">List</button>
         </div>
         <button type="button" id="btn-filters" class="filters-btn" aria-expanded="false" aria-controls="filters-drawer">Filters<span id="filter-badge" class="filter-badge" hidden></span></button>
       </div>
@@ -102,6 +106,8 @@
           <button type="button" id="btn-clear-saved" class="action-btn">Clear</button>
         </div>
       </div>
+
+      <section id="highlights-strip" class="highlights-strip" aria-label="Featured Spring Highlights" hidden></section>
 
       <div class="results-bar" id="results-bar">
         <span id="results-summary" class="results-summary"></span>
@@ -166,7 +172,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>Times in JST · Most live houses charge ¥600 drink fee at door</span>
-      <span><a href="guide.html">Printable Shiori Guide (No-JS)</a></span>
+      <span><a href="guide.html">Printable Shiori Zine (No-JS)</a></span>
     </div>
   </footer>
 

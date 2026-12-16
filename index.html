@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>V-KEI ’27 · Japan Pocket Shiori &amp; Gig Timetable</title>
-  <meta name="description" content="Japan Visual Kei pocket gig timetable and live-house map for March 2027 and April 19 – May 5, 2027 (Golden Week), with JST times, station access, and direct ticket links.">
-  <meta property="og:title" content="V-KEI ’27 · Japan Pocket Shiori &amp; Gig Timetable">
+  <title>V-KEI ’27 · Tokyo Risograph &amp; Livehouse Ticket Gallery</title>
+  <meta name="description" content="Japan Visual Kei livehouse ticket gallery and venue map for March 2027 and April 19 – May 5, 2027 (Golden Week), with JST times, station access, and direct ticket links.">
+  <meta property="og:title" content="V-KEI ’27 · Tokyo Risograph &amp; Livehouse Ticket Gallery">
   <meta property="og:description" content="219 Visual Kei concerts across Japan for Mar &amp; Apr–May 2027 with JST times, station access, saved itinerary sharing, and interactive venue map.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#F9F8F4">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F9F8F4'/%3E%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23B8292F' stroke-width='2.5'/%3E%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23B8292F'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#F2ECE1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F2ECE1'/%3E%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23C41E28' stroke-width='2.5'/%3E%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23C41E28'/%3E%3C/svg%3E">
   <script>
   try {
     if (window.localStorage && window.localStorage.getItem('vkei27_theme') === 'dark') {
@@ -18,42 +18,46 @@
   } catch (e) {}
   </script>
   <style>
-/* V-KEI '27 — Tokyo Editorial Pocket Shiori (iOS 12-15 Safe CSS) */
+/* V-KEI '27 — Tokyo Risograph & Livehouse Ticket-Stub Gallery (iOS 12-15 Safe CSS) */
 :root {
-  --bg: #F9F8F4;
-  --surface: #FFFFFF;
-  --surface-alt: #F1EEE8;
-  --hairline: #E2DDD3;
-  --hairline-strong: #C9C1B4;
-  --ink: #181716;
-  --secondary: #57534E;
-  --muted: #736E67;
-  --accent: #B8292F;
-  --accent-bg: #FDF2F2;
-  --accent-ink: #991F24;
-  --btn-bg: #181716;
-  --btn-fg: #F9F8F4;
-  --map-bg: #EAE5DA;
+  --bg: #F2ECE1;
+  --surface: #FBF9F5;
+  --surface-alt: #E8E0D1;
+  --hairline: #CEC5B6;
+  --hairline-strong: #9C9180;
+  --ink: #141312;
+  --secondary: #4E4942;
+  --muted: #6F695F;
+  --accent: #C41E28;
+  --accent-bg: #F9E6E7;
+  --accent-ink: #A51720;
+  --indigo: #223247;
+  --indigo-bg: #E7ECF2;
+  --btn-bg: #141312;
+  --btn-fg: #FBF9F5;
+  --map-bg: #E5DEC9;
   --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
   --font-serif: "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", Georgia, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 html.dark {
-  --bg: #171614;
-  --surface: #211F1C;
-  --surface-alt: #2A2723;
-  --hairline: #322F2A;
-  --hairline-strong: #4A453E;
-  --ink: #EFECE6;
-  --secondary: #AAA399;
-  --muted: #888178;
-  --accent: #E0565B;
-  --accent-bg: #2E1D1E;
-  --accent-ink: #F28B8F;
-  --btn-bg: #EFECE6;
-  --btn-fg: #171614;
-  --map-bg: #1B1A17;
+  --bg: #0D0C0B;
+  --surface: #171614;
+  --surface-alt: #211F1C;
+  --hairline: #2C2925;
+  --hairline-strong: #4B453E;
+  --ink: #F3EEE6;
+  --secondary: #B8B0A4;
+  --muted: #867F75;
+  --accent: #E83B42;
+  --accent-bg: #2D1819;
+  --accent-ink: #F67E83;
+  --indigo: #9CB8DB;
+  --indigo-bg: #1B2430;
+  --btn-bg: #F3EEE6;
+  --btn-fg: #0D0C0B;
+  --map-bg: #141311;
 }
 
 *,
@@ -71,11 +75,11 @@ html {
 body {
   margin: 0;
   background-color: var(--bg);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 14px;
-  line-height: 1.45;
+  line-height: 1.42;
   font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
@@ -106,14 +110,14 @@ select {
 
 .wrap {
   width: 100%;
-  max-width: 1040px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0 12px;
 }
 
-/* Classic Japanese double-rule divider (2px sumi + 2px gap + 1px hairline) */
+/* Classic Japanese double-rule divider */
 .double-rule {
-  height: 5px;
+  height: 4px;
   border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--hairline-strong);
 }
@@ -137,7 +141,7 @@ select {
   -webkit-box-pack: justify;
   -ms-flex-pack: justify;
   justify-content: space-between;
-  height: 39px;
+  height: 36px;
 }
 
 .brand-wrap {
@@ -194,13 +198,13 @@ select {
   display: inline-block;
   font-family: var(--font-serif);
   font-size: 10px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent-ink);
   border: 1px solid var(--hairline-strong);
   border-radius: 2px;
   padding: 1px 4px;
   margin-left: 6px;
-  line-height: 1.15;
+  line-height: 1.1;
   letter-spacing: 0.04em;
 }
 
@@ -220,10 +224,10 @@ select {
   background: transparent;
   color: var(--secondary);
   font-size: 12px;
-  font-weight: 600;
-  padding: 5px 8px;
+  font-weight: 700;
+  padding: 4px 8px;
   margin: 0 1px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
   line-height: 1.2;
   white-space: nowrap;
@@ -246,11 +250,11 @@ select {
   background-color: var(--surface);
   color: var(--ink);
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 3px 7px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
-  line-height: 1.2;
+  line-height: 1.15;
   white-space: nowrap;
   -ms-flex-negative: 0;
   flex-shrink: 0;
@@ -266,7 +270,7 @@ select {
   align-items: center;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 4px 0;
+  padding: 3px 0;
   border-bottom: 1px solid var(--hairline);
   white-space: nowrap;
 }
@@ -277,12 +281,12 @@ select {
   background-color: transparent;
   color: var(--secondary);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 3px 8px;
   margin-right: 4px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
-  line-height: 1.25;
+  line-height: 1.2;
   white-space: nowrap;
   -ms-flex-negative: 0;
   flex-shrink: 0;
@@ -322,7 +326,7 @@ select {
   opacity: 0.85;
 }
 
-/* Compact 1-line search + filter toggle */
+/* Compact 1-line search + Gallery/List switcher + Filter toggle */
 .search-row {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -330,7 +334,7 @@ select {
   -webkit-box-align: center;
   -ms-flex-align: center;
   align-items: center;
-  padding: 4px 0;
+  padding: 3px 0;
   border-bottom: 1px solid var(--hairline);
 }
 
@@ -339,43 +343,82 @@ select {
   -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 0;
-  margin-right: 7px;
+  margin-right: 6px;
 }
 
 .search-input {
   width: 100%;
-  height: 32px;
-  padding: 3px 9px;
+  height: 30px;
+  padding: 2px 8px;
   font-size: 16px;
   line-height: 1.2;
   background-color: var(--surface);
   color: var(--ink);
   border: 1px solid var(--hairline-strong);
-  border-radius: 3px;
+  border-radius: 2px;
   -webkit-appearance: none;
   appearance: none;
 }
 
 .search-input::-webkit-input-placeholder {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .search-input::placeholder {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 12px;
+}
+
+.view-switch {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  height: 30px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 2px;
+  background-color: var(--surface);
+  overflow: hidden;
+  margin-right: 6px;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+}
+
+.view-switch-btn {
+  height: 100%;
+  border: 0;
+  background-color: transparent;
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0 7px;
+  cursor: pointer;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.view-switch-btn + .view-switch-btn {
+  border-left: 1px solid var(--hairline);
+}
+
+.view-switch-btn.is-active {
+  background-color: var(--btn-bg);
+  color: var(--btn-fg);
 }
 
 .filters-btn {
   position: relative;
-  height: 32px;
-  padding: 0 10px;
-  font-size: 12px;
-  font-weight: 600;
+  height: 30px;
+  padding: 0 8px;
+  font-size: 11px;
+  font-weight: 700;
   background-color: var(--surface-alt);
   color: var(--ink);
   border: 1px solid var(--hairline-strong);
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
   white-space: nowrap;
   -ms-flex-negative: 0;
@@ -394,14 +437,14 @@ select {
   height: 6px;
   border-radius: 50%;
   background-color: var(--accent);
-  margin-left: 5px;
+  margin-left: 4px;
   vertical-align: 1px;
 }
 
 /* Collapsible Filters Drawer */
 .filters-drawer {
   background-color: var(--surface-alt);
-  border-bottom: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline-strong);
   padding: 10px 10px 8px;
 }
 
@@ -422,7 +465,7 @@ select {
 .filter-label {
   display: block;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--secondary);
   margin-bottom: 3px;
 }
@@ -435,7 +478,7 @@ select {
   background-color: var(--surface);
   color: var(--ink);
   border: 1px solid var(--hairline-strong);
-  border-radius: 3px;
+  border-radius: 2px;
 }
 
 .filters-actions {
@@ -457,9 +500,9 @@ select {
   background-color: var(--surface);
   color: var(--ink);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 5px 10px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
 }
 
@@ -482,19 +525,25 @@ select {
   justify-content: space-between;
   padding: 7px 10px;
   margin-top: 6px;
-  background-color: var(--surface-alt);
+  background-color: var(--surface);
   border: 1px solid var(--hairline);
-  border-radius: 3px;
+  border-left: 3px solid var(--accent);
+  border-radius: 2px;
 }
 
 .saved-bar-text {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--ink);
 }
 
 .saved-bar-actions .action-btn {
   margin-left: 6px;
+}
+
+/* Desktop Featured Spring Highlights Strip (hidden on mobile < 760px) */
+.highlights-strip {
+  display: none;
 }
 
 /* Results summary bar */
@@ -508,10 +557,10 @@ select {
   -webkit-box-pack: justify;
   -ms-flex-pack: justify;
   justify-content: space-between;
-  padding: 3px 0;
+  padding: 2px 0;
   font-size: 11px;
+  line-height: 1.25;
   color: var(--muted);
-  border-bottom: 1px solid var(--hairline);
 }
 
 .venue-chip {
@@ -519,10 +568,10 @@ select {
   background-color: var(--accent-bg);
   color: var(--accent-ink);
   border: 1px solid var(--accent);
-  border-radius: 3px;
+  border-radius: 2px;
   padding: 1px 6px;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .venue-chip-clear {
@@ -536,30 +585,30 @@ select {
   line-height: 1;
 }
 
-/* Timetable date groups & mobile sticky header */
+/* Sculptural Date Banner */
 .date-group {
-  margin-bottom: 6px;
+  margin-bottom: 10px;
 }
 
-.date-header {
+.date-banner {
   position: -webkit-sticky;
   position: sticky;
-  top: 44px;
+  top: 40px;
   z-index: 200;
   background-color: var(--surface-alt);
   color: var(--ink);
   border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--hairline-strong);
-  padding: 4px 8px;
+  padding: 5px 8px;
 }
 
-.date-header.is-holiday {
+.date-banner.is-holiday {
   background-color: var(--accent-bg);
   color: var(--accent-ink);
   border-top-color: var(--accent);
 }
 
-.date-rail-inner {
+.date-banner-inner {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -571,52 +620,65 @@ select {
   justify-content: space-between;
 }
 
-.date-rail-left {
+.date-banner-left {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: baseline;
-  -ms-flex-align: baseline;
-  align-items: baseline;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  min-width: 0;
 }
 
 .date-num {
   font-family: var(--font-serif);
-  font-size: 15px;
+  font-size: 36px;
   font-weight: 700;
-  line-height: 1;
-  margin-right: 6px;
-  letter-spacing: 0.02em;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  margin-right: 9px;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
 }
 
-.date-meta {
-  display: -webkit-inline-box;
-  display: -ms-inline-flexbox;
-  display: inline-flex;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  align-items: center;
+.date-stack {
+  min-width: 0;
 }
 
 .date-mon-dow {
+  display: block;
   font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.date-holiday-lbl {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent-ink);
+  line-height: 1.15;
+  margin-top: 1px;
 }
 
 .date-kanji {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
-  padding: 0 4px;
-  margin-left: 6px;
-  border: 1px solid var(--hairline-strong);
+  width: 22px;
+  height: 22px;
+  line-height: 20px;
+  text-align: center;
+  margin-left: 9px;
+  border: 1px solid var(--ink);
   border-radius: 2px;
   background-color: var(--surface);
   color: var(--ink);
-  line-height: 1.4;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
 }
 
 .date-kanji.is-holiday {
@@ -625,47 +687,89 @@ select {
   color: #FFFFFF;
 }
 
-.date-header-note {
+.date-count {
   font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--accent-ink);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--secondary);
   white-space: nowrap;
+  margin-left: 8px;
 }
 
-/* Timetable row */
-.gig-row {
+.date-banner.is-holiday .date-count {
+  color: var(--accent-ink);
+}
+
+/* 2-Column Gallery Grid (1-col on mobile, 2-col on >= 860px) */
+.date-grid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  margin: 8px 0 2px;
+}
+
+.card-col {
+  width: 100%;
+  padding: 0 0 10px;
+}
+
+/* Livehouse Ticket-Stub Card */
+.ticket-card {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.ticket-card.is-saved {
+  border-left: 3px solid var(--accent);
+}
+
+.ticket-main {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: start;
   -ms-flex-align: start;
   align-items: flex-start;
-  padding: 10px 4px;
-  border-bottom: 1px solid var(--hairline);
-  border-left: 2px solid transparent;
-  background-color: transparent;
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
 }
 
-.gig-row.is-saved {
-  background-color: var(--surface);
-  border-left-color: var(--accent);
-}
-
-/* Gallery-grade Artist Sleeve (56x56 mobile / 64x64 desktop, framed double-hairline mat) */
-.artist-badge {
+.ticket-sleeve {
+  position: relative;
   display: block;
-  width: 56px;
-  height: 56px;
-  padding: 2px;
-  overflow: hidden;
-  border: 1px solid var(--hairline-strong);
-  box-shadow: inset 0 0 0 1px var(--hairline);
+  width: 76px;
+  height: 76px;
+  margin: 8px 0 8px 8px;
+  border: 1px solid var(--hairline);
   border-radius: 2px;
-  background-color: var(--surface);
+  background-color: var(--ink);
+  overflow: hidden;
   -ms-flex-negative: 0;
   flex-shrink: 0;
   line-height: 0;
+}
+
+.artist-slot {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .artist-thumb,
@@ -678,232 +782,144 @@ select {
   object-fit: cover;
 }
 
-.gig-badge {
-  margin-right: 9px;
+.sleeve-stamp {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 1px 4px;
+  border-radius: 2px;
+  line-height: 1.15;
+  pointer-events: none;
 }
 
-.tbd-badge {
-  width: 44px;
-  height: 44px;
-  margin-right: 10px;
+.sleeve-stamp-fest {
+  background-color: #141312;
+  color: #FBF9F5;
+  border: 1px solid rgba(251, 249, 245, 0.35);
 }
 
-.sheet-badge {
-  width: 32px;
-  height: 32px;
-  padding: 1px;
-  margin-right: 9px;
+.sleeve-stamp-overseas {
+  background-color: var(--accent);
+  color: #FFFFFF;
 }
 
-.gig-time {
-  width: 44px;
-  -ms-flex-negative: 0;
-  flex-shrink: 0;
-  padding-right: 6px;
-  text-align: left;
-  font-variant-numeric: tabular-nums;
+.sleeve-stamp-bottom {
+  top: auto;
+  bottom: 3px;
 }
 
-.gig-start {
-  display: block;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.25;
-}
-
-.gig-start.is-tba {
-  color: var(--muted);
-  font-weight: 600;
-  font-size: 11px;
-}
-
-.gig-open {
-  display: block;
-  font-size: 10px;
-  color: var(--muted);
-  line-height: 1.25;
-  margin-top: 1px;
-}
-
-.gig-main {
+.ticket-body {
   -webkit-box-flex: 1;
   -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 0;
+  padding: 7px 9px 7px 9px;
 }
 
-.gig-head {
-  line-height: 1.3;
-}
-
-.gig-band {
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--ink);
-  word-wrap: break-word;
-}
-
-.gig-band-jp {
-  font-size: 11px;
-  color: var(--secondary);
-  margin-left: 5px;
-  font-weight: 500;
-}
-
-.fest-stamp {
-  display: inline-block;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 1px 4px;
-  margin-left: 6px;
-  border: 1px solid var(--accent);
-  color: var(--accent-ink);
-  background-color: var(--accent-bg);
-  border-radius: 2px;
-  line-height: 1.2;
-  vertical-align: 1px;
-}
-
-.gig-title {
-  font-size: 12px;
-  color: var(--secondary);
-  margin-top: 2px;
-  word-wrap: break-word;
-}
-
-.gig-venue-line {
-  font-size: 12px;
-  color: var(--ink);
-  margin-top: 3px;
-}
-
-.gig-venue-name {
-  font-weight: 600;
-}
-
-.gig-city {
-  color: var(--secondary);
-}
-
-.gig-station {
-  display: block;
-  font-size: 11px;
-  color: var(--muted);
-  margin-top: 1px;
-}
-
-.gig-notes {
-  font-size: 11px;
-  color: var(--secondary);
-  margin-top: 2px;
-}
-
-.gig-meta-row {
+.ticket-top {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
-  flex-wrap: wrap;
   -webkit-box-align: center;
   -ms-flex-align: center;
   align-items: center;
-  margin-top: 5px;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  margin-bottom: 2px;
 }
 
-.gig-price {
-  font-size: 11px;
-  color: var(--secondary);
-  margin-right: 8px;
-  margin-bottom: 3px;
-}
-
-.gig-tag {
-  display: inline-block;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 1px 5px;
-  border-radius: 2px;
-  margin-right: 5px;
-  margin-bottom: 3px;
-  border: 1px solid var(--hairline-strong);
-  color: var(--secondary);
-  background-color: var(--surface-alt);
-}
-
-.gig-tag-overseas {
-  border-color: var(--accent);
-  color: var(--accent-ink);
-  background-color: var(--accent-bg);
-}
-
-.gig-tag-soldout {
-  border-color: var(--hairline-strong);
-  color: var(--muted);
-  text-decoration: line-through;
-}
-
-.gig-links {
+.ticket-top-left {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
-  flex-wrap: wrap;
-  margin-top: 2px;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  min-width: 0;
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  overflow: hidden;
 }
 
-.tkt-link {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 600;
-  padding: 2px 7px;
-  margin-right: 5px;
-  margin-bottom: 3px;
-  border: 1px solid var(--hairline-strong);
-  border-radius: 2px;
-  background-color: var(--surface);
+.ticket-time {
+  font-size: 12px;
+  font-weight: 800;
   color: var(--ink);
+  white-space: nowrap;
+  margin-right: 5px;
+}
+
+.ticket-time.is-tba {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.ticket-open {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-right: 6px;
+  white-space: nowrap;
+}
+
+.city-stamp {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 1px 5px;
+  border: 1px solid var(--indigo);
+  color: var(--indigo);
+  background-color: var(--indigo-bg);
+  border-radius: 2px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.ticket-top-actions {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  margin-left: 6px;
+}
+
+.map-row-btn {
+  padding: 2px 6px;
+  margin-right: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  border: 1px solid var(--hairline-strong);
+  background-color: var(--surface-alt);
+  color: var(--ink);
+  border-radius: 2px;
+  cursor: pointer;
   line-height: 1.3;
 }
 
-.tkt-link:hover {
-  border-color: var(--accent);
-  color: var(--accent-ink);
-  text-decoration: none;
-}
-
-.tkt-link.is-overseas {
-  border-color: var(--accent);
-  background-color: var(--accent-bg);
-  color: var(--accent-ink);
-}
-
-.gig-actions {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -ms-flex-direction: column;
-  flex-direction: column;
-  -webkit-box-align: end;
-  -ms-flex-align: end;
-  align-items: flex-end;
-  -ms-flex-negative: 0;
-  flex-shrink: 0;
-  margin-left: 7px;
+.map-row-btn:hover {
+  border-color: var(--ink);
 }
 
 .save-btn {
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   border: 1px solid var(--hairline-strong);
   background-color: var(--surface);
   color: var(--muted);
-  border-radius: 3px;
-  font-size: 14px;
+  border-radius: 2px;
+  font-size: 13px;
   line-height: 1;
   cursor: pointer;
   padding: 0;
@@ -915,47 +931,250 @@ select {
   color: #FFFFFF;
 }
 
-.map-row-btn {
-  margin-top: 5px;
-  padding: 2px 6px;
-  font-size: 10px;
+.ticket-band-row {
+  line-height: 1.2;
+  word-wrap: break-word;
+}
+
+.ticket-band {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.ticket-band-jp {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-left: 5px;
+}
+
+.ticket-title {
+  font-size: 12px;
+  color: var(--secondary);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticket-venue-row {
+  font-size: 11px;
+  color: var(--ink);
+  margin-top: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticket-venue-name {
+  font-weight: 700;
+}
+
+.ticket-station {
+  color: var(--indigo);
   font-weight: 600;
+}
+
+.ticket-details-row {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.details-btn {
   border: 1px solid var(--hairline-strong);
   background-color: var(--surface-alt);
   color: var(--secondary);
-  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  margin-right: 5px;
+  border-radius: 2px;
   cursor: pointer;
+  line-height: 1.3;
 }
 
-.map-row-btn:hover {
-  color: var(--ink);
+.details-btn:hover,
+.details-btn.is-open {
   border-color: var(--ink);
+  color: var(--ink);
+}
+
+.gig-tag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1px 5px;
+  border-radius: 2px;
+  margin-right: 4px;
+  border: 1px solid var(--hairline-strong);
+  color: var(--secondary);
+  background-color: var(--surface-alt);
+  line-height: 1.3;
+}
+
+.gig-tag-soldout {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  text-decoration: line-through;
+}
+
+.ticket-notes {
+  margin-top: 5px;
+  padding: 5px 7px;
+  font-size: 11px;
+  line-height: 1.38;
+  color: var(--secondary);
+  background-color: var(--surface-alt);
+  border-left: 2px solid var(--ink);
+  border-radius: 0 2px 2px 0;
+  word-wrap: break-word;
+}
+
+/* Dashed Ticket Perforation Footer */
+.ticket-footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  padding: 5px 9px;
+  border-top: 1px dashed var(--hairline-strong);
+  background-color: var(--surface);
+}
+
+.ticket-price {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-right: 8px;
+  line-height: 1.3;
+}
+
+.ticket-price.is-tba {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.ticket-links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-left: auto;
+}
+
+.tkt-link {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  margin-left: 4px;
+  margin-top: 1px;
+  margin-bottom: 1px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background-color: transparent;
+  color: var(--ink);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.tkt-link:first-child {
+  margin-left: 0;
+}
+
+.tkt-link:hover {
+  background-color: var(--ink);
+  color: var(--surface);
+  text-decoration: none;
+}
+
+.tkt-link.is-overseas {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: #FFFFFF;
+}
+
+.tkt-link.is-overseas:hover {
+  background-color: var(--accent-ink);
+  border-color: var(--accent-ink);
+  color: #FFFFFF;
+}
+
+/* Compact List Mode Overrides */
+.schedule-list.is-list-mode .date-grid {
+  margin: 6px 0 6px;
+}
+
+.schedule-list.is-list-mode .card-col {
+  width: 100%;
+  padding: 0 0 6px;
+}
+
+.schedule-list.is-list-mode .ticket-sleeve {
+  width: 56px;
+  height: 56px;
+  margin: 7px 0 7px 7px;
+}
+
+.schedule-list.is-list-mode .ticket-band {
+  font-size: 15px;
+}
+
+.schedule-list.is-list-mode .ticket-body {
+  padding: 6px 9px;
+}
+
+.schedule-list.is-list-mode .ticket-footer {
+  padding: 4px 9px;
 }
 
 /* Show all button */
 .show-all-wrap {
-  padding: 16px 0 8px;
+  padding: 14px 0 6px;
   text-align: center;
 }
 
 .show-all-btn {
   display: inline-block;
   width: 100%;
-  max-width: 340px;
+  max-width: 360px;
   padding: 10px 16px;
   font-size: 13px;
-  font-weight: 700;
-  background-color: var(--surface-alt);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background-color: var(--surface);
   color: var(--ink);
-  border: 1px solid var(--hairline-strong);
-  border-radius: 3px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
   cursor: pointer;
 }
 
 .show-all-btn:hover {
   background-color: var(--btn-bg);
   color: var(--btn-fg);
-  border-color: var(--btn-bg);
+  box-shadow: 3px 3px 0 var(--accent);
 }
 
 .empty-state {
@@ -963,7 +1182,9 @@ select {
   text-align: center;
   color: var(--secondary);
   font-size: 13px;
-  border-bottom: 1px solid var(--hairline);
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 2px;
 }
 
 /* TBD Section */
@@ -973,21 +1194,27 @@ select {
   border-top: 2px solid var(--ink);
 }
 
-.tbd-section::before {
-  content: "";
-  display: block;
-  border-top: 1px solid var(--hairline-strong);
-  margin-top: -12px;
-  margin-bottom: 12px;
-}
-
 .section-heading {
   margin: 0 0 10px;
   font-family: var(--font-serif);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--ink);
+}
+
+.tbd-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  margin: 0 -6px;
+}
+
+.tbd-col {
+  width: 100%;
+  padding: 0 6px 10px;
 }
 
 .tbd-item {
@@ -997,8 +1224,24 @@ select {
   -webkit-box-align: start;
   -ms-flex-align: start;
   align-items: flex-start;
-  padding: 9px 4px;
-  border-bottom: 1px solid var(--hairline);
+  width: 100%;
+  padding: 9px 10px;
+  background-color: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+}
+
+.tbd-badge {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin-right: 10px;
+  border: 1px solid var(--hairline);
+  border-radius: 2px;
+  overflow: hidden;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  line-height: 0;
 }
 
 .tbd-body {
@@ -1010,13 +1253,13 @@ select {
 
 .tbd-head {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--ink);
 }
 
 .tbd-window {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent-ink);
   margin-top: 2px;
 }
@@ -1031,7 +1274,7 @@ select {
   display: inline-block;
   margin-top: 4px;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* Map View — Mobile 2-row toolbar to prevent overlap */
@@ -1072,10 +1315,10 @@ select {
   background-color: var(--surface);
   color: var(--secondary);
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 4px 8px;
   margin-right: 4px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
   white-space: nowrap;
   -ms-flex-negative: 0;
@@ -1110,7 +1353,7 @@ select {
 
 .map-count {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--secondary);
   margin-right: 8px;
   white-space: nowrap;
@@ -1118,12 +1361,12 @@ select {
 
 .tile-pill {
   border: 1px solid var(--hairline-strong);
-  background-color: var(--surface-alt);
+  background-color: var(--surface);
   color: var(--ink);
   font-size: 11px;
   font-weight: 700;
   padding: 3px 8px;
-  border-radius: 3px;
+  border-radius: 2px;
   cursor: pointer;
 }
 
@@ -1171,10 +1414,10 @@ html.dark .leaflet-tile-pane {
 .fallback-notice {
   font-size: 12px;
   color: var(--secondary);
-  background-color: var(--surface-alt);
+  background-color: var(--surface);
   border: 1px solid var(--hairline);
   padding: 8px 10px;
-  border-radius: 3px;
+  border-radius: 2px;
   margin-bottom: 12px;
 }
 
@@ -1185,7 +1428,7 @@ html.dark .leaflet-tile-pane {
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--accent-ink);
-  border-bottom: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline-strong);
   padding-bottom: 3px;
 }
 
@@ -1211,14 +1454,14 @@ html.dark .leaflet-tile-pane {
 
 .fallback-venue-links a {
   margin-right: 10px;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* Venue Detail Sheet */
 .venue-sheet {
   margin-top: 10px;
   background-color: var(--surface);
-  border: 1px solid var(--hairline-strong);
+  border: 1px solid var(--hairline);
   border-top: 2px solid var(--ink);
   border-radius: 3px;
   padding: 12px;
@@ -1264,7 +1507,7 @@ html.dark .leaflet-tile-pane {
   color: var(--ink);
   width: 28px;
   height: 28px;
-  border-radius: 3px;
+  border-radius: 2px;
   font-size: 16px;
   line-height: 1;
   cursor: pointer;
@@ -1292,7 +1535,7 @@ html.dark .leaflet-tile-pane {
 .sheet-station-lbl {
   display: block;
   font-size: 9px;
-  font-weight: 700;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent-ink);
@@ -1324,12 +1567,12 @@ html.dark .leaflet-tile-pane {
 .sheet-actions button {
   display: inline-block;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 5px 9px;
   margin-right: 6px;
   margin-bottom: 6px;
   border: 1px solid var(--hairline-strong);
-  border-radius: 3px;
+  border-radius: 2px;
   background-color: var(--surface-alt);
   color: var(--ink);
   cursor: pointer;
@@ -1343,7 +1586,7 @@ html.dark .leaflet-tile-pane {
 
 .sheet-shows {
   margin-top: 6px;
-  border-top: 1px solid var(--hairline);
+  border-top: 1px dashed var(--hairline-strong);
 }
 
 .sheet-show-item {
@@ -1364,6 +1607,19 @@ html.dark .leaflet-tile-pane {
   border-bottom: 0;
 }
 
+.sheet-badge {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin-right: 9px;
+  border: 1px solid var(--hairline);
+  border-radius: 2px;
+  overflow: hidden;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
 .sheet-show-main {
   -webkit-box-flex: 1;
   -ms-flex: 1 1 auto;
@@ -1374,19 +1630,24 @@ html.dark .leaflet-tile-pane {
 
 .sheet-show-date {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--accent-ink);
 }
 
 .sheet-show-band {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--ink);
 }
 
 .sheet-show-title {
   font-size: 11px;
   color: var(--secondary);
+}
+
+.sheet-show-main .ticket-links {
+  margin-left: 0;
+  margin-top: 4px;
 }
 
 /* Footer */
@@ -1425,14 +1686,14 @@ html.dark .leaflet-tile-pane {
   background-color: var(--btn-bg);
   color: var(--btn-fg);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 8px 14px;
-  border-radius: 3px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  border-radius: 2px;
+  box-shadow: 3px 3px 0 var(--accent);
   white-space: nowrap;
 }
 
-/* Tablet & Desktop enhancements */
+/* Tablet & Desktop Sleeve & Control Refinements (680px+) */
 @media (min-width: 680px) {
   .wrap {
     padding: 0 24px;
@@ -1447,41 +1708,31 @@ html.dark .leaflet-tile-pane {
     font-size: 13px;
   }
 
-  .gig-row {
-    padding: 12px 10px 12px 8px;
+  .ticket-sleeve {
+    width: 96px;
+    height: 96px;
+    margin: 10px 0 10px 10px;
   }
 
-  .gig-row:hover {
-    border-left-color: var(--accent);
-    background-color: var(--surface);
+  .ticket-body {
+    padding: 10px 12px 9px 11px;
   }
 
-  .gig-time {
-    width: 58px;
+  .ticket-band {
+    font-size: 18px;
   }
 
-  .gig-badge {
-    width: 64px;
-    height: 64px;
-    margin-right: 14px;
+  .ticket-footer {
+    padding: 6px 12px;
   }
 
-  .gig-actions {
-    -webkit-box-orient: horizontal;
-    -webkit-box-direction: normal;
-    -ms-flex-direction: row;
-    flex-direction: row;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    align-items: center;
+  .save-btn {
+    width: 26px;
+    height: 26px;
   }
 
-  .map-row-btn {
-    margin-top: 0;
-    margin-right: 6px;
-    -webkit-box-ordinal-group: 0;
-    -ms-flex-order: -1;
-    order: -1;
+  .tbd-col {
+    width: 50%;
   }
 
   .map-toolbar {
@@ -1513,90 +1764,156 @@ html.dark .leaflet-tile-pane {
   }
 }
 
-/* Desktop Asymmetric Editorial Date Rail (760px+) */
+/* Desktop Featured Spring Highlights Strip (760px+) */
 @media (min-width: 760px) {
-  .date-group {
+  .highlights-strip {
+    display: block;
+    margin: 10px 0 4px;
+  }
+
+  .highlights-head {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+
+  .highlights-grid {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: start;
-    -ms-flex-align: start;
-    align-items: flex-start;
-    margin-bottom: 20px;
+    margin: 0 -6px;
   }
 
-  .date-header {
-    width: 126px;
-    -ms-flex-negative: 0;
-    flex-shrink: 0;
-    position: -webkit-sticky;
-    position: sticky;
-    top: 54px;
-    z-index: 150;
-    background-color: transparent;
-    border-top: 2px solid var(--ink);
-    border-bottom: 0;
-    padding: 10px 14px 10px 0;
-    margin-right: 16px;
+  .highlight-col {
+    width: 25%;
+    padding: 0 6px;
   }
 
-  .date-header.is-holiday {
-    background-color: transparent;
-    border-top-color: var(--accent);
-    color: var(--accent-ink);
-  }
-
-  .date-rail-inner {
-    display: block;
-  }
-
-  .date-rail-left {
-    display: block;
-  }
-
-  .date-num {
-    display: block;
-    font-size: 40px;
-    font-weight: 600;
-    line-height: 0.95;
-    letter-spacing: -0.02em;
-    margin-right: 0;
-    margin-bottom: 6px;
-  }
-
-  .date-meta {
+  .highlight-card {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
     -webkit-box-align: center;
     -ms-flex-align: center;
     align-items: center;
-    -ms-flex-wrap: wrap;
-    flex-wrap: wrap;
+    width: 100%;
+    height: 76px;
+    padding: 4px 8px 4px 4px;
+    background-color: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 3px;
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    -webkit-transition: border-color 0.14s ease, box-shadow 0.14s ease, -webkit-transform 0.14s ease;
+    transition: border-color 0.14s ease, box-shadow 0.14s ease, transform 0.14s ease;
   }
 
-  .date-kanji {
-    margin-left: 6px;
+  .highlight-card:hover {
+    border-color: var(--ink);
+    box-shadow: 3px 3px 0 var(--ink);
+    -webkit-transform: translateY(-1px);
+    transform: translateY(-1px);
   }
 
-  .date-header-note {
+  .highlight-thumb {
     display: block;
-    margin-top: 5px;
-    white-space: normal;
-    line-height: 1.3;
+    width: 66px;
+    height: 66px;
+    border: 1px solid var(--hairline);
+    border-radius: 2px;
+    background-color: var(--ink);
+    overflow: hidden;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    line-height: 0;
+    margin-right: 9px;
   }
 
-  .date-rows {
+  .highlight-meta {
+    display: block;
     -webkit-box-flex: 1;
     -ms-flex: 1 1 auto;
     flex: 1 1 auto;
     min-width: 0;
-    border-top: 1px solid var(--hairline-strong);
+  }
+
+  .highlight-title {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.25;
+  }
+
+  .highlight-date {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--accent-ink);
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .highlight-city {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--indigo);
+    margin-top: 1px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .date-banner {
+    padding: 7px 12px;
   }
 }
 
-/* Desktop Side-by-Side Map + Venue Detail Sheet (860px+) */
+/* Desktop 2-Column Editorial Ticket-Stub Gallery + Side-by-Side Map (860px+) */
 @media (min-width: 860px) {
+  .date-grid {
+    margin: 12px -8px 6px;
+  }
+
+  .date-grid .card-col {
+    width: 50%;
+    padding: 0 8px 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+
+  .ticket-card {
+    -webkit-transition: border-color 0.14s ease, box-shadow 0.14s ease, -webkit-transform 0.14s ease;
+    transition: border-color 0.14s ease, box-shadow 0.14s ease, transform 0.14s ease;
+  }
+
+  .ticket-card:hover {
+    border-color: var(--ink);
+    box-shadow: 3px 3px 0 var(--ink);
+    -webkit-transform: translateY(-1px);
+    transform: translateY(-1px);
+  }
+
+  .schedule-list.is-list-mode .date-grid {
+    margin: 8px 0 8px;
+  }
+
+  .schedule-list.is-list-mode .card-col {
+    width: 100%;
+    padding: 0 0 8px;
+  }
+
   .map-layout.has-sheet {
     display: -webkit-box;
     display: -ms-flexbox;
@@ -1664,6 +1981,10 @@ html.dark .leaflet-tile-pane {
         <div class="search-field">
           <input type="search" id="search-input" class="search-input" placeholder="Band, venue, city, station..." aria-label="Search concerts" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         </div>
+        <div class="view-switch" role="group" aria-label="Layout mode">
+          <button type="button" class="view-switch-btn is-active" id="btn-mode-gallery" data-layout-mode="gallery" aria-pressed="true">Gallery</button>
+          <button type="button" class="view-switch-btn" id="btn-mode-list" data-layout-mode="list" aria-pressed="false">List</button>
+        </div>
         <button type="button" id="btn-filters" class="filters-btn" aria-expanded="false" aria-controls="filters-drawer">Filters<span id="filter-badge" class="filter-badge" hidden></span></button>
       </div>
 
@@ -1711,6 +2032,8 @@ html.dark .leaflet-tile-pane {
           <button type="button" id="btn-clear-saved" class="action-btn">Clear</button>
         </div>
       </div>
+
+      <section id="highlights-strip" class="highlights-strip" aria-label="Featured Spring Highlights" hidden></section>
 
       <div class="results-bar" id="results-bar">
         <span id="results-summary" class="results-summary"></span>
@@ -1775,7 +2098,7 @@ html.dark .leaflet-tile-pane {
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>Times in JST · Most live houses charge ¥600 drink fee at door</span>
-      <span><a href="guide.html">Printable Shiori Guide (No-JS)</a></span>
+      <span><a href="guide.html">Printable Shiori Zine (No-JS)</a></span>
     </div>
   </footer>
 
@@ -1792,10 +2115,39 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
   var DEFAULT_FG = '#F5F2EB';
   var DEFAULT_AC = '#B8292F';
 
+  var FONT_SERIF = "'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif";
+  var FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
+
   var SHAPE_ALIAS = {
     seal: 'hanko',
     crest: 'diamond',
     frame: 'tanzaku'
+  };
+
+  var SHAPE_KANJI = {
+    eclipse: '影',
+    rings: '響',
+    diamond: '華',
+    hanko: '祭',
+    slash: '黒',
+    crescent: '月',
+    ripple: '音',
+    grid: '夜',
+    sunburst: '光',
+    tanzaku: '紅'
+  };
+
+  var SHAPE_STAGE = {
+    eclipse:  { cx: 38, cy: 52, sx: 7,  sy: 12, sa: 'start', narrow: false },
+    rings:    { cx: 52, cy: 48, sx: 89, sy: 89, sa: 'end',   narrow: false },
+    diamond:  { cx: 48, cy: 48, sx: 89, sy: 13, sa: 'end',   narrow: true  },
+    hanko:    { cx: 48, cy: 39, sx: 78, sy: 20, sa: 'end',   narrow: false },
+    slash:    { cx: 48, cy: 48, sx: 7,  sy: 13, sa: 'start', narrow: false },
+    crescent: { cx: 46, cy: 48, sx: 7,  sy: 12, sa: 'start', narrow: false },
+    ripple:   { cx: 52, cy: 54, sx: 6,  sy: 12, sa: 'start', narrow: false },
+    grid:     { cx: 48, cy: 48, sx: 89, sy: 14, sa: 'end',   narrow: false },
+    sunburst: { cx: 48, cy: 46, sx: 7,  sy: 12, sa: 'start', narrow: false },
+    tanzaku:  { cx: 44, cy: 48, sx: 6,  sy: 13, sa: 'start', narrow: true  }
   };
 
   function escAttr(s) {
@@ -1816,143 +2168,207 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     if (SHAPE_ALIAS.hasOwnProperty(s)) {
       return SHAPE_ALIAS[s];
     }
-    return s;
+    if (SHAPE_STAGE.hasOwnProperty(s)) {
+      return s;
+    }
+    return 'eclipse';
+  }
+
+  function watermarkMarkup(shape, fg) {
+    var f = escAttr(fg);
+    var kanji = SHAPE_KANJI[shape] || '影';
+    if (shape === 'eclipse') {
+      return '<text x="90" y="88" text-anchor="end" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.13" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'rings') {
+      return '<text x="10" y="84" text-anchor="start" font-size="82" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'diamond') {
+      return '<text x="48" y="82" text-anchor="middle" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.13" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'hanko') {
+      return '<text x="52" y="70" text-anchor="middle" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'slash') {
+      return '<text x="8" y="78" text-anchor="start" font-size="86" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'crescent') {
+      return '<text x="88" y="86" text-anchor="end" font-size="86" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'ripple') {
+      return '<text x="6" y="90" text-anchor="start" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'grid') {
+      return '<text x="88" y="84" text-anchor="end" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    if (shape === 'sunburst') {
+      return '<text x="88" y="88" text-anchor="end" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
+    }
+    return '<text x="44" y="84" text-anchor="middle" font-size="84" font-weight="900" fill="' + f + '" fill-opacity="0.14" font-family="' + FONT_SERIF + '">' + kanji + '</text>';
   }
 
   function motifMarkup(shape, bg, fg, ac) {
     var b = escAttr(bg);
     var f = escAttr(fg);
     var a = escAttr(ac);
+    var wm = watermarkMarkup(shape, fg);
 
     if (shape === 'eclipse') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="34" cy="30" r="21" fill="' + a + '" fill-opacity="0.18" stroke="' + a + '" stroke-width="2"/>' +
-        '<circle cx="29" cy="34" r="18" fill="' + b + '" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.32"/>' +
-        '<circle cx="50" cy="14" r="1.8" fill="' + a + '"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="44" y="0" width="52" height="54" fill="' + a + '"/>' +
+        '<circle cx="56" cy="40" r="36" fill="' + a + '" fill-opacity="0.28" stroke="' + a + '" stroke-width="2.5"/>' +
+        wm +
+        '<circle cx="38" cy="52" r="29" fill="' + b + '" stroke="' + f + '" stroke-width="1" stroke-opacity="0.45"/>' +
+        '<line x1="0" y1="16" x2="96" y2="16" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<line x1="44" y1="0" x2="44" y2="54" stroke="' + b + '" stroke-width="1.5"/>' +
+        '<circle cx="78" cy="10" r="2.2" fill="' + b + '"/>';
     }
     if (shape === 'rings') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="32" cy="32" r="26" fill="none" stroke="' + a + '" stroke-width="0.75" stroke-opacity="0.5"/>' +
-        '<circle cx="24" cy="32" r="16" fill="none" stroke="' + a + '" stroke-width="1.75"/>' +
-        '<circle cx="40" cy="32" r="16" fill="none" stroke="' + f + '" stroke-width="1.2" stroke-opacity="0.48"/>' +
-        '<circle cx="32" cy="32" r="12.5" fill="' + b + '"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="0" width="30" height="96" fill="' + a + '"/>' +
+        wm +
+        '<circle cx="52" cy="48" r="42" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<circle cx="52" cy="48" r="32" fill="none" stroke="' + a + '" stroke-width="3.5"/>' +
+        '<circle cx="52" cy="48" r="24" fill="' + b + '" stroke="' + f + '" stroke-width="1" stroke-opacity="0.55"/>' +
+        '<line x1="0" y1="48" x2="28" y2="48" stroke="' + b + '" stroke-width="1.5"/>' +
+        '<line x1="76" y1="48" x2="96" y2="48" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<line x1="52" y1="0" x2="52" y2="16" stroke="' + a + '" stroke-width="1.5"/>';
     }
     if (shape === 'diamond') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<rect x="4" y="4" width="56" height="56" fill="none" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.22"/>' +
-        '<polygon points="32,5 59,32 32,59 5,32" fill="none" stroke="' + a + '" stroke-width="2"/>' +
-        '<polygon points="32,12 52,32 32,52 12,32" fill="' + b + '" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
-        '<path d="M32 2v7M32 55v7M2 32h7M55 32h7" stroke="' + a + '" stroke-width="1.5"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<polygon points="0,0 44,0 0,44" fill="' + a + '"/>' +
+        '<polygon points="96,52 96,96 52,96" fill="' + a + '"/>' +
+        wm +
+        '<polygon points="48,10 86,48 48,86 10,48" fill="none" stroke="' + a + '" stroke-width="2.5"/>' +
+        '<polygon points="48,18 78,48 48,78 18,48" fill="' + b + '" stroke="' + f + '" stroke-width="0.95" stroke-opacity="0.5"/>' +
+        '<path d="M48 0v10M48 86v10M0 48h10M86 48h10" stroke="' + a + '" stroke-width="1.5"/>' +
+        '<line x1="0" y1="18" x2="96" y2="18" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.28"/>';
     }
     if (shape === 'hanko') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<path d="M10 6h44l4 4v44l-4 4H10l-4-4V10z" fill="none" stroke="' + a + '" stroke-width="2.75"/>' +
-        '<path d="M13 10h38l3 3v38l-3 3H13l-3-3V13z" fill="none" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.45"/>' +
-        '<path d="M5 17h5M54 17h5M5 47h5M54 47h5" stroke="' + b + '" stroke-width="1.75"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="70" width="96" height="26" fill="' + a + '"/>' +
+        wm +
+        '<path d="M10 6h76l4 4v56H6V10z" fill="' + b + '" stroke="' + a + '" stroke-width="3.75"/>' +
+        '<rect x="15" y="11" width="66" height="49" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
+        '<path d="M4 24h6M86 24h6M4 44h6M86 44h6" stroke="' + b + '" stroke-width="2.5"/>' +
+        '<rect x="10" y="81" width="24" height="3" fill="' + b + '"/>';
     }
     if (shape === 'slash') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<polygon points="38,0 64,0 64,26" fill="' + a + '"/>' +
-        '<polygon points="0,40 0,64 24,64" fill="' + a + '"/>' +
-        '<line x1="0" y1="36" x2="36" y2="0" stroke="' + f + '" stroke-width="1" stroke-opacity="0.35"/>' +
-        '<line x1="28" y1="64" x2="64" y2="28" stroke="' + f + '" stroke-width="1" stroke-opacity="0.35"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<polygon points="34,0 96,0 96,62" fill="' + a + '"/>' +
+        '<polygon points="0,58 0,96 38,96" fill="' + a + '"/>' +
+        wm +
+        '<line x1="0" y1="50" x2="50" y2="0" stroke="' + f + '" stroke-width="1.2" stroke-opacity="0.5"/>' +
+        '<line x1="46" y1="96" x2="96" y2="46" stroke="' + f + '" stroke-width="1.2" stroke-opacity="0.5"/>' +
+        '<line x1="0" y1="78" x2="96" y2="78" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.3"/>' +
+        '<circle cx="80" cy="16" r="2.2" fill="' + b + '"/>';
     }
     if (shape === 'crescent') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="32" cy="32" r="26" fill="none" stroke="' + f + '" stroke-width="0.65" stroke-opacity="0.25"/>' +
-        '<path d="M24 10A22 22 0 0 0 24 54A14 22 0 0 1 24 10z" fill="' + a + '"/>' +
-        '<path d="M40 10A22 22 0 0 1 40 54A14 22 0 0 0 40 10z" fill="' + f + '" fill-opacity="0.32"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="56" y="0" width="40" height="96" fill="' + a + '"/>' +
+        wm +
+        '<path d="M46 10A38 38 0 0 0 46 86A26 38 0 0 1 46 10z" fill="' + a + '"/>' +
+        '<path d="M56 14A34 34 0 0 1 56 82A22 34 0 0 0 56 14z" fill="' + b + '"/>' +
+        '<circle cx="46" cy="48" r="22" fill="' + b + '" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
+        '<line x1="0" y1="16" x2="56" y2="16" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.32"/>' +
+        '<line x1="56" y1="16" x2="96" y2="16" stroke="' + b + '" stroke-width="1.5"/>';
     }
     if (shape === 'ripple') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<circle cx="32" cy="32" r="28" fill="none" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.24"/>' +
-        '<circle cx="32" cy="32" r="23" fill="none" stroke="' + a + '" stroke-width="1.4" stroke-opacity="0.85"/>' +
-        '<circle cx="32" cy="32" r="18" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.45"/>' +
-        '<circle cx="32" cy="32" r="13.5" fill="' + b + '" stroke="' + a + '" stroke-width="1"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="0" width="96" height="18" fill="' + a + '"/>' +
+        '<rect x="0" y="0" width="26" height="18" fill="' + b + '"/>' +
+        wm +
+        '<circle cx="52" cy="54" r="48" fill="none" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.26"/>' +
+        '<circle cx="52" cy="54" r="39" fill="none" stroke="' + a + '" stroke-width="2.2"/>' +
+        '<circle cx="52" cy="54" r="30" fill="none" stroke="' + f + '" stroke-width="1" stroke-opacity="0.45"/>' +
+        '<circle cx="52" cy="54" r="22" fill="' + b + '" stroke="' + a + '" stroke-width="1.6"/>' +
+        '<line x1="0" y1="18" x2="96" y2="18" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.4"/>' +
+        '<line x1="0" y1="54" x2="30" y2="54" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.32"/>';
     }
     if (shape === 'grid') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<rect x="4" y="4" width="56" height="56" fill="none" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
-        '<rect x="4" y="4" width="12" height="12" fill="' + a + '"/>' +
-        '<rect x="48" y="48" width="12" height="12" fill="' + a + '" fill-opacity="0.65"/>' +
-        '<line x1="16" y1="4" x2="16" y2="60" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="48" y1="4" x2="48" y2="60" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="4" y1="16" x2="60" y2="16" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="4" y1="48" x2="60" y2="48" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="4" y1="32" x2="16" y2="32" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>' +
-        '<line x1="32" y1="48" x2="32" y2="60" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.32"/>';
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="0" width="22" height="22" fill="' + a + '"/>' +
+        '<rect x="74" y="22" width="22" height="26" fill="' + a + '"/>' +
+        '<rect x="74" y="74" width="22" height="22" fill="' + a + '"/>' +
+        wm +
+        '<line x1="22" y1="0" x2="22" y2="96" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="74" y1="0" x2="74" y2="96" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="0" y1="22" x2="96" y2="22" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="0" y1="74" x2="96" y2="74" stroke="' + f + '" stroke-width="1" stroke-opacity="0.42"/>' +
+        '<line x1="0" y1="48" x2="22" y2="48" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>' +
+        '<line x1="48" y1="74" x2="48" y2="96" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.35"/>';
     }
     if (shape === 'sunburst') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<g stroke="' + a + '" stroke-width="1.35" stroke-linecap="butt">' +
-        '<line x1="49.5" y1="32" x2="60.5" y2="32"/>' +
-        '<line x1="47.2" y1="40.8" x2="56.7" y2="46.2"/>' +
-        '<line x1="40.8" y1="47.2" x2="46.2" y2="56.7"/>' +
-        '<line x1="32" y1="49.5" x2="32" y2="60.5"/>' +
-        '<line x1="23.2" y1="47.2" x2="17.8" y2="56.7"/>' +
-        '<line x1="16.8" y1="40.8" x2="7.3" y2="46.2"/>' +
-        '<line x1="14.5" y1="32" x2="3.5" y2="32"/>' +
-        '<line x1="16.8" y1="23.2" x2="7.3" y2="17.8"/>' +
-        '<line x1="23.2" y1="16.8" x2="17.8" y2="7.3"/>' +
-        '<line x1="32" y1="14.5" x2="32" y2="3.5"/>' +
-        '<line x1="40.8" y1="16.8" x2="46.2" y2="7.3"/>' +
-        '<line x1="47.2" y1="23.2" x2="56.7" y2="17.8"/>' +
+      return '<rect width="96" height="96" fill="' + b + '"/>' +
+        '<rect x="0" y="76" width="38" height="20" fill="' + a + '"/>' +
+        wm +
+        '<g stroke="' + a + '" stroke-width="2.4" stroke-linecap="butt">' +
+        '<line x1="48" y1="46" x2="106" y2="46"/>' +
+        '<line x1="48" y1="46" x2="98" y2="75"/>' +
+        '<line x1="48" y1="46" x2="77" y2="96"/>' +
+        '<line x1="48" y1="46" x2="48" y2="104"/>' +
+        '<line x1="48" y1="46" x2="19" y2="96"/>' +
+        '<line x1="48" y1="46" x2="-2" y2="75"/>' +
+        '<line x1="48" y1="46" x2="-10" y2="46"/>' +
+        '<line x1="48" y1="46" x2="-2" y2="17"/>' +
+        '<line x1="48" y1="46" x2="19" y2="-4"/>' +
+        '<line x1="48" y1="46" x2="48" y2="-12"/>' +
+        '<line x1="48" y1="46" x2="77" y2="-4"/>' +
+        '<line x1="48" y1="46" x2="98" y2="17"/>' +
         '</g>' +
-        '<circle cx="32" cy="32" r="15.5" fill="' + b + '" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.45"/>' +
-        '<circle cx="32" cy="19.5" r="1.5" fill="' + a + '"/>';
+        '<circle cx="48" cy="46" r="23" fill="' + b + '" stroke="' + f + '" stroke-width="1" stroke-opacity="0.55"/>' +
+        '<line x1="0" y1="76" x2="96" y2="76" stroke="' + f + '" stroke-width="0.9" stroke-opacity="0.4"/>' +
+        '<line x1="0" y1="16" x2="96" y2="16" stroke="' + f + '" stroke-width="0.8" stroke-opacity="0.25"/>' +
+        '<circle cx="48" cy="27" r="2.2" fill="' + a + '"/>';
     }
-    if (shape === 'tanzaku') {
-      return '<rect width="64" height="64" fill="' + b + '"/>' +
-        '<line x1="8" y1="6" x2="8" y2="58" stroke="' + f + '" stroke-width="0.65" stroke-opacity="0.22"/>' +
-        '<line x1="56" y1="6" x2="56" y2="58" stroke="' + f + '" stroke-width="0.65" stroke-opacity="0.22"/>' +
-        '<rect x="14" y="5" width="36" height="54" fill="none" stroke="' + a + '" stroke-width="1.6"/>' +
-        '<line x1="18" y1="12" x2="46" y2="12" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.48"/>' +
-        '<line x1="18" y1="52" x2="46" y2="52" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.48"/>' +
-        '<circle cx="32" cy="8.5" r="1.2" fill="' + a + '"/>';
-    }
-
-    return '<rect width="64" height="64" fill="' + b + '"/>' +
-      '<circle cx="34" cy="30" r="21" fill="' + a + '" fill-opacity="0.18" stroke="' + a + '" stroke-width="2"/>' +
-      '<circle cx="29" cy="34" r="18" fill="' + b + '" stroke="' + f + '" stroke-width="0.75" stroke-opacity="0.32"/>' +
-      '<circle cx="50" cy="14" r="1.8" fill="' + a + '"/>';
+    return '<rect width="96" height="96" fill="' + b + '"/>' +
+      '<rect x="76" y="0" width="20" height="96" fill="' + a + '"/>' +
+      wm +
+      '<rect x="20" y="6" width="48" height="84" fill="' + b + '" stroke="' + a + '" stroke-width="2.2"/>' +
+      '<line x1="25" y1="18" x2="63" y2="18" stroke="' + f + '" stroke-width="1" stroke-opacity="0.5"/>' +
+      '<line x1="25" y1="78" x2="63" y2="78" stroke="' + f + '" stroke-width="1" stroke-opacity="0.5"/>' +
+      '<line x1="72" y1="6" x2="72" y2="90" stroke="' + f + '" stroke-width="0.85" stroke-opacity="0.32"/>' +
+      '<line x1="76" y1="18" x2="96" y2="18" stroke="' + b + '" stroke-width="1.5"/>' +
+      '<line x1="76" y1="78" x2="96" y2="78" stroke="' + b + '" stroke-width="1.5"/>' +
+      '<circle cx="44" cy="11.5" r="2" fill="' + a + '"/>';
   }
 
   function renderCrestSvg(art, size) {
     var data = art || {};
     var px = parseInt(size, 10) || 56;
     var shape = normalizeShape(data.shape);
+    var stage = SHAPE_STAGE[shape];
     var bg = data.bg || DEFAULT_BG;
     var fg = data.fg || DEFAULT_FG;
     var ac = data.accent || DEFAULT_AC;
     var label = String(data.mono || data.abbr || '音');
     var isJp = hasJapaneseOrSymbol(label);
     var len = label.length;
-    var fs = len <= 1 ? 26 : (len === 2 ? 20 : 14);
-    if ((shape === 'diamond' || shape === 'tanzaku') && len >= 2) {
-      fs = len === 2 ? 17 : 13;
+    var fs = len <= 1 ? 36 : (len === 2 ? 27 : 20);
+    if (stage.narrow && len >= 2) {
+      fs = len === 2 ? 23 : 18;
     }
-    var ty = 32 + Math.round(fs * 0.36);
-    var fontFamily = isJp
-      ? "'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', Georgia, serif"
-      : "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
+    var ty = stage.cy + Math.round(fs * 0.35);
+    var fontFamily = isJp ? FONT_SERIF : FONT_SANS;
     var ls = (!isJp && len >= 2) ? ' letter-spacing="0.04em"' : '';
 
-    return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + px + '" height="' + px + '" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
+    return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + px + '" height="' + px + '" viewBox="0 0 96 96" overflow="hidden" aria-hidden="true" focusable="false">' +
       motifMarkup(shape, bg, fg, ac) +
-      '<text x="32" y="' + ty + '" text-anchor="middle" font-size="' + fs + '" font-weight="700"' + ls + ' fill="' + escAttr(fg) + '" font-family="' + fontFamily + '">' +
+      '<text x="' + stage.sx + '" y="' + stage.sy + '" text-anchor="' + stage.sa + '" font-size="7.5" font-weight="700" letter-spacing="0.08em" fill="' + escAttr(fg) + '" fill-opacity="0.74" font-family="' + FONT_SANS + '">&#39;27</text>' +
+      '<text x="' + stage.cx + '" y="' + ty + '" text-anchor="middle" font-size="' + fs + '" font-weight="700"' + ls + ' fill="' + escAttr(fg) + '" font-family="' + fontFamily + '">' +
       escAttr(label) + '</text></svg>';
   }
 
   function brandSealSvg() {
-    return '<svg class="brand-hanko" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">' +
-      '<path d="M2.5 1h15L19 2.5v15L17.5 19h-15L1 17.5v-15z" fill="#B8292F"/>' +
-      '<rect x="9.2" y="3.6" width="1.6" height="1.8" fill="#F9F8F4"/>' +
-      '<rect x="5" y="6" width="10" height="1.4" fill="#F9F8F4"/>' +
-      '<rect x="6.8" y="7.8" width="1.4" height="1.8" fill="#F9F8F4"/>' +
-      '<rect x="11.8" y="7.8" width="1.4" height="1.8" fill="#F9F8F4"/>' +
-      '<rect x="4" y="10" width="12" height="1.4" fill="#F9F8F4"/>' +
-      '<rect x="6.2" y="12.3" width="7.6" height="4.2" fill="none" stroke="#F9F8F4" stroke-width="1.3"/>' +
-      '<rect x="6.5" y="14" width="7" height="1" fill="#F9F8F4"/>' +
+    return '<svg class="brand-hanko" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false">' +
+      '<path d="M2.5 1h17L21 2.5v17L19.5 21h-17L1 19.5v-17z" fill="#C41E28"/>' +
+      '<rect x="10.1" y="3.5" width="1.8" height="2" fill="#FBF9F5"/>' +
+      '<rect x="5.2" y="6.3" width="11.6" height="1.6" fill="#FBF9F5"/>' +
+      '<rect x="7.3" y="8.3" width="1.6" height="2" fill="#FBF9F5"/>' +
+      '<rect x="13.1" y="8.3" width="1.6" height="2" fill="#FBF9F5"/>' +
+      '<rect x="4" y="10.7" width="14" height="1.6" fill="#FBF9F5"/>' +
+      '<rect x="6.6" y="13.4" width="8.8" height="4.8" fill="none" stroke="#FBF9F5" stroke-width="1.45"/>' +
+      '<rect x="7" y="15.2" width="8" height="1.15" fill="#FBF9F5"/>' +
       '</svg>';
   }
 
@@ -2008,6 +2424,37 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     '2027-05-05': 'Children’s Day · GW'
   };
 
+  var SPRING_HIGHLIGHTS = [
+    {
+      title: 'KUROYUME Zepp Tour',
+      band: 'Kuroyume',
+      query: 'Kuroyume',
+      dateLabel: 'MAR 05–13',
+      cityLabel: 'Nagoya · Tokyo'
+    },
+    {
+      title: 'SONOSEKAI 2027',
+      band: 'Arlequin / Plastic Tree / lynch. / DEZERT / Royz / Amai Bouryoku',
+      query: 'SONOSEKAI',
+      dateLabel: 'MAR 13',
+      cityLabel: 'EX THEATER · Tokyo'
+    },
+    {
+      title: 'OSAKA MUSE 40th',
+      band: "SHAZNA / PENICILLIN / Plastic Tree / FANTASTIC◇CIRCUS / wyse / D'espairsRay",
+      query: 'OSAKA MUSE 40th',
+      dateLabel: 'MAR 21–22',
+      cityLabel: 'SGC Ariake · Tokyo'
+    },
+    {
+      title: 'DAMNED LIQUIDROOM',
+      band: 'DAMNED',
+      query: 'DAMNED',
+      dateLabel: 'MAR 30',
+      cityLabel: 'LIQUIDROOM · Tokyo'
+    }
+  ];
+
   var CITY_BOUNDS = {
     Tokyo: [35.6812, 139.735, 12],
     Osaka: [34.675, 135.502, 13],
@@ -2051,6 +2498,7 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
 
   var state = {
     view: 'shows',
+    layoutMode: 'gallery',
     dateTab: 'all',
     q: '',
     region: '',
@@ -2061,6 +2509,7 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     showAll: false,
     filtersOpen: false,
     savedIds: [],
+    expandedNotes: {},
     mapCity: 'all',
     tileSource: 'osm',
     selectedVenueId: ''
@@ -2076,6 +2525,8 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
   var elViewMap = document.getElementById('view-map');
   var elSavedCount = document.getElementById('saved-count');
   var elSearchInput = document.getElementById('search-input');
+  var elBtnModeGallery = document.getElementById('btn-mode-gallery');
+  var elBtnModeList = document.getElementById('btn-mode-list');
   var elBtnFilters = document.getElementById('btn-filters');
   var elFilterBadge = document.getElementById('filter-badge');
   var elFiltersDrawer = document.getElementById('filters-drawer');
@@ -2088,6 +2539,7 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
   var elSavedBarText = document.getElementById('saved-bar-text');
   var elBtnCopyShare = document.getElementById('btn-copy-share');
   var elBtnClearSaved = document.getElementById('btn-clear-saved');
+  var elHighlightsStrip = document.getElementById('highlights-strip');
   var elResultsSummary = document.getElementById('results-summary');
   var elVenueChip = document.getElementById('venue-chip');
   var elVenueChipText = document.getElementById('venue-chip-text');
@@ -2131,6 +2583,10 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
 
   function lowerStr(s) {
     return String(s || '').toLowerCase();
+  }
+
+  function pad2(n) {
+    return n < 10 ? '0' + String(n) : String(n);
   }
 
   function escHtml(s) {
@@ -2210,14 +2666,14 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     }, 2400);
   }
 
-  // Artist badges & Swiss-Japanese kamon emblems (via VKEI_EMBLEMS)
+  // Artist badges & full-bleed risograph concert posters (via VKEI_EMBLEMS)
   var FALLBACK_PALETTE = [
-    ['#1A1918', '#F5F2EB', '#B8292F'],
-    ['#1F2D3D', '#F5F2EB', '#D9A441'],
-    ['#442329', '#F5F2EB', '#E0565B'],
+    ['#1A1918', '#F5F2EB', '#C41E28'],
+    ['#223247', '#F5F2EB', '#D9A441'],
+    ['#442329', '#F5F2EB', '#E83B42'],
     ['#29342B', '#F5F2EB', '#C9B36B'],
     ['#6B4C26', '#FBF6EA', '#1A1918'],
-    ['#B8292F', '#FBF6EA', '#1A1918']
+    ['#C41E28', '#FBF6EA', '#1A1918']
   ];
   var FALLBACK_SHAPES = ['eclipse', 'rings', 'diamond', 'hanko', 'slash', 'crescent', 'ripple', 'grid', 'sunburst', 'tanzaku'];
 
@@ -2267,13 +2723,12 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     }
     var lbl = escHtml(art.mono || art.abbr || '?');
     return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + size + '" height="' + size + '" viewBox="0 0 64 64" aria-hidden="true">' +
-      '<rect width="64" height="64" fill="' + escHtml(art.bg || '#1A1918') + '"/>' +
-      '<text x="32" y="39" text-anchor="middle" font-size="20" font-weight="700" fill="' + escHtml(art.fg || '#F5F2EB') + '">' + lbl + '</text></svg>';
+      '<rect width="64" height="64" fill="' + escHtml(art.bg || '#141312') + '"/>' +
+      '<text x="32" y="39" text-anchor="middle" font-size="20" font-weight="700" fill="' + escHtml(art.fg || '#FBF9F5') + '">' + lbl + '</text></svg>';
   }
 
-  function artistBadgeHtml(band, size, extraCls) {
+  function artistBadgeHtml(band, size, containerCls, overlayHtml) {
     var art = artistFor(band);
-    var cls = 'artist-badge' + (extraCls ? ' ' + extraCls : '');
     var inner;
     var img = art && art.image ? String(art.image) : '';
     if (img && img.indexOf('assets/artists/') === 0) {
@@ -2281,22 +2736,25 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     } else {
       inner = crestSvg(band, size);
     }
-    return '<span class="' + cls + '" data-badge-band="' + escHtml(band) + '" data-badge-size="' + size + '">' + inner + '</span>';
+    return '<span class="' + containerCls + '">' +
+      '<span class="artist-slot" data-badge-band="' + escHtml(band) + '" data-badge-size="' + size + '">' + inner + '</span>' +
+      (overlayHtml || '') +
+      '</span>';
   }
 
   // Broken <img> never shows: swap in VKEI_EMBLEMS.renderCrestSvg (error events do not bubble, so capture)
   function onBadgeImgError(e) {
     var t = e.target;
     if (!t || lowerStr(t.tagName) !== 'img' || !hasClass(t, 'artist-thumb')) return;
-    var badge = t.parentNode;
-    if (!badge || !badge.getAttribute) return;
-    var band = badge.getAttribute('data-badge-band') || '';
-    var size = parseInt(badge.getAttribute('data-badge-size'), 10) || 56;
+    var slot = t.parentNode;
+    if (!slot || !slot.getAttribute) return;
+    var band = slot.getAttribute('data-badge-band') || '';
+    var size = parseInt(slot.getAttribute('data-badge-size'), 10) || 96;
     var art = artistFor(band) || fallbackArtObj(band);
     if (window.VKEI_EMBLEMS && window.VKEI_EMBLEMS.renderCrestSvg) {
-      badge.innerHTML = window.VKEI_EMBLEMS.renderCrestSvg(art, size);
+      slot.innerHTML = window.VKEI_EMBLEMS.renderCrestSvg(art, size);
     } else {
-      badge.innerHTML = crestSvg(band, size);
+      slot.innerHTML = crestSvg(band, size);
     }
   }
 
@@ -2312,7 +2770,7 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     }
     var metaTheme = document.querySelector ? document.querySelector('meta[name="theme-color"]') : null;
     if (metaTheme) {
-      metaTheme.setAttribute('content', dark ? '#171614' : '#F9F8F4');
+      metaTheme.setAttribute('content', dark ? '#0D0C0B' : '#F2ECE1');
     }
   }
 
@@ -2327,6 +2785,36 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     syncThemeUi();
     if (mapInstance) {
       renderMapMarkers(true);
+    }
+  }
+
+  // Layout mode switcher (Gallery vs List)
+  function syncLayoutModeUi() {
+    var isList = state.layoutMode === 'list';
+    if (elBtnModeGallery) {
+      if (isList) {
+        removeClass(elBtnModeGallery, 'is-active');
+        elBtnModeGallery.setAttribute('aria-pressed', 'false');
+      } else {
+        addClass(elBtnModeGallery, 'is-active');
+        elBtnModeGallery.setAttribute('aria-pressed', 'true');
+      }
+    }
+    if (elBtnModeList) {
+      if (isList) {
+        addClass(elBtnModeList, 'is-active');
+        elBtnModeList.setAttribute('aria-pressed', 'true');
+      } else {
+        removeClass(elBtnModeList, 'is-active');
+        elBtnModeList.setAttribute('aria-pressed', 'false');
+      }
+    }
+    if (elScheduleList) {
+      if (isList) {
+        addClass(elScheduleList, 'is-list-mode');
+      } else {
+        removeClass(elScheduleList, 'is-list-mode');
+      }
     }
   }
 
@@ -2796,11 +3284,40 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     return out;
   }
 
-  // Rendering Shows
-  function renderTicketLinksHtml(c) {
+  // Featured Spring Highlights Strip (desktop >= 760px when viewing All & unfiltered)
+  function renderHighlightsStrip() {
+    if (!elHighlightsStrip) return;
+    if (state.dateTab !== 'all' || hasActiveFilters()) {
+      elHighlightsStrip.hidden = true;
+      elHighlightsStrip.innerHTML = '';
+      return;
+    }
+
+    var html = '<div class="highlights-head">Featured Spring Highlights</div><div class="highlights-grid">';
+    for (var k = 0; k < SPRING_HIGHLIGHTS.length; k++) {
+      var item = SPRING_HIGHLIGHTS[k];
+      html +=
+        '<div class="highlight-col">' +
+          '<button type="button" class="highlight-card" data-highlight-query="' + escHtml(item.query) + '">' +
+            artistBadgeHtml(item.band, 66, 'highlight-thumb', '') +
+            '<span class="highlight-meta">' +
+              '<span class="highlight-title">' + escHtml(item.title) + '</span>' +
+              '<span class="highlight-date">' + escHtml(item.dateLabel) + '</span>' +
+              '<span class="highlight-city">' + escHtml(item.cityLabel) + '</span>' +
+            '</span>' +
+          '</button>' +
+        '</div>';
+    }
+    html += '</div>';
+    elHighlightsStrip.innerHTML = html;
+    elHighlightsStrip.hidden = false;
+  }
+
+  // Rendering Ticket-Stub Cards
+  function renderTicketLinksHtml(c, clsName) {
     var links = getTicketLinks(c);
     if (links.length === 0) return '';
-    var html = '<div class="gig-links">';
+    var html = '<div class="' + (clsName || 'ticket-links') + '">';
     for (var k = 0; k < links.length; k++) {
       var lk = links[k];
       var isOv = lowerStr(lk.url).indexOf('eplus.tickets') !== -1 || lowerStr(lk.label).indexOf('overseas') !== -1;
@@ -2810,7 +3327,7 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     return html;
   }
 
-  function renderConcertRow(c) {
+  function renderConcertCard(c) {
     var v = getVenue(c.venue_id);
     var art = artistFor(c.band);
     var saved = isConcertSaved(c.id);
@@ -2818,91 +3335,124 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     var startStr = trimStr(c.start);
     var openStr = trimStr(c.open);
     var isTbaTime = !startStr || lowerStr(startStr) === 'tba';
-    var bandJp = (c.band_jp && c.band_jp !== c.band) ? '<span class="gig-band-jp">' + escHtml(c.band_jp) + '</span>' : '';
-    var festHtml = (art && art.kind === 'event') ? '<span class="fest-stamp" title="Multi-band bill / festival">FEST</span>' : '';
-    var titleHtml = c.title ? '<div class="gig-title">' + escHtml(c.title) + '</div>' : '';
+    var timeLabel = isTbaTime ? 'TBA' : startStr;
+
+    var isEvent = !!(art && art.kind === 'event');
+    var isOv = isOverseasConcert(c);
+    var stampHtml = '';
+    if (isEvent) {
+      stampHtml += '<span class="sleeve-stamp sleeve-stamp-fest">FEST</span>';
+    }
+    if (isOv) {
+      stampHtml += '<span class="sleeve-stamp sleeve-stamp-overseas' + (isEvent ? ' sleeve-stamp-bottom' : '') + '">OVERSEAS</span>';
+    }
+
+    var cityRaw = v ? (v.city || v.prefecture || '') : '';
+    var cityUpper = cityRaw ? cityRaw.toUpperCase() : 'JAPAN';
+    var cityStampHtml = '<span class="city-stamp">' + escHtml(cityUpper) + '</span>';
+
+    var bandJp = (c.band_jp && c.band_jp !== c.band) ? '<span class="ticket-band-jp">' + escHtml(c.band_jp) + '</span>' : '';
+    var titleHtml = c.title ? '<div class="ticket-title" title="' + escHtml(c.title) + '">' + escHtml(c.title) + '</div>' : '';
 
     var venueName = v ? v.name : 'Venue TBA';
-    var locParts = [];
-    if (v && v.area && v.area !== v.city) locParts.push(v.area);
-    if (v && v.city) locParts.push(v.city);
-    if (v && v.prefecture && v.prefecture !== v.city) locParts.push(v.prefecture);
-    var locStr = locParts.length > 0 ? ' · <span class="gig-city">' + escHtml(locParts.join(', ')) + '</span>' : '';
-    var stationHtml = (v && v.station) ? '<span class="gig-station">' + escHtml(v.station) + '</span>' : '';
-    var notesHtml = c.notes ? '<div class="gig-notes">' + escHtml(c.notes) + '</div>' : '';
+    var stationStr = (v && v.station) ? v.station : '';
+    var venueLineHtml =
+      '<div class="ticket-venue-row" title="' + escHtml(venueName + (stationStr ? ' · ' + stationStr : '')) + '">' +
+        '<span class="ticket-venue-name">' + escHtml(venueName) + '</span>' +
+        (stationStr ? ' · <span class="ticket-station">' + escHtml(stationStr) + '</span>' : '') +
+      '</div>';
 
+    var notesText = trimStr(c.notes);
+    var isExpanded = !!(notesText && state.expandedNotes[c.id]);
     var stLower = lowerStr(c.status);
     var isSoldOut = !!(c.sold_out || stLower.indexOf('sold out') !== -1);
     var isFcOnly = !!c.fc_only;
     var showStatusTag = !!(c.status && stLower !== 'confirmed' && stLower !== 'on sale' && stLower !== 'available' && !isSoldOut);
-    var metaHtml = '';
-    var hasMeta = !!(c.price || isOverseasConcert(c) || isSoldOut || isFcOnly || showStatusTag);
-    if (hasMeta) {
-      metaHtml += '<div class="gig-meta-row">';
-      if (c.price) {
-        metaHtml += '<span class="gig-price">' + escHtml(c.price) + '</span>';
-      }
-      if (isOverseasConcert(c)) {
-        metaHtml += '<span class="gig-tag gig-tag-overseas">Overseas OK</span>';
+
+    var detailsHtml = '';
+    if (notesText || isSoldOut || isFcOnly || showStatusTag) {
+      detailsHtml += '<div class="ticket-details-row">';
+      if (notesText) {
+        detailsHtml += '<button type="button" class="details-btn' + (isExpanded ? ' is-open' : '') + '" data-toggle-details="' + escHtml(c.id) + '" aria-expanded="' + (isExpanded ? 'true' : 'false') + '">' + (isExpanded ? 'Details −' : 'Details +') + '</button>';
       }
       if (isFcOnly) {
-        metaHtml += '<span class="gig-tag">FC Only</span>';
+        detailsHtml += '<span class="gig-tag">FC Only</span>';
       }
       if (isSoldOut) {
-        metaHtml += '<span class="gig-tag gig-tag-soldout">Sold Out</span>';
+        detailsHtml += '<span class="gig-tag gig-tag-soldout">Sold Out</span>';
       } else if (showStatusTag) {
-        metaHtml += '<span class="gig-tag">' + escHtml(c.status) + '</span>';
+        detailsHtml += '<span class="gig-tag">' + escHtml(c.status) + '</span>';
       }
-      metaHtml += '</div>';
+      detailsHtml += '</div>';
+      if (notesText) {
+        detailsHtml += '<div class="ticket-notes"' + (isExpanded ? '' : ' hidden') + '>' + escHtml(notesText) + '</div>';
+      }
     }
 
     var mapBtnHtml = canMap
       ? '<button type="button" class="map-row-btn" data-map-venue="' + escHtml(v.id) + '" aria-label="Show ' + escHtml(v.name) + ' on map">Map</button>'
       : '';
 
+    var priceText = trimStr(c.price);
+    var priceHtml = priceText
+      ? '<span class="ticket-price">' + escHtml(priceText) + '</span>'
+      : '<span class="ticket-price is-tba">Price TBA</span>';
+
     return (
-      '<article class="gig-row' + (saved ? ' is-saved' : '') + '">' +
-        '<div class="gig-time">' +
-          '<span class="gig-start' + (isTbaTime ? ' is-tba' : '') + '">' + escHtml(isTbaTime ? 'TBA' : startStr) + '</span>' +
-          (openStr && lowerStr(openStr) !== 'tba' ? '<span class="gig-open">op ' + escHtml(openStr) + '</span>' : '') +
-        '</div>' +
-        artistBadgeHtml(c.band, 56, 'gig-badge') +
-        '<div class="gig-main">' +
-          '<div class="gig-head"><span class="gig-band">' + escHtml(c.band) + '</span>' + bandJp + festHtml + '</div>' +
-          titleHtml +
-          '<div class="gig-venue-line"><span class="gig-venue-name">' + escHtml(venueName) + '</span>' + locStr + stationHtml + '</div>' +
-          notesHtml +
-          metaHtml +
-          renderTicketLinksHtml(c) +
-        '</div>' +
-        '<div class="gig-actions">' +
-          '<button type="button" class="save-btn' + (saved ? ' is-saved' : '') + '" data-save-id="' + escHtml(c.id) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="Save concert">' + (saved ? '★' : '☆') + '</button>' +
-          mapBtnHtml +
-        '</div>' +
-      '</article>'
+      '<div class="card-col">' +
+        '<article class="ticket-card' + (saved ? ' is-saved' : '') + '">' +
+          '<div class="ticket-main">' +
+            artistBadgeHtml(c.band, 96, 'ticket-sleeve', stampHtml) +
+            '<div class="ticket-body">' +
+              '<div class="ticket-top">' +
+                '<div class="ticket-top-left">' +
+                  '<span class="ticket-time' + (isTbaTime ? ' is-tba' : '') + '">' + escHtml(timeLabel) + '</span>' +
+                  (openStr && lowerStr(openStr) !== 'tba' ? '<span class="ticket-open">op ' + escHtml(openStr) + '</span>' : '') +
+                  cityStampHtml +
+                '</div>' +
+                '<div class="ticket-top-actions">' +
+                  mapBtnHtml +
+                  '<button type="button" class="save-btn' + (saved ? ' is-saved' : '') + '" data-save-id="' + escHtml(c.id) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="Save concert">' + (saved ? '★' : '☆') + '</button>' +
+                '</div>' +
+              '</div>' +
+              '<div class="ticket-band-row"><span class="ticket-band">' + escHtml(c.band) + '</span>' + bandJp + '</div>' +
+              titleHtml +
+              venueLineHtml +
+              detailsHtml +
+            '</div>' +
+          '</div>' +
+          '<div class="ticket-footer">' +
+            priceHtml +
+            renderTicketLinksHtml(c, 'ticket-links') +
+          '</div>' +
+        '</article>' +
+      '</div>'
     );
   }
 
-  function buildDateHeaderHtml(dateStr, dow, isHol, holLabel) {
+  function buildDateBannerHtml(dateStr, dow, isHol, holLabel, showCount) {
     var parts = String(dateStr || '').split('-');
+    var yearStr = parts.length === 3 ? parts[0] : '2027';
     var dayNum = parts.length === 3 ? parts[2] : dateStr;
     var mIdx = parts.length === 3 ? (parseInt(parts[1], 10) - 1) : -1;
     var mon = (mIdx >= 0 && mIdx < 12) ? MONTHS_SHORT[mIdx] : '';
     var dUpper = dow ? String(dow).toUpperCase() : '';
-    var monDow = mon + (dUpper ? ' · ' + dUpper : '');
+    var monYearDow = mon + ' ' + yearStr + (dUpper ? ' · ' + dUpper : '');
     var kanji = getDowKanji(dow);
+    var countLabel = pad2(showCount) + ' SHOW' + (showCount === 1 ? '' : 'S');
 
     return (
-      '<div class="date-header' + (isHol ? ' is-holiday' : '') + '">' +
-        '<div class="date-rail-inner">' +
-          '<div class="date-rail-left">' +
+      '<div class="date-banner' + (isHol ? ' is-holiday' : '') + '">' +
+        '<div class="date-banner-inner">' +
+          '<div class="date-banner-left">' +
             '<span class="date-num">' + escHtml(dayNum) + '</span>' +
-            '<div class="date-meta">' +
-              '<span class="date-mon-dow">' + escHtml(monDow) + '</span>' +
-              (kanji ? '<span class="date-kanji' + (isHol ? ' is-holiday' : '') + '">' + escHtml(kanji) + '</span>' : '') +
+            '<div class="date-stack">' +
+              '<span class="date-mon-dow">' + escHtml(monYearDow) + '</span>' +
+              (holLabel ? '<span class="date-holiday-lbl">' + escHtml(holLabel) + '</span>' : '') +
             '</div>' +
+            (kanji ? '<span class="date-kanji' + (isHol ? ' is-holiday' : '') + '">' + escHtml(kanji) + '</span>' : '') +
           '</div>' +
-          (holLabel ? '<span class="date-header-note">' + escHtml(holLabel) + '</span>' : '') +
+          '<span class="date-count">' + escHtml(countLabel) + '</span>' +
         '</div>' +
       '</div>'
     );
@@ -2914,6 +3464,9 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     var activeFilters = hasActiveFilters();
     var autoExpand = state.showAll || activeFilters || state.dateTab !== 'all';
     var visible = autoExpand ? filtered : filtered.slice(0, INITIAL_LIMIT);
+
+    renderHighlightsStrip();
+    syncLayoutModeUi();
 
     // Sync filter badge & venue chip
     if (elFilterBadge) {
@@ -2950,34 +3503,41 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
       elScheduleList.innerHTML =
         '<div class="empty-state">' +
         (state.dateTab === 'saved'
-          ? 'Tap ☆ on any show to build your pocket itinerary, then copy a shareable link.'
+          ? 'Tap ☆ on any ticket stub to build your pocket itinerary, then copy a shareable link.'
           : 'No concerts match the current filters.') +
         '</div>';
       return;
     }
 
-    var html = '';
-    var currentDate = '';
-    var k, c, isGw, isHol, holLabel;
-
+    var groups = [];
+    var groupByDate = {};
+    var k, c, grp;
     for (k = 0; k < visible.length; k++) {
       c = visible[k];
-      if (c.date !== currentDate) {
-        if (currentDate !== '') {
-          html += '</div></div>';
-        }
-        currentDate = c.date;
-        isGw = isGoldenWeek(c);
-        isHol = isHolidayDate(c.date, c.dow, isGw);
-        holLabel = getHolidayLabel(c.date, c.dow, isGw);
-        html += '<div class="date-group">';
-        html += buildDateHeaderHtml(c.date, c.dow, isHol, holLabel);
-        html += '<div class="date-rows">';
+      if (!groupByDate.hasOwnProperty(c.date)) {
+        grp = { date: c.date, dow: c.dow, items: [] };
+        groupByDate[c.date] = grp;
+        groups.push(grp);
       }
-      html += renderConcertRow(c);
+      groupByDate[c.date].items.push(c);
     }
-    if (currentDate !== '') {
-      html += '</div></div>';
+
+    var html = '';
+    var g, j, firstC, isGw, isHol, holLabel;
+    for (g = 0; g < groups.length; g++) {
+      grp = groups[g];
+      firstC = grp.items[0];
+      isGw = isGoldenWeek(firstC);
+      isHol = isHolidayDate(grp.date, grp.dow, isGw);
+      holLabel = getHolidayLabel(grp.date, grp.dow, isGw);
+
+      html += '<section class="date-group">';
+      html += buildDateBannerHtml(grp.date, grp.dow, isHol, holLabel, grp.items.length);
+      html += '<div class="date-grid">';
+      for (j = 0; j < grp.items.length; j++) {
+        html += renderTicketSafeCard(grp.items[j]);
+      }
+      html += '</div></section>';
     }
 
     if (visible.length < total) {
@@ -2989,6 +3549,10 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     }
 
     elScheduleList.innerHTML = html;
+  }
+
+  function renderTicketSafeCard(c) {
+    return renderConcertCard(c);
   }
 
   function renderTbdTours() {
@@ -3008,15 +3572,17 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
       if (t.window) winParts.push(t.window);
       if (citiesLine) winParts.push(citiesLine);
       html +=
-        '<article class="tbd-item">' +
-          artistBadgeHtml(t.band, 44, 'tbd-badge') +
-          '<div class="tbd-body">' +
-          '<div class="tbd-head">' + escHtml(bandLine + titleLine) + '</div>' +
-          (winParts.length > 0 ? '<div class="tbd-window">' + escHtml(winParts.join(' · ')) + '</div>' : '') +
-          (t.notes ? '<div class="tbd-notes">' + escHtml(t.notes) + '</div>' : '') +
-          (u ? '<a class="tbd-link" href="' + escHtml(u) + '" target="_blank" rel="noopener noreferrer">Official announcement →</a>' : '') +
-          '</div>' +
-        '</article>';
+        '<div class="tbd-col">' +
+          '<article class="tbd-item">' +
+            artistBadgeHtml(t.band, 48, 'tbd-badge', '') +
+            '<div class="tbd-body">' +
+              '<div class="tbd-head">' + escHtml(bandLine + titleLine) + '</div>' +
+              (winParts.length > 0 ? '<div class="tbd-window">' + escHtml(winParts.join(' · ')) + '</div>' : '') +
+              (t.notes ? '<div class="tbd-notes">' + escHtml(t.notes) + '</div>' : '') +
+              (u ? '<a class="tbd-link" href="' + escHtml(u) + '" target="_blank" rel="noopener noreferrer">Official announcement →</a>' : '') +
+            '</div>' +
+          '</article>' +
+        '</div>';
     }
     elTbdList.innerHTML = html;
   }
@@ -3185,8 +3751,8 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     markerLayer.clearLayers();
     markersByVenueId = {};
 
-    var accent = isDarkMode() ? '#E0565B' : '#B8292F';
-    var ink = isDarkMode() ? '#EFECE6' : '#181716';
+    var accent = isDarkMode() ? '#E83B42' : '#C41E28';
+    var ink = isDarkMode() ? '#F3EEE6' : '#141312';
     var bounds = [];
     var venueCount = 0;
 
@@ -3348,12 +3914,12 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
       var timeStr = s.start ? s.start : 'TBA';
       showsHtml +=
         '<div class="sheet-show-item">' +
-          artistBadgeHtml(s.band, 32, 'sheet-badge') +
+          artistBadgeHtml(s.band, 36, 'sheet-badge', '') +
           '<div class="sheet-show-main">' +
             '<div class="sheet-show-date">' + escHtml(formatDateHeading(s.date, s.dow)) + ' · ' + escHtml(timeStr) + '</div>' +
             '<div class="sheet-show-band">' + escHtml(s.band) + '</div>' +
             (s.title ? '<div class="sheet-show-title">' + escHtml(s.title) + '</div>' : '') +
-            renderTicketLinksHtml(s) +
+            renderTicketLinksHtml(s, 'ticket-links') +
           '</div>' +
           '<button type="button" class="save-btn' + (saved ? ' is-saved' : '') + '" data-save-id="' + escHtml(s.id) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="Save concert">' + (saved ? '★' : '☆') + '</button>' +
         '</div>';
@@ -3403,6 +3969,20 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
 
     elBtnTheme.addEventListener('click', toggleTheme);
 
+    // Gallery / List toggle
+    if (elBtnModeGallery) {
+      elBtnModeGallery.addEventListener('click', function () {
+        state.layoutMode = 'gallery';
+        syncLayoutModeUi();
+      });
+    }
+    if (elBtnModeList) {
+      elBtnModeList.addEventListener('click', function () {
+        state.layoutMode = 'list';
+        syncLayoutModeUi();
+      });
+    }
+
     // Date tabs
     var dateTabBtns = document.querySelectorAll('.date-tab');
     for (var k = 0; k < dateTabBtns.length; k++) {
@@ -3434,6 +4014,22 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
         renderSchedule();
       }, 60);
     });
+
+    // Featured Spring Highlights Strip click
+    if (elHighlightsStrip) {
+      elHighlightsStrip.addEventListener('click', function (e) {
+        var btn = closestAttr(e.target, 'data-highlight-query');
+        if (!btn) return;
+        var q = btn.getAttribute('data-highlight-query') || '';
+        state.q = q;
+        state.dateTab = 'all';
+        syncDateTabsUi();
+        if (elSearchInput) {
+          elSearchInput.value = q;
+        }
+        renderSchedule();
+      });
+    }
 
     // Filters drawer toggle
     elBtnFilters.addEventListener('click', function () {
@@ -3498,6 +4094,26 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
 
     // Delegated clicks inside Schedule list
     elScheduleList.addEventListener('click', function (e) {
+      var detailsBtn = closestAttr(e.target, 'data-toggle-details');
+      if (detailsBtn) {
+        var cid = detailsBtn.getAttribute('data-toggle-details');
+        var nextOpen = !state.expandedNotes[cid];
+        state.expandedNotes[cid] = nextOpen;
+        var card = detailsBtn.parentNode ? detailsBtn.parentNode.parentNode : null;
+        var noteEl = card ? card.querySelector('.ticket-notes') : null;
+        if (noteEl) {
+          noteEl.hidden = !nextOpen;
+        }
+        detailsBtn.textContent = nextOpen ? 'Details −' : 'Details +';
+        detailsBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+        if (nextOpen) {
+          addClass(detailsBtn, 'is-open');
+        } else {
+          removeClass(detailsBtn, 'is-open');
+        }
+        return;
+      }
+
       var saveBtn = closestAttr(e.target, 'data-save-id');
       if (saveBtn) {
         toggleSavedConcert(saveBtn.getAttribute('data-save-id'));
@@ -3610,6 +4226,7 @@ window.__VKEI_DATA__ = {"venues":[{"id":"acoustic-cabin-kakuredani","name":"Acou
     }
     document.addEventListener('error', onBadgeImgError, true);
     syncThemeUi();
+    syncLayoutModeUi();
     loadSavedIds();
     updateSavedCountUi();
     syncDateTabsUi();
