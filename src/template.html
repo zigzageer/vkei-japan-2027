@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>V-KEI ’27 · Japan Pocket Gig Timetable</title>
+  <title>V-KEI ’27 · Japan Pocket Shiori &amp; Gig Timetable</title>
   <meta name="description" content="Japan Visual Kei pocket gig timetable and live-house map for March 2027 and April 19 – May 5, 2027 (Golden Week), with JST times, station access, and direct ticket links.">
-  <meta property="og:title" content="V-KEI ’27 · Japan Pocket Gig Timetable">
+  <meta property="og:title" content="V-KEI ’27 · Japan Pocket Shiori &amp; Gig Timetable">
   <meta property="og:description" content="219 Visual Kei concerts across Japan for Mar &amp; Apr–May 2027 with JST times, station access, saved itinerary sharing, and interactive venue map.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#F9F8F4">
@@ -26,8 +26,9 @@
     <div class="wrap topbar-inner">
       <div class="brand-wrap">
         <a href="#shows" class="brand" id="brand-home">
-          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-seal" id="brand-seal" aria-hidden="true"></span>
           <span class="brand-title">V-KEI ’27</span>
+          <span class="brand-season" aria-hidden="true">2027 春</span>
         </a>
       </div>
       <nav class="top-nav" aria-label="Primary navigation">
@@ -37,6 +38,7 @@
       </nav>
       <button type="button" class="theme-toggle" id="btn-theme" aria-label="Toggle dark mode">Dark</button>
     </div>
+    <div class="double-rule" aria-hidden="true"></div>
   </header>
 
   <main id="view-shows" class="view-shows">
@@ -137,7 +139,7 @@
         </div>
       </div>
 
-      <div class="map-layout">
+      <div class="map-layout" id="map-layout">
         <div class="map-stage" id="map-stage">
           <div id="map-canvas" class="map-canvas">
             <div class="map-loading" id="map-loading">Loading map…</div>
@@ -164,7 +166,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>Times in JST · Most live houses charge ¥600 drink fee at door</span>
-      <span><a href="guide.html">Printable Guide (No-JS)</a></span>
+      <span><a href="guide.html">Printable Shiori Guide (No-JS)</a></span>
     </div>
   </footer>
 
@@ -172,6 +174,9 @@
 
   <script>
 /* __INLINE_DATA__ */
+  </script>
+  <script>
+/* __INLINE_EMBLEMS__ */
   </script>
   <script>
 /* __INLINE_JS__ */

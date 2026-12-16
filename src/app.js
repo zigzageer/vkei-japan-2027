@@ -20,6 +20,16 @@
 
   var MONTHS_SHORT = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
+  var DOW_KANJI = {
+    mon: '月',
+    tue: '火',
+    wed: '水',
+    thu: '木',
+    fri: '金',
+    sat: '土',
+    sun: '日'
+  };
+
   var HOLIDAYS_2027 = {
     '2027-03-21': 'Vernal Equinox',
     '2027-03-22': 'Equinox Observed',
@@ -40,6 +50,21 @@
     Sendai: [38.260, 140.872, 13],
     Fukuoka: [33.590, 130.399, 13],
     Sapporo: [43.062, 141.350, 13]
+  };
+
+  var VENUE_HOSTS = {
+    'hamashobo.com': true,
+    'liquidroom.net': true,
+    'ruido.org': true,
+    'yokohamabaysis.com': true,
+    'black-hole.jp': true,
+    'gorillahall.jp': true
+  };
+
+  var PROMOTER_HOSTS = {
+    'sundayfolk.com': true,
+    'kyodo-tohoku.com': true,
+    'fmniigata.com': true
   };
 
   var memStorage = {};
@@ -76,6 +101,7 @@
   };
 
   // DOM references
+  var elBrandSeal = document.getElementById('brand-seal');
   var elTabShows = document.getElementById('tab-shows');
   var elTabMap = document.getElementById('tab-map');
   var elBrandHome = document.getElementById('brand-home');
@@ -105,6 +131,7 @@
   var elCityPills = document.getElementById('city-pills');
   var elMapCount = document.getElementById('map-count');
   var elBtnTileSource = document.getElementById('btn-tile-source');
+  var elMapLayout = document.getElementById('map-layout');
   var elMapCanvas = document.getElementById('map-canvas');
   var elMapFallback = document.getElementById('map-fallback');
   var elVenueSheet = document.getElementById('venue-sheet');
@@ -217,16 +244,16 @@
     }, 2400);
   }
 
-  // Artist badges: photo (with crest fallback) or inline SVG kamon/monogram crest
-  var CREST_PALETTE = [
-    ['#1E1C1A', '#F4EFE6', '#B8292F'],
-    ['#223042', '#F4EFE6', '#D9A441'],
-    ['#3D2332', '#F4EFE6', '#E0565B'],
-    ['#28362B', '#F4EFE6', '#C9B36B'],
-    ['#7C5828', '#FBF6EA', '#1E1C1A'],
-    ['#B8292F', '#FBF6EA', '#1E1C1A']
+  // Artist badges & Swiss-Japanese kamon emblems (via VKEI_EMBLEMS)
+  var FALLBACK_PALETTE = [
+    ['#1A1918', '#F5F2EB', '#B8292F'],
+    ['#1F2D3D', '#F5F2EB', '#D9A441'],
+    ['#442329', '#F5F2EB', '#E0565B'],
+    ['#29342B', '#F5F2EB', '#C9B36B'],
+    ['#6B4C26', '#FBF6EA', '#1A1918'],
+    ['#B8292F', '#FBF6EA', '#1A1918']
   ];
-  var CREST_SHAPES = ['diamond', 'seal', 'crest', 'slash', 'frame'];
+  var FALLBACK_SHAPES = ['eclipse', 'rings', 'diamond', 'hanko', 'slash', 'crescent', 'ripple', 'grid', 'sunburst', 'tanzaku'];
 
   function artistFor(band) {
     var key = trimStr(band).toLowerCase();
@@ -253,33 +280,29 @@
     return out || '?';
   }
 
-  function crestSvg(band, size) {
-    var art = artistFor(band) || {};
+  function fallbackArtObj(band) {
     var h = hashStr(trimStr(band).toLowerCase());
-    var pal = CREST_PALETTE[h % CREST_PALETTE.length];
-    var shape = art.shape || CREST_SHAPES[h % CREST_SHAPES.length];
-    var bg = art.bg || pal[0];
-    var fg = art.fg || pal[1];
-    var ac = art.accent || pal[2];
-    var label = String(art.mono || art.abbr || autoAbbr(band));
-    var fs = label.length <= 1 ? 22 : (label.length === 2 ? 17 : 12);
-    var ty = 22 + Math.round(fs * 0.36);
-    var bgShape;
-    if (shape === 'seal') {
-      bgShape = '<circle cx="22" cy="22" r="21" fill="' + bg + '"/><circle cx="22" cy="22" r="17" fill="none" stroke="' + ac + '" stroke-width="1.5"/>';
-    } else if (shape === 'crest') {
-      bgShape = '<path d="M3 3h38v22c0 9-9 14-19 17C12 39 3 34 3 25z" fill="' + bg + '"/><path d="M7 7h30v18c0 6-7 10-15 13C14 35 7 31 7 25z" fill="none" stroke="' + ac + '" stroke-width="1.5"/>';
-    } else if (shape === 'slash') {
-      bgShape = '<rect width="44" height="44" fill="' + bg + '"/><polygon points="28,0 44,0 44,16" fill="' + ac + '"/><polygon points="0,44 0,32 12,44" fill="' + ac + '"/>';
-    } else if (shape === 'frame') {
-      bgShape = '<rect width="44" height="44" fill="' + bg + '"/><rect x="4" y="4" width="36" height="36" fill="none" stroke="' + ac + '" stroke-width="1.5"/>';
-    } else {
-      bgShape = '<polygon points="22,1 43,22 22,43 1,22" fill="' + bg + '"/><polygon points="22,6 38,22 22,38 6,22" fill="none" stroke="' + ac + '" stroke-width="1.5"/>';
+    var pal = FALLBACK_PALETTE[h % FALLBACK_PALETTE.length];
+    var ab = autoAbbr(band);
+    return {
+      mono: ab,
+      abbr: ab,
+      shape: FALLBACK_SHAPES[h % FALLBACK_SHAPES.length],
+      bg: pal[0],
+      fg: pal[1],
+      accent: pal[2]
+    };
+  }
+
+  function crestSvg(band, size) {
+    var art = artistFor(band) || fallbackArtObj(band);
+    if (window.VKEI_EMBLEMS && window.VKEI_EMBLEMS.renderCrestSvg) {
+      return window.VKEI_EMBLEMS.renderCrestSvg(art, size);
     }
-    return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + size + '" height="' + size + '" viewBox="0 0 44 44" aria-hidden="true" focusable="false">' +
-      bgShape +
-      '<text x="22" y="' + ty + '" text-anchor="middle" font-size="' + fs + '" font-weight="700" fill="' + fg + '" font-family="-apple-system,BlinkMacSystemFont,Hiragino Kaku Gothic ProN,Hiragino Sans,Yu Gothic,sans-serif">' + escHtml(label) + '</text>' +
-      '</svg>';
+    var lbl = escHtml(art.mono || art.abbr || '?');
+    return '<svg class="artist-crest" xmlns="http://www.w3.org/2000/svg" width="' + size + '" height="' + size + '" viewBox="0 0 64 64" aria-hidden="true">' +
+      '<rect width="64" height="64" fill="' + escHtml(art.bg || '#1A1918') + '"/>' +
+      '<text x="32" y="39" text-anchor="middle" font-size="20" font-weight="700" fill="' + escHtml(art.fg || '#F5F2EB') + '">' + lbl + '</text></svg>';
   }
 
   function artistBadgeHtml(band, size, extraCls) {
@@ -295,15 +318,20 @@
     return '<span class="' + cls + '" data-badge-band="' + escHtml(band) + '" data-badge-size="' + size + '">' + inner + '</span>';
   }
 
-  // Broken <img> never shows: swap in the crest (error events do not bubble, so capture)
+  // Broken <img> never shows: swap in VKEI_EMBLEMS.renderCrestSvg (error events do not bubble, so capture)
   function onBadgeImgError(e) {
     var t = e.target;
     if (!t || lowerStr(t.tagName) !== 'img' || !hasClass(t, 'artist-thumb')) return;
     var badge = t.parentNode;
     if (!badge || !badge.getAttribute) return;
     var band = badge.getAttribute('data-badge-band') || '';
-    var size = parseInt(badge.getAttribute('data-badge-size'), 10) || 44;
-    badge.innerHTML = crestSvg(band, size);
+    var size = parseInt(badge.getAttribute('data-badge-size'), 10) || 56;
+    var art = artistFor(band) || fallbackArtObj(band);
+    if (window.VKEI_EMBLEMS && window.VKEI_EMBLEMS.renderCrestSvg) {
+      badge.innerHTML = window.VKEI_EMBLEMS.renderCrestSvg(art, size);
+    } else {
+      badge.innerHTML = crestSvg(band, size);
+    }
   }
 
   // Theme management
@@ -489,13 +517,72 @@
     showToast(ok ? 'Share link copied' : 'URL updated in address bar');
   }
 
-  // Venue & Data Helpers
+  // Venue, Ticket Label Classification & Data Helpers
   function getVenue(venueId) {
     return venueById.hasOwnProperty(venueId) ? venueById[venueId] : null;
   }
 
   function venueHasCoords(v) {
     return !!(v && !v.tba && typeof v.lat === 'number' && typeof v.lng === 'number' && !isNaN(v.lat) && !isNaN(v.lng));
+  }
+
+  function extractHost(url) {
+    var u = lowerStr(url).replace(/^https?:\/\//, '');
+    var slash = u.indexOf('/');
+    var q = u.indexOf('?');
+    var end = u.length;
+    if (slash !== -1 && slash < end) end = slash;
+    if (q !== -1 && q < end) end = q;
+    var host = u.slice(0, end);
+    if (host.indexOf('www.') === 0) {
+      host = host.slice(4);
+    }
+    return host;
+  }
+
+  function extractPath(url) {
+    var u = lowerStr(url).replace(/^https?:\/\//, '');
+    var slash = u.indexOf('/');
+    return slash === -1 ? '/' : u.slice(slash);
+  }
+
+  function endsWithStr(str, suffix) {
+    if (str.length < suffix.length) return false;
+    return str.indexOf(suffix, str.length - suffix.length) !== -1;
+  }
+
+  function classifyTicketLabel(rawLabel, url) {
+    var host = extractHost(url);
+    var path = extractPath(url);
+    var raw = trimStr(rawLabel);
+
+    if (host === 'eplus.tickets' || endsWithStr(host, '.eplus.tickets')) return 'e+ Overseas';
+    if (host === 'eplus.jp' || endsWithStr(host, '.eplus.jp')) return 'e+';
+    if (host === 'livepocket.jp' || endsWithStr(host, '.livepocket.jp')) return 'LivePocket';
+    if (host === 'tiget.net' || endsWithStr(host, '.tiget.net')) return 'TIGET';
+    if (host === 'pia.jp' || endsWithStr(host, '.pia.jp')) return 'Pia';
+    if (host === 'l-tike.com' || endsWithStr(host, '.l-tike.com')) return 'Lawson';
+    if (host === 'bitfan.id' || endsWithStr(host, '.bitfan.id')) return 'Bitfan';
+    if (host === 'diskgarage.com' || endsWithStr(host, '.diskgarage.com')) return 'Disk Garage';
+    if (host === 'ticketdive.com' || endsWithStr(host, '.ticketdive.com')) return 'TicketDive';
+    if (host === 'shop.mu-mo.net') return 'mu-mo';
+    if (host === 'visunavi.com' || endsWithStr(host, '.visunavi.com')) return 'VISUNAVI';
+    if (host === 'vk.gy') return 'vk.gy';
+    if (PROMOTER_HOSTS.hasOwnProperty(host)) return 'Promoter';
+    if (VENUE_HOSTS.hasOwnProperty(host)) return 'Venue';
+    if (host === 'x.com' || host === 'twitter.com') return 'X';
+    if (host === 'pbs.twimg.com') return 'Poster';
+
+    if (!raw || lowerStr(raw) === 'official' || lowerStr(raw) === 'tickets') {
+      if (path.indexOf('/liveschedule') !== -1 || path.indexOf('/schedule') !== -1 || path.indexOf('/live') === 0) {
+        return 'Schedule';
+      }
+      if (path.indexOf('/news') !== -1 || path.indexOf('/post-') !== -1) {
+        return 'Info';
+      }
+      return raw || 'Official';
+    }
+    return raw;
   }
 
   function isOverseasConcert(c) {
@@ -518,23 +605,55 @@
   }
 
   function getTicketLinks(c) {
-    var out = [];
-    var seen = {};
+    var rawList = [];
+    var seenUrls = {};
     var k, lk, u;
     if (isArray(c.ticket_links)) {
       for (k = 0; k < c.ticket_links.length; k++) {
         lk = c.ticket_links[k];
         u = safeUrl(lk && lk.url);
-        if (u && !seen[u]) {
-          seen[u] = true;
-          out.push({ label: lk.label || 'Tickets', url: u });
+        if (u && !seenUrls[u]) {
+          seenUrls[u] = true;
+          rawList.push({ rawLabel: lk.label || '', url: u });
         }
       }
     }
     u = safeUrl(c.ticket_url);
-    if (u && !seen[u]) {
-      seen[u] = true;
-      out.push({ label: c.ticket_label || 'Tickets', url: u });
+    if (u && !seenUrls[u]) {
+      seenUrls[u] = true;
+      rawList.push({ rawLabel: c.ticket_label || '', url: u });
+    }
+
+    var out = [];
+    var usedLabels = {};
+    for (k = 0; k < rawList.length; k++) {
+      var item = rawList[k];
+      var lbl = classifyTicketLabel(item.rawLabel, item.url);
+      var key = lowerStr(lbl);
+      if (usedLabels[key]) {
+        var path = extractPath(item.url);
+        var host = extractHost(item.url);
+        var alt = '';
+        if ((path.indexOf('schedule') !== -1 || path.indexOf('/live') !== -1) && !usedLabels['schedule']) {
+          alt = 'Schedule';
+        } else if ((path.indexOf('/news') !== -1 || path.indexOf('/post-') !== -1) && !usedLabels['info']) {
+          alt = 'Info';
+        } else if (lbl !== 'Venue' && (path === '/' || path === '') && !usedLabels['official']) {
+          alt = 'Official';
+        } else if (host && !usedLabels[lowerStr(host)]) {
+          alt = host;
+        } else {
+          var n = 2;
+          while (usedLabels[lowerStr(lbl + ' (' + n + ')')]) {
+            n += 1;
+          }
+          alt = lbl + ' (' + n + ')';
+        }
+        lbl = alt;
+        key = lowerStr(lbl);
+      }
+      usedLabels[key] = true;
+      out.push({ label: lbl, url: item.url });
     }
     return out;
   }
@@ -565,6 +684,11 @@
     var day = parts[2];
     var d = dow ? String(dow).toUpperCase() : '';
     return mon + ' ' + day + (d ? ' · ' + d : '');
+  }
+
+  function getDowKanji(dow) {
+    var k = lowerStr(trimStr(dow));
+    return DOW_KANJI.hasOwnProperty(k) ? DOW_KANJI[k] : '';
   }
 
   function isGoldenWeek(c) {
@@ -722,12 +846,14 @@
 
   function renderConcertRow(c) {
     var v = getVenue(c.venue_id);
+    var art = artistFor(c.band);
     var saved = isConcertSaved(c.id);
     var canMap = venueHasCoords(v);
     var startStr = trimStr(c.start);
     var openStr = trimStr(c.open);
     var isTbaTime = !startStr || lowerStr(startStr) === 'tba';
     var bandJp = (c.band_jp && c.band_jp !== c.band) ? '<span class="gig-band-jp">' + escHtml(c.band_jp) + '</span>' : '';
+    var festHtml = (art && art.kind === 'event') ? '<span class="fest-stamp" title="Multi-band bill / festival">FEST</span>' : '';
     var titleHtml = c.title ? '<div class="gig-title">' + escHtml(c.title) + '</div>' : '';
 
     var venueName = v ? v.name : 'Venue TBA';
@@ -774,9 +900,9 @@
           '<span class="gig-start' + (isTbaTime ? ' is-tba' : '') + '">' + escHtml(isTbaTime ? 'TBA' : startStr) + '</span>' +
           (openStr && lowerStr(openStr) !== 'tba' ? '<span class="gig-open">op ' + escHtml(openStr) + '</span>' : '') +
         '</div>' +
-        artistBadgeHtml(c.band, 44, 'gig-badge') +
+        artistBadgeHtml(c.band, 56, 'gig-badge') +
         '<div class="gig-main">' +
-          '<div class="gig-head"><span class="gig-band">' + escHtml(c.band) + '</span>' + bandJp + '</div>' +
+          '<div class="gig-head"><span class="gig-band">' + escHtml(c.band) + '</span>' + bandJp + festHtml + '</div>' +
           titleHtml +
           '<div class="gig-venue-line"><span class="gig-venue-name">' + escHtml(venueName) + '</span>' + locStr + stationHtml + '</div>' +
           notesHtml +
@@ -788,6 +914,31 @@
           mapBtnHtml +
         '</div>' +
       '</article>'
+    );
+  }
+
+  function buildDateHeaderHtml(dateStr, dow, isHol, holLabel) {
+    var parts = String(dateStr || '').split('-');
+    var dayNum = parts.length === 3 ? parts[2] : dateStr;
+    var mIdx = parts.length === 3 ? (parseInt(parts[1], 10) - 1) : -1;
+    var mon = (mIdx >= 0 && mIdx < 12) ? MONTHS_SHORT[mIdx] : '';
+    var dUpper = dow ? String(dow).toUpperCase() : '';
+    var monDow = mon + (dUpper ? ' · ' + dUpper : '');
+    var kanji = getDowKanji(dow);
+
+    return (
+      '<div class="date-header' + (isHol ? ' is-holiday' : '') + '">' +
+        '<div class="date-rail-inner">' +
+          '<div class="date-rail-left">' +
+            '<span class="date-num">' + escHtml(dayNum) + '</span>' +
+            '<div class="date-meta">' +
+              '<span class="date-mon-dow">' + escHtml(monDow) + '</span>' +
+              (kanji ? '<span class="date-kanji' + (isHol ? ' is-holiday' : '') + '">' + escHtml(kanji) + '</span>' : '') +
+            '</div>' +
+          '</div>' +
+          (holLabel ? '<span class="date-header-note">' + escHtml(holLabel) + '</span>' : '') +
+        '</div>' +
+      '</div>'
     );
   }
 
@@ -847,24 +998,20 @@
       c = visible[k];
       if (c.date !== currentDate) {
         if (currentDate !== '') {
-          html += '</div>';
+          html += '</div></div>';
         }
         currentDate = c.date;
         isGw = isGoldenWeek(c);
         isHol = isHolidayDate(c.date, c.dow, isGw);
         holLabel = getHolidayLabel(c.date, c.dow, isGw);
         html += '<div class="date-group">';
-        html += '<div class="date-header' + (isHol ? ' is-holiday' : '') + '">';
-        html += '<span>' + escHtml(formatDateHeading(c.date, c.dow)) + '</span>';
-        if (holLabel) {
-          html += '<span class="date-header-note">' + escHtml(holLabel) + '</span>';
-        }
-        html += '</div>';
+        html += buildDateHeaderHtml(c.date, c.dow, isHol, holLabel);
+        html += '<div class="date-rows">';
       }
       html += renderConcertRow(c);
     }
     if (currentDate !== '') {
-      html += '</div>';
+      html += '</div></div>';
     }
 
     if (visible.length < total) {
@@ -896,7 +1043,7 @@
       if (citiesLine) winParts.push(citiesLine);
       html +=
         '<article class="tbd-item">' +
-          artistBadgeHtml(t.band, 32, 'tbd-badge') +
+          artistBadgeHtml(t.band, 44, 'tbd-badge') +
           '<div class="tbd-body">' +
           '<div class="tbd-head">' + escHtml(bandLine + titleLine) + '</div>' +
           (winParts.length > 0 ? '<div class="tbd-window">' + escHtml(winParts.join(' · ')) + '</div>' : '') +
@@ -996,8 +1143,8 @@
       initLeafletMap();
       renderMapMarkers(!!state.selectedVenueId);
       if (state.selectedVenueId) {
-        focusVenueOnMap(state.selectedVenueId);
         renderVenueSheet(state.selectedVenueId);
+        focusVenueOnMap(state.selectedVenueId);
       }
     });
   }
@@ -1129,7 +1276,12 @@
   function focusVenueOnMap(venueId) {
     var v = getVenue(venueId);
     if (!mapInstance || !venueHasCoords(v)) return;
-    mapInstance.setView([v.lat, v.lng], 15);
+    setTimeout(function () {
+      if (mapInstance) {
+        mapInstance.invalidateSize();
+        mapInstance.setView([v.lat, v.lng], 15);
+      }
+    }, 60);
   }
 
   function renderMapFallback() {
@@ -1188,6 +1340,7 @@
     var v = getVenue(venueId);
     if (!v) {
       elVenueSheet.hidden = true;
+      if (elMapLayout) removeClass(elMapLayout, 'has-sheet');
       return;
     }
 
@@ -1202,10 +1355,14 @@
 
     var metaHtml = '';
     if (v.station) {
-      metaHtml += '<div><strong>Station:</strong> ' + escHtml(v.station) + '</div>';
+      metaHtml +=
+        '<div class="sheet-station-callout">' +
+          '<span class="sheet-station-lbl">Nearest Station</span>' +
+          '<strong class="sheet-station-val">' + escHtml(v.station) + '</strong>' +
+        '</div>';
     }
     if (v.address) {
-      metaHtml += '<div><strong>Address:</strong> ' + escHtml(v.address) + '</div>';
+      metaHtml += '<div class="sheet-address"><strong>Address:</strong> ' + escHtml(v.address) + '</div>';
     }
     elSheetMeta.innerHTML = metaHtml;
 
@@ -1225,7 +1382,7 @@
       var timeStr = s.start ? s.start : 'TBA';
       showsHtml +=
         '<div class="sheet-show-item">' +
-          artistBadgeHtml(s.band, 28, 'sheet-badge') +
+          artistBadgeHtml(s.band, 32, 'sheet-badge') +
           '<div class="sheet-show-main">' +
             '<div class="sheet-show-date">' + escHtml(formatDateHeading(s.date, s.dow)) + ' · ' + escHtml(timeStr) + '</div>' +
             '<div class="sheet-show-band">' + escHtml(s.band) + '</div>' +
@@ -1237,13 +1394,29 @@
     }
     elSheetShows.innerHTML = showsHtml;
     elVenueSheet.hidden = false;
+    if (elMapLayout) {
+      addClass(elMapLayout, 'has-sheet');
+    }
+    if (mapInstance) {
+      setTimeout(function () {
+        if (mapInstance) mapInstance.invalidateSize();
+      }, 60);
+    }
   }
 
   function closeVenueSheet() {
     state.selectedVenueId = '';
     elVenueSheet.hidden = true;
+    if (elMapLayout) {
+      removeClass(elMapLayout, 'has-sheet');
+    }
     if (mapInstance) {
-      renderMapMarkers(true);
+      setTimeout(function () {
+        if (mapInstance) {
+          mapInstance.invalidateSize();
+          renderMapMarkers(true);
+        }
+      }, 60);
     }
   }
 
@@ -1388,11 +1561,17 @@
       state.mapCity = pill.getAttribute('data-city') || 'all';
       state.selectedVenueId = '';
       elVenueSheet.hidden = true;
+      if (elMapLayout) removeClass(elMapLayout, 'has-sheet');
       syncCityPillsUi();
       if (leafletStatus === 'error') {
         renderMapFallback();
       } else if (mapInstance) {
-        renderMapMarkers();
+        setTimeout(function () {
+          if (mapInstance) {
+            mapInstance.invalidateSize();
+            renderMapMarkers();
+          }
+        }, 30);
       }
     });
 
@@ -1460,6 +1639,9 @@
 
   // Initialization
   function init() {
+    if (elBrandSeal && window.VKEI_EMBLEMS && window.VKEI_EMBLEMS.brandSealSvg) {
+      elBrandSeal.innerHTML = window.VKEI_EMBLEMS.brandSealSvg();
+    }
     document.addEventListener('error', onBadgeImgError, true);
     syncThemeUi();
     loadSavedIds();
