@@ -1,0 +1,56 @@
+[
+ {
+  "id": "d-out",
+  "band": "D=OUT",
+  "band_jp": "ダウト",
+  "title": "19th–20th Anniversary 47-Prefecture Tour「ダウト鬼念火」",
+  "window": "Jan – Aug 2027 (Remaining Spring/Summer Stops Rolling Out)",
+  "cities": [
+   "Nationwide (47 prefectures)"
+  ],
+  "notes": "Ongoing 47-prefecture nationwide tour across Jan–Aug 2027. Currently no live dates are scheduled between Mar 28 and May 8 (Koriyama CLUB #9; Apr 23–28 is an FC ticket lottery window), with remaining stops still being announced.",
+  "url": "https://www.d-out.info/",
+  "source_label": "d-out.info (Official)"
+ },
+ {
+  "id": "merry",
+  "band": "MERRY",
+  "band_jp": "メリー",
+  "title": "4-Month Consecutive Tokyo / Nagoya / Osaka LIVE Series",
+  "window": "Starting May 2027 (Exact Dates TBD)",
+  "cities": [
+   "Tokyo",
+   "Nagoya",
+   "Osaka"
+  ],
+  "notes": "Announced as '2027年5月より4ヶ月連続東名阪LIVE' on MERRY's official 2027 schedule; exact May dates and venues in Tokyo, Nagoya, and Osaka are TBD (may overlap Golden Week).",
+  "url": "https://merryweb.jp/",
+  "source_label": "merryweb.jp (Official)"
+ },
+ {
+  "id": "osaka-muse-40th-annivers",
+  "band": "OSAKA MUSE 40th Anniversary Special DAY1",
+  "band_jp": "OSAKA MUSE 40th Anniversary Special DAY1",
+  "title": "OSAKA MUSE 40th Anniversary Special DAY1 (Lineup TBA)",
+  "window": "2027-03-20 (Sat) · SGC HALL ARIAKE (Koto, Tokyo)",
+  "cities": [
+   "Tokyo (SGC HALL ARIAKE)"
+  ],
+  "notes": "Opening day of the 3-day OSAKA MUSE 40th Anniversary festival at SGC HALL ARIAKE in Tokyo; DAY2 (Mar 21 'GRATITUDE' w/ SHAZNA, PENICILLIN, Plastic Tree, FANTASTIC◇CIRCUS, wyse, D'espairsRay) and DAY3 (Mar 22 'LEGEND 2MAN' SOPHIA × La'cryma Christi) are confirmed while DAY1's lineup, times, and ticket details remain TBA.",
+  "url": "https://muse-40th.com/",
+  "source_label": "muse-40th.com (Official)"
+ },
+ {
+  "id": "scissor",
+  "band": "SCISSOR",
+  "band_jp": "SCISSOR",
+  "title": "Limited Revival 2-Day Run (May 1 Details TBD)",
+  "window": "2027-05-01 (Sat)",
+  "cities": [
+   "TBD"
+  ],
+  "notes": "Live reports of SCISSOR's 2026-11-30 Shibuya REX show (VISUNAVI, Vijuttoke, club Zy.) explicitly announced '次にSCISSORと出会えるのは、2027年5月1日と2日だ' (May 1–2, 2027), but as of Dec 14, 2026 only May 2 ('PHANTOM CUT' at Shibuya REX) is formally ticketed on e+ while May 1 venue/event details remain TBD.",
+  "url": "https://www.visunavi.com/",
+  "source_label": "VISUNAVI / Vijuttoke"
+ }
+]

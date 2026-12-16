@@ -1,0 +1,6745 @@
+[
+ {
+  "id": "0301-kuromitsu",
+  "date": "2027-03-01",
+  "dow": "Mon",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜神奈川〜",
+  "venue_id": "music-lab-hamashobo",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+¥600 D)",
+  "ticket_url": "https://www.hamashobo.com/post-16987/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.hamashobo.com/post-16987/"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Kanagawa stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0301-dueljewel",
+  "date": "2027-03-01",
+  "dow": "Mon",
+  "band": "DuelJewel",
+  "band_jp": "デュエルジュエル",
+  "title": "DuelJewel復活 8th anniversary live",
+  "venue_id": "akabane-reny-alpha",
+  "open": "18:30",
+  "start": "19:00",
+  "price": "Adv ¥6,500 (+1D)",
+  "ticket_url": "https://dueljewel.jp/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://dueljewel.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "8th Anniversary of revival solo live. Tickets via LivePocket.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "DuelJewel Official (dueljewel.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0302-nicolas",
+  "date": "2027-03-02",
+  "dow": "Tue",
+  "band": "NICOLAS",
+  "band_jp": "ニコラス",
+  "title": "NICOLAS ONEMAN TOUR 2026-2027「TABOO」TOUR FINAL",
+  "venue_id": "spotify-o-west",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥5,500 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://nicolas-psycho.com/live?month=3",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://nicolas-psycho.com/live?month=3"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour Final. Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "NICOLAS Official (nicolas-psycho.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0302-mitsu",
+  "date": "2027-03-02",
+  "dow": "Tue",
+  "band": "mitsu",
+  "band_jp": "ミツ",
+  "title": "mitsu 3.2 ONEMAN LIVE「RE:BUILD」",
+  "venue_id": "spotify-o-crest",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥3,200 (+1D)",
+  "ticket_url": "https://mitsu-official.bitfan.id/",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://mitsu-official.bitfan.id/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Support: Yuuji, RENA, Kunio Okuma Keito, KAZAMI.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "mitsu Official (Bitfan)",
+  "url_verified": true
+ },
+ {
+  "id": "0303-mimi-rida-maruko",
+  "date": "2027-03-03",
+  "dow": "Wed",
+  "band": "MiMi / rida / Maruko / doukoku",
+  "band_jp": "MiMi / rida / マルコ / 慟哭～doukoku～",
+  "title": "官能レイトショー #9 — MiMi Birthday Show",
+  "venue_id": "ikebukuro-chop",
+  "open": "18:33",
+  "start": "19:00",
+  "price": "Adv ¥3,400 / Door ¥3,900 (+1D)",
+  "ticket_url": "https://tiget.net/events/545219",
+  "ticket_label": "TIGET",
+  "ticket_links": [
+   {
+    "label": "TIGET",
+    "url": "https://tiget.net/events/545219"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Reservations open Dec 20 at 12:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "TIGET",
+  "url_verified": true
+ },
+ {
+  "id": "0304-butterhead-sleak",
+  "date": "2027-03-04",
+  "dow": "Thu",
+  "band": "BUTTERHEAD SLEAKS",
+  "band_jp": "BUTTERHEAD SLEAKS",
+  "title": "BUTTERHEAD SLEAKS Live at Koenji HIGH (Title TBD)",
+  "venue_id": "koenji-high",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://vk.gy/lives/?year=2027&month=03",
+  "ticket_label": "News",
+  "ticket_links": [
+   {
+    "label": "News",
+    "url": "https://vk.gy/lives/?year=2027&month=03"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "New indie V-kei band (started Jan 2027). Times, lineup & price TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "vk.gy (March 2027)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-codomo-dragon",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Codomo Dragon",
+  "band_jp": "コドモドラゴン",
+  "title": "CODOMO DRAGON ONEMAN TOUR「遺物化異物行脚」—「WOLFMAN」",
+  "venue_id": "osaka-ruido",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Adv ¥5,500 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://codomo-dragon.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://codomo-dragon.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Concept album tour stop「WOLFMAN」.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Codomo Dragon Official (codomo-dragon.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-0-1g-no-gosan",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "0.1g no Gosan",
+  "band_jp": "0.1gの誤算",
+  "title": "冬ツアー「豊洲PITに特攻め!! 轟音我道-GO ON MY WAY- TOUR」",
+  "venue_id": "sapporo-penny-lane-24",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "FC A ¥5,000 / Gen B ¥4,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://gosan.g1-corp.com/liveschedule/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://gosan.g1-corp.com/liveschedule/"
+   },
+   {
+    "label": "Official",
+    "url": "https://g1-corp.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Winter tour Sapporo Day 1 of 2 leading into Toyosu PIT.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "0.1g no Gosan Official (g1-corp.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-kuromitsu",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜愛知〜",
+  "venue_id": "nagoya-ell-size",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Aichi stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-mamireta-jinkaku",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Mamireta / Jinkaku Radio",
+  "band_jp": "まみれた / 人格ラヂオ",
+  "title": "まみれた3ヶ月連続ツーマン公演「三種の仁義 ～人格ラヂオ編～」",
+  "venue_id": "ikebukuro-edge",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,500 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/2695110001-P0030006P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/2695110001-P0030006P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://jinkakuradio.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "3-month consecutive 2-man series.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Jinkaku Radio Official (jinkakuradio.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-senketsu-akochan",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Senketsu Akochan",
+  "band_jp": "鮮血A子ちゃん",
+  "title": "鮮血A子ちゃん単独ツアー「死んだ奴から帰りの会」",
+  "venue_id": "holiday-next-nagoya",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4630650001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4630650001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo tour Nagoya stop. Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-the-gallo-mama",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "THE GALLO / MAMA.",
+  "band_jp": "ギャロ / MAMA.",
+  "title": "ギャロ 十七周年祭-第捨肆夜-∞MAMA. WORLD'S END MAN SHOW",
+  "venue_id": "ikebukuro-blackhole",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "",
+  "ticket_url": "https://www.black-hole.jp/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.black-hole.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "17th Anniversary 2-man show. Tickets via TicketDive.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ikebukuro BlackHole (black-hole.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-ryutaro-arimura",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Ryutaro Arimura",
+  "band_jp": "有村竜太朗",
+  "title": "TOUR 2026–2027「デも/demo #3」",
+  "venue_id": "chiba-look",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥7,000 (+1D)",
+  "ticket_url": "https://arimuraryutaro.com/contents/1094007",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arimuraryutaro.com/contents/1094007"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo tour by the Plastic Tree vocalist. General sale Jan 10 at 12:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ryutaro Arimura Official",
+  "url_verified": true
+ },
+ {
+  "id": "0305-xanvala-zero-hz",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "XANVALA / Zero[Hz]",
+  "band_jp": "XANVALA / 零[Hz]",
+  "title": "clubasia 31st Anniversary XANVALA 2MAN LIVE SERIES \"XANVALA VERSUS\"",
+  "venue_id": "shibuya-clubasia",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥6,000 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://eplus.jp/xanvala-versus/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/xanvala-versus/"
+   },
+   {
+    "label": "Official",
+    "url": "https://xanvala.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "clubasia 31st Anniversary 2-man series.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "XANVALA Official (xanvala.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-breakerz-golden",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "BREAKERZ / Golden Bomber",
+  "band_jp": "BREAKERZ / ゴールデンボンバー",
+  "title": "BREAKERZ LIVE 2027 -VS-",
+  "venue_id": "kt-zepp-yokohama",
+  "open": "18:00",
+  "start": "19:00",
+  "price": "1F ¥11,000 / 2F ¥12,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/0234990001-P0030198P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0234990001-P0030198P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://breakerz-web.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "2-man battle series at KT Zepp Yokohama.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "BREAKERZ Official (breakerz-web.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-chanty-sugoi-ban",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Chanty / Sugoi Band Mei ni Shitakatta.",
+  "band_jp": "Chanty / すごいバンド名にしたかった。",
+  "title": "Shinjuku club SCIENCE presents AMBITIOUS!! Episode 63",
+  "venue_id": "shinjuku-club-science",
+  "open": "18:30",
+  "start": "19:00",
+  "price": "Adv ¥3,500 / Door ¥4,000 (+1D)",
+  "ticket_url": "https://chanty.jp/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://chanty.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Shinjuku club SCIENCE sponsored live.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Chanty Official (chanty.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0305-kuroyume",
+  "date": "2027-03-05",
+  "dow": "Fri",
+  "band": "Kuroyume",
+  "band_jp": "黒夢",
+  "title": "KUROYUME 2027 ZEPP TOUR『2027』",
+  "venue_id": "zepp-nagoya",
+  "open": "18:00",
+  "start": "19:00",
+  "price": "1F ¥14,000 / 2F ¥15,000 (+1D)",
+  "ticket_url": "https://www.sundayfolk.com/liveinfo/5zttdhe",
+  "ticket_label": "Promoter",
+  "ticket_links": [
+   {
+    "label": "Promoter",
+    "url": "https://www.sundayfolk.com/liveinfo/5zttdhe"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuroyume.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Revival Zepp Tour Nagoya Day 1 of 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuroyume Official (kuroyume.tokyo)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-fantastic-circus",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "FANTASTIC◇CIRCUS",
+  "band_jp": "FANTASTIC◇CIRCUS",
+  "title": "Debut 30th ANNIVERSARY LIVE TOUR 2027【Truth】ーFAN REQUEST LIVEー",
+  "venue_id": "osaka-muse",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Adv ¥8,800 (+1D)",
+  "ticket_url": "https://fantasticcircus.com/contents/475044",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://fantasticcircus.com/contents/475044"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "FANATIC◇CRISIS members' 30th Anniversary Fan Request Tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "FANTASTIC◇CIRCUS Official (fantasticcircus.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-ensoku-dolly",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "Ensoku / Dolly",
+  "band_jp": "えんそく / Dolly",
+  "title": "えんそく主催 CLUB PHASE 26周年記念 2MAN「落丁していた物語」",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4633800001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4633800001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://ensoku.in/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "CLUB PHASE 26th Anniversary 2-man live.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ensoku Official (ensoku.in)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-kuroyume",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "Kuroyume",
+  "band_jp": "黒夢",
+  "title": "KUROYUME 2027 ZEPP TOUR『2027』",
+  "venue_id": "zepp-nagoya",
+  "open": "16:00",
+  "start": "17:00",
+  "price": "1F ¥14,000 / 2F ¥15,000 (+1D)",
+  "ticket_url": "https://www.sundayfolk.com/liveinfo/5zttdhe",
+  "ticket_label": "Promoter",
+  "ticket_links": [
+   {
+    "label": "Promoter",
+    "url": "https://www.sundayfolk.com/liveinfo/5zttdhe"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuroyume.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Revival Zepp Tour Nagoya Day 2 of 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuroyume Official (kuroyume.tokyo)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-0-1g-no-gosan",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "0.1g no Gosan",
+  "band_jp": "0.1gの誤算",
+  "title": "冬ツアー「豊洲PITに特攻め!! 轟音我道-GO ON MY WAY- TOUR」",
+  "venue_id": "sapporo-penny-lane-24",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "FC A ¥5,000 / Gen B ¥4,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://gosan.g1-corp.com/liveschedule/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://gosan.g1-corp.com/liveschedule/"
+   },
+   {
+    "label": "Official",
+    "url": "https://g1-corp.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Winter tour Sapporo Day 2 of 2 leading into Toyosu PIT.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "0.1g no Gosan Official (g1-corp.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-sadie",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "Sadie",
+  "band_jp": "サディ",
+  "title": "Sadie TOUR 2027「THE BLEEDING BLACK MASS」",
+  "venue_id": "spice-sapporo",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥7,700 (+1D)",
+  "ticket_url": "https://sadierevival.com/news/30916",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sadierevival.com/news/30916"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nationwide tour Sapporo Day 1 of 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Sadie Official (sadierevival.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-ryutaro-arimura",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "Ryutaro Arimura (Plastic Tree)",
+  "band_jp": "有村竜太朗",
+  "title": "有村竜太朗 TOUR 2026-2027「デも/demo #3」TOUR FINAL & BIRTHDAY",
+  "venue_id": "hulic-hall-tokyo",
+  "open": "17:00",
+  "start": "18:00",
+  "price": "Special Seat ¥15,000 / Reserved ¥8,000 (+1D)",
+  "ticket_url": "https://arimuraryutaro.com/contents/1095235",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arimuraryutaro.com/contents/1095235"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Plastic Tree vocalist's solo tour final & birthday concert.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ryutaro Arimura Official (arimuraryutaro.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-senketsu-akochan",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "Senketsu Akochan",
+  "band_jp": "鮮血A子ちゃん",
+  "title": "鮮血A子ちゃん単独ツアー「死んだ奴から帰りの会」",
+  "venue_id": "shinsaibashi-clapper",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4631300001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4631300001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo tour Osaka stop. Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0306-ga-to-chou",
+  "date": "2027-03-06",
+  "dow": "Sat",
+  "band": "Ga to Chou",
+  "band_jp": "蛾と蝶",
+  "title": "Oneman Tour「分岐した世界線」",
+  "venue_id": "sapporo-crazy-monkey",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://gatochou.bitfan.id/contents/461344",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://gatochou.bitfan.id/contents/461344"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ga to Chou Official",
+  "url_verified": true
+ },
+ {
+  "id": "0307-sadie",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "Sadie",
+  "band_jp": "サディ",
+  "title": "Sadie TOUR 2027「THE BLEEDING BLACK MASS」",
+  "venue_id": "spice-sapporo",
+  "open": "15:00",
+  "start": "15:30",
+  "price": "Adv ¥7,700 (+1D)",
+  "ticket_url": "https://sadierevival.com/news/30916",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sadierevival.com/news/30916"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nationwide tour Sapporo Day 2 of 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Sadie Official (sadierevival.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-codomo-dragon",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "Codomo Dragon",
+  "band_jp": "コドモドラゴン",
+  "title": "CODOMO DRAGON ONEMAN TOUR「遺物化異物行脚」—「テグラマグラ」",
+  "venue_id": "nagoya-spade-box",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Adv ¥5,500 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://www.codomokai.com/posts/pages/rcndau",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.codomokai.com/posts/pages/rcndau"
+   },
+   {
+    "label": "Official",
+    "url": "https://codomo-dragon.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Concept album tour stop「テグラマグラ」.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Codomo Dragon Official (codomo-dragon.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-gummy",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "GUMMY",
+  "band_jp": "GUMMY",
+  "title": "GUMMY 1周年記念＆3rd EPリリースツアーファイナル「GIVE ME GUMMY 2027」",
+  "venue_id": "veats-shibuya",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "Adv ¥6,500 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://gummy-official.com/archives/schedule",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://gummy-official.com/archives/schedule"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "1st Anniversary & 3rd EP release tour final.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "GUMMY Official (gummy-official.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-ai-to-rinto-no-m",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "Ai to Rinto no Mushozoku",
+  "band_jp": "哀と凛人の無所属",
+  "title": "無所属単独営利目的ライヴ『無所属さん、いらっしゃい。』",
+  "venue_id": "akabane-reny-alpha",
+  "open": "17:15",
+  "start": "18:00",
+  "price": "Adv ¥3,000 / Door ¥3,500 (+1D)",
+  "ticket_url": "https://musyozoku-official.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://musyozoku-official.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Project featuring ex-gulu gulu members. Tickets via LivePocket.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Mushozoku Official (musyozoku-official.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-damned",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "DAMNED",
+  "band_jp": "DAMNED",
+  "title": "DAMNEDAMNED ONEMAN TOUR 2026–2027『Cure』",
+  "venue_id": "kyoto-mojo",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,000",
+  "ticket_url": "https://eplus.jp/sf/detail/4580790001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4580790001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "General sale through Mar 6 at 18:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-redo-ruiza-band",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "Redo (Ruiza BAND)",
+  "band_jp": "Redo",
+  "title": "Redo ワンマンTour「ECLIPSE ～PENUMBRA～」※Tsunehitoバースデーワンマン",
+  "venue_id": "music-lab-hamashobo",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,500 / VIP ¥9,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4634840001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4634840001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://ruiza.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Ruiza (ex-D) band tour Yokohama stop & Tsunehito Birthday oneman. VIP event: open 15:00 / start 15:30 (VIP ticket holders).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ruiza Official (ruiza.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-the-pity",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "THE_PiTY.",
+  "band_jp": "THE_PiTY.",
+  "title": "八火BIRTHDAYワンマンLIVE『ハピハビッ#2』",
+  "venue_id": "aoyama-rizm",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "¥4,200",
+  "ticket_url": "https://eplus.jp/sf/detail/4645490001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4645490001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Ba. Habi Birthday solo live. Tickets via e+ Smatchike (general sale Feb 6, 2027).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0307-ga-to-chou",
+  "date": "2027-03-07",
+  "dow": "Sun",
+  "band": "Ga to Chou",
+  "band_jp": "蛾と蝶",
+  "title": "Oneman Tour「分岐した世界線」",
+  "venue_id": "sapporo-crazy-monkey",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://gatochou.bitfan.id/contents/461344",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://gatochou.bitfan.id/contents/461344"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ga to Chou Official",
+  "url_verified": true
+ },
+ {
+  "id": "0309-the-pity-superkn",
+  "date": "2027-03-09",
+  "dow": "Tue",
+  "band": "THE_PiTY. / SUPERKNOVA / Kumori Nochi / Makina / Mukade / ASTY",
+  "band_jp": "THE_PiTY. / SUPERKNOVA / 曇りのち、 / マキナ / 蜈蚣 / ASTY",
+  "title": "Jirai Fashion Event",
+  "venue_id": "akabane-reny-alpha",
+  "open": "15:30",
+  "start": "16:00",
+  "price": "Free C ticket available",
+  "ticket_url": "https://eplus.jp/sf/detail/4618730001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4618730001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Live music and fashion event. General sale for C tickets opens Feb 13 at 12:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0309-zera",
+  "date": "2027-03-09",
+  "dow": "Tue",
+  "band": "ZERA",
+  "band_jp": "ゼラ",
+  "title": "ゼラ 7周年記念無料ワンマンツアー『VII -THE LEGACY-』",
+  "venue_id": "nagoya-club-quattro",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Bonus Adv ¥5,000 / Door Free (+1D)",
+  "ticket_url": "https://planet-child.jp/zera/liveschedule/liveschedule_category/oneman/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://planet-child.jp/zera/liveschedule/liveschedule_category/oneman/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "7th Anniversary free-entry oneman tour Nagoya stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Planet Child Music (planet-child.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0309-z-clear-tokyo-ro",
+  "date": "2027-03-09",
+  "dow": "Tue",
+  "band": "Z CLEAR / Tokyo Roman / Tinkerbell Hatsuno",
+  "band_jp": "Z CLEAR / 東亰浪漫 / ティンカーベル初野",
+  "title": "VISUNAVI Japan主催対バンライヴ「バトルキマイラ vol.15 ～有名人に少し話しかけてみよう～」",
+  "venue_id": "otsuka-hearts",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥4,500 / Door ¥5,000 / U18 ¥500 (+1D)",
+  "ticket_url": "https://www.visunavi.com/2026-11-24/57963/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-11-24/57963/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "VISUNAVI Japan sponsored taiban with secret guests.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Japan (visunavi.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0310-the-gallo-dazzli",
+  "date": "2027-03-10",
+  "dow": "Wed",
+  "band": "THE GALLO / DazzlingBAD",
+  "band_jp": "ギャロ / DazzlingBAD",
+  "title": "ギャロ十七周年祭-第捨伍夜- ∞ DazzlingBAD WORLD'S END 2MAN SHOW",
+  "venue_id": "holiday-shinjuku",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://dazzlingbad.info/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://dazzlingbad.info/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "THE GALLO 17th Anniversary 2-man series.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "DazzlingBAD Official (dazzlingbad.info)",
+  "url_verified": true
+ },
+ {
+  "id": "0311-kuromitsu",
+  "date": "2027-03-11",
+  "dow": "Thu",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜兵庫〜",
+  "venue_id": "kobe-blueport",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4645400001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4645400001"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Hyogo stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0311-kuroyume",
+  "date": "2027-03-11",
+  "dow": "Thu",
+  "band": "Kuroyume",
+  "band_jp": "黒夢",
+  "title": "KUROYUME 2027 ZEPP TOUR『2027』",
+  "venue_id": "zepp-haneda",
+  "open": "18:00",
+  "start": "19:00",
+  "price": "1F ¥14,000 / 2F ¥15,000 (+1D)",
+  "ticket_url": "https://l-tike.com/kuroyume/",
+  "ticket_label": "Lawson Ticket",
+  "ticket_links": [
+   {
+    "label": "Lawson Ticket",
+    "url": "https://l-tike.com/kuroyume/"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuroyume.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Revival Zepp Tour Tokyo Day 1 of 3.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuroyume Official (kuroyume.tokyo)",
+  "url_verified": true
+ },
+ {
+  "id": "0311-hot-style-expo-m",
+  "date": "2027-03-11",
+  "dow": "Thu",
+  "band": "HOT STYLE EXPO / Mad Dangerous (GUMMY)",
+  "band_jp": "HOT STYLE EXPO / マッド・デンジャラス",
+  "title": "HOT STYLE EXPO 2027 Final",
+  "venue_id": "ikebukuro-chop",
+  "open": "18:51",
+  "start": "19:21",
+  "price": "Adv ¥4,400 / Door ¥5,100 (+1D)",
+  "ticket_url": "https://tiget.net/events/547187",
+  "ticket_label": "TIGET",
+  "ticket_links": [
+   {
+    "label": "TIGET",
+    "url": "https://tiget.net/events/547187"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Variety event featuring Mad Dangerous of GUMMY. Advance sale opens Dec 22 at 22:51 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "TIGET",
+  "url_verified": true
+ },
+ {
+  "id": "0312-redo-ruiza-band",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Redo (Ruiza BAND)",
+  "band_jp": "Redo",
+  "title": "Redo ワンマンTour「ECLIPSE ～PENUMBRA～」※美景バースデーワンマン (Tour Final)",
+  "venue_id": "urawa-narciss",
+  "open": "15:30",
+  "start": "16:00",
+  "price": "VIP ¥9,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4632330001-P0030001P021002?P6=001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4632330001-P0030001P021002?P6=001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Afternoon VIP session of the Mikage birthday show. VIP lottery through Dec 27 at 23:59 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-codomo-dragon",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Codomo Dragon",
+  "band_jp": "コドモドラゴン",
+  "title": "CODOMO DRAGON ONEMAN TOUR「遺物化異物行脚」—「帝王切開」",
+  "venue_id": "akabane-reny-alpha",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Adv ¥5,500 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://codomo-dragon.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://codomo-dragon.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Concept album tour stop「帝王切開」.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Codomo Dragon Official (codomo-dragon.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-ensoku-screw",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Ensoku / SCREW",
+  "band_jp": "えんそく / SCREW",
+  "title": "えんそく主催2MAN「激突!!ぐるぐるドッカ～ン!!」",
+  "venue_id": "yokohama-reny-beta",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,500 / Door ¥5,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4632370001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4632370001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://ensoku.in/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Ensoku sponsored 2-man live featuring revived SCREW.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ensoku Official (ensoku.in)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-mama",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "MAMA.",
+  "band_jp": "MAMA.",
+  "title": "MAMA. 東名阪×3 RELEASE TOUR@2027「MANTRA」-spirit of 人間失格-",
+  "venue_id": "ikebukuro-edge",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4616240001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4616240001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://mama.fanpla.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tomeihan x3 release tour Tokyo stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "MAMA. Official (mama.fanpla.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-redo-ruiza-band-urawa-narcis",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Redo (Ruiza BAND)",
+  "band_jp": "Redo",
+  "title": "ECLIPSE ～PENUMBRA～ · Mikage Birthday Show (Evening)",
+  "venue_id": "urawa-narciss",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4632330001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4632330001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "General sale Jan 10 at 12:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-sadie",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Sadie",
+  "band_jp": "サディ",
+  "title": "Sadie TOUR 2027「THE BLEEDING BLACK MASS」",
+  "venue_id": "koriyama-club-9",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥7,700 (+1D)",
+  "ticket_url": "https://sadierevival.com/news/30916",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sadierevival.com/news/30916"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nationwide tour Fukushima stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Sadie Official (sadierevival.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-xanvala-xaaxaa",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "XANVALA / XAAXAA",
+  "band_jp": "XANVALA / ザアザア",
+  "title": "clubasia 31st Anniversary XANVALA 2MAN LIVE SERIES \"XANVALA VERSUS\"",
+  "venue_id": "shibuya-clubasia",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥6,000 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://eplus.jp/xanvala-versus/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/xanvala-versus/"
+   },
+   {
+    "label": "Official",
+    "url": "https://xanvala.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "clubasia 31st Anniversary 2-man series.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "XANVALA Official (xanvala.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-0-1g-no-gosan",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "0.1g no Gosan",
+  "band_jp": "0.1gの誤算",
+  "title": "11th Anniversary ONEMAN「轟音天下道！我等を何とも言わば言え、我等なす事 我等のみぞ知る。」",
+  "venue_id": "toyosu-pit",
+  "open": "18:00",
+  "start": "19:00",
+  "price": "FC A ¥6,000 / Gen B ¥5,000 / Door ¥6,500 (+1D)",
+  "ticket_url": "https://gosan.g1-corp.com/liveschedule/%EF%BC%91%EF%BC%91%E5%91%A8%E5%B9%B4%E8%B1%8A%E6%B4%B2pit/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://gosan.g1-corp.com/liveschedule/%EF%BC%91%EF%BC%91%E5%91%A8%E5%B9%B4%E8%B1%8A%E6%B4%B2pit/"
+   },
+   {
+    "label": "Official",
+    "url": "https://g1-corp.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "11th Anniversary solo live at Toyosu PIT.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "0.1g no Gosan Official (g1-corp.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-breakerz-a-b-c-z",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "BREAKERZ / A.B.C-Z",
+  "band_jp": "BREAKERZ / A.B.C-Z",
+  "title": "BREAKERZ LIVE 2027 -VS-",
+  "venue_id": "zepp-divercity",
+  "open": "18:00",
+  "start": "19:00",
+  "price": "1F ¥11,000 / 2F ¥12,000 (+1D)",
+  "ticket_url": "https://breakerz-web.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://breakerz-web.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "2-man battle series at Zepp DiverCity.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "BREAKERZ Official (breakerz-web.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-kuroyume",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Kuroyume",
+  "band_jp": "黒夢",
+  "title": "KUROYUME 2027 ZEPP TOUR『2027』",
+  "venue_id": "zepp-haneda",
+  "open": "18:00",
+  "start": "19:00",
+  "price": "1F ¥14,000 / 2F ¥15,000 (+1D)",
+  "ticket_url": "https://l-tike.com/kuroyume/",
+  "ticket_label": "Lawson Ticket",
+  "ticket_links": [
+   {
+    "label": "Lawson Ticket",
+    "url": "https://l-tike.com/kuroyume/"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuroyume.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Revival Zepp Tour Tokyo Day 2 of 3.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuroyume Official (kuroyume.tokyo)",
+  "url_verified": true
+ },
+ {
+  "id": "0312-ga-to-chou",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Ga to Chou",
+  "band_jp": "蛾と蝶",
+  "title": "Oneman Tour「分岐した世界線」",
+  "venue_id": "hiroshima-live-star-six-one",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://gatochou.bitfan.id/contents/461344",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://gatochou.bitfan.id/contents/461344"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ga to Chou Official",
+  "url_verified": true
+ },
+ {
+  "id": "0312-kuromitsu",
+  "date": "2027-03-12",
+  "dow": "Fri",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜京都〜",
+  "venue_id": "live-house-otoya-afterbeat",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Kyoto stop (exact times TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-crush-of-mode-ad",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "CRUSH OF MODE (ADAPTER. / Dacco / dieS / Hide and Seek Dorothy / Vagu*Project / etc.)",
+  "band_jp": "CRUSH OF MODE (ADAPTER. / Dacco / dieS / ハイダンシークドロシー / Vagu*Project 他)",
+  "title": "CRUSH OF MODE -SPRING SHOWCASE'27- 2STAGE CIRCUIT@YOKOHAMA (Day 1)",
+  "venue_id": "yokohama-baysis-music-lab-hamashobo",
+  "open": "12:00",
+  "start": "12:30",
+  "price": "Adv ¥5,800 / Door ¥6,800 (+1D/venue)",
+  "ticket_url": "https://www.hamashobo.com/schedule/2027-03-schedule/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.hamashobo.com/schedule/2027-03-schedule/"
+   },
+   {
+    "label": "Official",
+    "url": "https://yokohamabaysis.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Festival",
+  "notes": "ART POP ENTERTAINMENT 2-venue Yokohama circuit festival (Day 1 of 2).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Yokohama BAYSIS (yokohamabaysis.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-arlequin-plastic",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Arlequin / Plastic Tree / lynch. / DEZERT / Royz / Amai Bouryoku",
+  "band_jp": "アルルカン / Plastic Tree / lynch. / DEZERT / Royz / 甘い暴力",
+  "title": "アルルカン Presents「束の世界-SONOSEKAI-2027」",
+  "venue_id": "ex-theater-roppongi",
+  "open": "14:30",
+  "start": "15:30",
+  "price": "1F ¥8,500 / 2F ¥11,000 / 2F Front ¥14,000 (+1D)",
+  "ticket_url": "https://l-tike.com/sonosekai/",
+  "ticket_label": "Lawson Ticket",
+  "ticket_links": [
+   {
+    "label": "Lawson Ticket",
+    "url": "https://l-tike.com/sonosekai/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Festival",
+  "notes": "Six-band showcase curated by Arlequin. General sale opens Feb 6 at 10:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Lawson Ticket",
+  "url_verified": true
+ },
+ {
+  "id": "0313-elise",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "ELISE",
+  "band_jp": "ELISE",
+  "title": "ELISE 1st ANNIVERSARY「ERA」",
+  "venue_id": "shinjuku-head-power",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "",
+  "ticket_url": "https://eplus.jp/sf/detail/4643140001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4643140001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://elise-psycho.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "1st Anniversary solo live (price TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "ELISE Official (elise-psycho.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-fantastic-circus",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "FANTASTIC◇CIRCUS",
+  "band_jp": "FANTASTIC◇CIRCUS",
+  "title": "Debut 30th ANNIVERSARY LIVE TOUR 2027【Truth】ーFAN REQUEST LIVEー",
+  "venue_id": "live-roxy-shizuoka",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Adv ¥8,800 (+1D)",
+  "ticket_url": "https://fantasticcircus.com/contents/475044",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://fantasticcircus.com/contents/475044"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary Fan Request Tour Shizuoka stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "FANTASTIC◇CIRCUS Official (fantasticcircus.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-clearveil",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "ClearVeil",
+  "band_jp": "ClearVeil",
+  "title": "ClearVeil 20周年 × ElectricLadyLand 50周年 記念公演 SPECIAL ONE MAN LIVE \"OVERWRITE\"",
+  "venue_id": "nagoya-electricladyland",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "VIP ¥10,000 / Adv ¥5,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4622550001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4622550001-P0030001P021001"
+   },
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Revival",
+  "notes": "Original 5-member revival celebrating ClearVeil 20th & E.L.L. 50th Anniversary.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Japan (visunavi.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-kuroyume",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Kuroyume",
+  "band_jp": "黒夢",
+  "title": "KUROYUME 2027 ZEPP TOUR『2027』(Tour Final)",
+  "venue_id": "zepp-haneda",
+  "open": "16:00",
+  "start": "17:00",
+  "price": "1F ¥14,000 / 2F ¥15,000 (+1D)",
+  "ticket_url": "https://l-tike.com/kuroyume/",
+  "ticket_label": "Lawson Ticket",
+  "ticket_links": [
+   {
+    "label": "Lawson Ticket",
+    "url": "https://l-tike.com/kuroyume/"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuroyume.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Revival Zepp Tour Final (Tokyo Day 3 of 3).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuroyume Official (kuroyume.tokyo)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-mamireta",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Mamireta",
+  "band_jp": "まみれた",
+  "title": "まみれた単独公演「踏襲奇譚」",
+  "venue_id": "shinjuku-loft",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://eplus.jp/mamireta/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/mamireta/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo live at Shinjuku LOFT. Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-matenrou-opera",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Matenrou Opera",
+  "band_jp": "摩天楼オペラ",
+  "title": "MATENROU OPERA GIRLS ONLY GIG -LIVE魔天女2027-",
+  "venue_id": "blaze-gotanda",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Standing ¥7,000 / U-20 ¥5,500 (+¥700 D)",
+  "ticket_url": "https://diskgarage.com/ticket/detail/102980",
+  "ticket_label": "DISK GARAGE",
+  "ticket_links": [
+   {
+    "label": "DISK GARAGE",
+    "url": "https://diskgarage.com/ticket/detail/102980"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.matenrou-opera.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Women-only special concert (female attendees only).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Matenrou Opera Official (matenrou-opera.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-cali-gari",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "cali≠gari",
+  "band_jp": "カリ≠ガリ",
+  "title": "cali≠gari TOUR「Re(member):16」",
+  "venue_id": "osaka-bananahall",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Standing ¥8,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/0025530001-P0030248P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0025530001-P0030248P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.kyakusitsu.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Album-focused tour Osaka Day 1 of 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "cali≠gari Official (kyakusitsu.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-d-out",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "D=OUT",
+  "band_jp": "ダウト",
+  "title": "ダウト19〜20周年記念47都道府県TOUR「ダウト鬼念火」",
+  "venue_id": "mito-light-house",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥5,500 / Local ¥3,900 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://www.d-out.info/news/schedule/5742/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.d-out.info/news/schedule/5742/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Tour Ibaraki stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "D=OUT Official (d-out.info)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-kuromitsu",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜滋賀〜",
+  "venue_id": "shiga-bari-hari",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4646220001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4646220001"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Shiga stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-rorschach-inc",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Rorschach.inc",
+  "band_jp": "Rorschach.inc",
+  "title": "Rorschach.inc presents ホワイトデー\"白衣装\"ONE-MAN",
+  "venue_id": "nishi-ogikubo-betty-room",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://www.visunavi.com/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "White Day special white-costume oneman live.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Japan (visunavi.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-sadie",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Sadie",
+  "band_jp": "サディ",
+  "title": "Sadie TOUR 2027「THE BLEEDING BLACK MASS」",
+  "venue_id": "sendai-macana",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥7,700 (+1D)",
+  "ticket_url": "https://sadierevival.com/news/30916",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sadierevival.com/news/30916"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nationwide tour Sendai stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Sadie Official (sadierevival.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-matsutake-works",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Matsutake Works",
+  "band_jp": "マツタケワークス",
+  "title": "二千二十七年単独興行行脚「ぼくらの十日間戦争」",
+  "venue_id": "motoyawata-route14",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "S ¥5,000 / Adv & Door ¥1,000 (+1D)",
+  "ticket_url": "https://mt-works.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://mt-works.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "One-coin/¥1,000 release oneman tour Chiba stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Matsutake Works Official (mt-works.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0313-dueljewel",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "DuelJewel",
+  "band_jp": "デュエルジュエル",
+  "title": "DuelJewel 25/30 Anniversary 47-Prefecture Tour「INFINITY」",
+  "venue_id": "sapporo-crazy-monkey",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.visunavi.com/2026-09-03/55124/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-09-03/55124/"
+   },
+   {
+    "label": "News",
+    "url": "https://gekirock.com/news/2026/10/dueljewel_anniversary_tour_final.php"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Tour Announcement",
+  "url_verified": true
+ },
+ {
+  "id": "0313-zero-hz",
+  "date": "2027-03-13",
+  "dow": "Sat",
+  "band": "Zero[Hz]",
+  "band_jp": "零[Hz]",
+  "title": "9th Anniversary & Indies Last Oneman Tour『SIXAXIZ-2027-』",
+  "venue_id": "takamatsu-dime",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://zerohz.tokyo/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://zerohz.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "9th Anniversary & indies-final tour Shikoku stop (times & price TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Zero[Hz] Official (zerohz.tokyo)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-crush-of-mode-he",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "CRUSH OF MODE (heidi. / NoGoD / Matsutake Works / Mamireta / NETH PRIERE CAIN / Kaijin Nijumensou / etc.)",
+  "band_jp": "CRUSH OF MODE (heidi. / NoGoD / マツタケワークス / まみれた / NETH PRIERE CAIN / 怪人二十面奏 他)",
+  "title": "CRUSH OF MODE -SPRING SHOWCASE'27- 2STAGE CIRCUIT@YOKOHAMA (Day 2)",
+  "venue_id": "yokohama-baysis-music-lab-hamashobo",
+  "open": "12:00",
+  "start": "12:30",
+  "price": "Adv ¥5,800 / Door ¥6,800 (+1D/venue)",
+  "ticket_url": "https://www.hamashobo.com/schedule/2027-03-schedule/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.hamashobo.com/schedule/2027-03-schedule/"
+   },
+   {
+    "label": "Official",
+    "url": "https://yokohamabaysis.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Festival",
+  "notes": "ART POP ENTERTAINMENT 2-venue Yokohama circuit festival (Day 2 of 2).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Yokohama BAYSIS (yokohamabaysis.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-hero",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "HERO",
+  "band_jp": "HERO",
+  "title": "HERO 最初で最後の47都道府県ツアー「俺たちがHEROです。」",
+  "venue_id": "tsukuba-parkdiner",
+  "open": "14:30",
+  "start": "15:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://bitfan.id/users/hero",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://bitfan.id/users/hero"
+   },
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4597930001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Tour Ibaraki stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "HERO Official (Bitfan)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-chanty",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "Chanty",
+  "band_jp": "Chanty",
+  "title": "Chanty ONE MAN TOUR 2027「アンコンテンポラリー」",
+  "venue_id": "niigata-club-riverst",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Adv ¥4,500 / Door ¥5,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4626660001-P0030001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4626660001-P0030001"
+   },
+   {
+    "label": "Official",
+    "url": "https://chanty.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nationwide oneman tour Niigata stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Chanty Official (chanty.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-168-aoi",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "168 (AOI)",
+  "band_jp": "168 (向日葵)",
+  "title": "168 15th ANNIVERSARY TOUR -White Day Special-",
+  "venue_id": "shibuya-kinmirai-kaikan",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "S ¥9,500 / Adv ¥7,500 / Door ¥8,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4621460001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4621460001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "AOI (ex-Ayabie) 15th Anniversary White Day solo live (Support: Ruiza, NAOKI, YUKI, IPPEI).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-dolly-4-44",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "Dolly / 4:44",
+  "band_jp": "Dolly / 4:44",
+  "title": "Dolly主催2マンイベント「厭世蜜月人形奇譚・上弦」第3章「不思議の国のアリス」",
+  "venue_id": "ikebukuro-edge",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥6,000 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4624310001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4624310001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://dolly-official.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Dolly sponsored 2-man series Chapter 3.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Dolly Official (dolly-official.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-cali-gari",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "cali≠gari",
+  "band_jp": "カリ≠ガリ",
+  "title": "cali≠gari TOUR「Re(member):17」",
+  "venue_id": "osaka-bananahall",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Standing ¥8,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/0025530001-P0030249P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0025530001-P0030249P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.kyakusitsu.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Album-focused tour Osaka Day 2 of 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "cali≠gari Official (kyakusitsu.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-gotcharocka-merr",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "GOTCHAROCKA / MERRY",
+  "band_jp": "GOTCHAROCKA / メリー",
+  "title": "GOTCHAROCKA Monthly series CLUB PHASE 26th Anniversary企画「甘」-スウィートインヴィテーション-",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,000 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4633060001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4633060001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.gotcharocka.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "CLUB PHASE 26th Anniversary monthly 2-man live.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "GOTCHAROCKA Official (gotcharocka.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0314-dueljewel",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "DuelJewel",
+  "band_jp": "デュエルジュエル",
+  "title": "DuelJewel 25/30 Anniversary 47-Prefecture Tour「INFINITY」",
+  "venue_id": "sapporo-crazy-monkey",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.visunavi.com/2026-09-03/55124/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-09-03/55124/"
+   },
+   {
+    "label": "News",
+    "url": "https://gekirock.com/news/2026/10/dueljewel_anniversary_tour_final.php"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Tour Announcement",
+  "url_verified": true
+ },
+ {
+  "id": "0314-ga-to-chou",
+  "date": "2027-03-14",
+  "dow": "Sun",
+  "band": "Ga to Chou",
+  "band_jp": "蛾と蝶",
+  "title": "Oneman Tour「分岐した世界線」",
+  "venue_id": "fukuoka-drum-son",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://gatochou.bitfan.id/contents/461344",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://gatochou.bitfan.id/contents/461344"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ga to Chou Official",
+  "url_verified": true
+ },
+ {
+  "id": "0315-gotcharocka",
+  "date": "2027-03-15",
+  "dow": "Mon",
+  "band": "GOTCHAROCKA",
+  "band_jp": "GOTCHAROCKA",
+  "title": "GOTCHAROCKA Monthly series CLUB PHASE 26th Anniversary企画「甘」-スウィートリベンジ-",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,600 (+1D)",
+  "ticket_url": "https://www.gotcharocka.com/live",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.gotcharocka.com/live"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "CLUB PHASE 26th Anniversary monthly solo live.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "GOTCHAROCKA Official (gotcharocka.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0315-kakumay",
+  "date": "2027-03-15",
+  "dow": "Mon",
+  "band": "KAKUMAY",
+  "band_jp": "KAKUMAY",
+  "title": "cacao -100％",
+  "venue_id": "ikebukuro-blackhole",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,000 / Door ¥0 (+1D)",
+  "ticket_url": "https://kakumay.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kakumay.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo live at Ikebukuro BlackHole.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "KAKUMAY Official (kakumay.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0315-melltaku",
+  "date": "2027-03-15",
+  "dow": "Mon",
+  "band": "Melltaku",
+  "band_jp": "Melltaku",
+  "title": "Melltaku 3rd Anniversary ONE MAN LIVE『NEVER END』",
+  "venue_id": "ikebukuro-edge",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "S ¥10,000 / A ¥3,000 / B ¥1,000 / Door ¥0 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4616670001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4616670001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "3rd Anniversary solo live (Support: RAYZO, Amane & LANA [Misui], Mayu [LAY ABOUT WORLD]).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0315-ga-to-chou",
+  "date": "2027-03-15",
+  "dow": "Mon",
+  "band": "Ga to Chou",
+  "band_jp": "蛾と蝶",
+  "title": "Oneman Tour「分岐した世界線」",
+  "venue_id": "fukuoka-drum-son",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://gatochou.bitfan.id/contents/461344",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://gatochou.bitfan.id/contents/461344"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Ga to Chou Official",
+  "url_verified": true
+ },
+ {
+  "id": "0315-sick",
+  "date": "2027-03-15",
+  "dow": "Mon",
+  "band": "Sick²",
+  "band_jp": "シックス",
+  "title": "2027ジェネ☆バースデーONEMAN TOUR「誕生日に自分を殺しました。」-東京編-",
+  "venue_id": "shibuya-rex",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://sick2.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sick2.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vo. Gene★ Birthday Oneman Tour Tokyo stop (times & price TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Sick² Official (sick2.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0316-luna-sea",
+  "date": "2027-03-16",
+  "dow": "Tue",
+  "band": "LUNA SEA",
+  "band_jp": "LUNA SEA",
+  "title": "LUNA SEA SLAVE 35th ANNIVERSARY SLAVE限定GIG TOUR -DEAR SLAVES 2027-",
+  "venue_id": "sendai-sunplaza-hall",
+  "open": "17:30",
+  "start": "18:30",
+  "price": "Seat A ¥16,500 (w/ goods) / Seat B ¥12,100",
+  "ticket_url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Official Fan Club「SLAVE」35th Anniversary members-only tour Sendai stop.",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "LUNA SEA SLAVE Official (lunasea-slave.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0317-vistlip",
+  "date": "2027-03-17",
+  "dow": "Wed",
+  "band": "vistlip",
+  "band_jp": "vistlip",
+  "title": "vistlip ONE MAN LIVE [20270317]",
+  "venue_id": "spotify-o-west",
+  "open": "17:15",
+  "start": "18:00",
+  "price": "Adv ¥7,000 / Door ¥8,000 (+1D)",
+  "ticket_url": "https://www.vistlip.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.vistlip.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo oneman live at Spotify O-WEST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "vistlip.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0317-psycho-le-c-mu",
+  "date": "2027-03-17",
+  "dow": "Wed",
+  "band": "Psycho le Cému",
+  "band_jp": "サイコ・ル・シェイム",
+  "title": "Psycho le Cému 2027 Birthday Live「AYA BIRTHDAY QUEST〜おてんば魔法使いが生まれし日〜」",
+  "venue_id": "kawasaki-serbian-night",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥6,600 (+1D)",
+  "ticket_url": "https://www.diskgarage.com/",
+  "ticket_label": "DISK GARAGE",
+  "ticket_links": [
+   {
+    "label": "DISK GARAGE",
+    "url": "https://www.diskgarage.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Gt. AYA birthday oneman live at Kawasaki Serbian Night.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "diskgarage.com / VISUNAVI",
+  "url_verified": false
+ },
+ {
+  "id": "0318-umbrella",
+  "date": "2027-03-18",
+  "dow": "Thu",
+  "band": "umbrella",
+  "band_jp": "umbrella",
+  "title": "umbrella 17th anniversary ONE MAN【雨天、結構。】",
+  "venue_id": "osaka-bigcat",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/2442690001-P0030005P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/2442690001-P0030005P021001"
+   },
+   {
+    "label": "X",
+    "url": "https://xxumbrellaxx.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "17th Anniversary tour final & milestone first oneman at Osaka BIGCAT.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "xxumbrellaxx.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0318-moi-dix-mois",
+  "date": "2027-03-18",
+  "dow": "Thu",
+  "band": "Moi dix Mois",
+  "band_jp": "Moi dix Mois",
+  "title": "25e anniversaire「生誕典礼祭 Mana様 BirthDay Tour 2027」(Day 1)",
+  "venue_id": "shibuya-ongakudo",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://moidixmois.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://moidixmois.net/"
+   },
+   {
+    "label": "Poster",
+    "url": "https://pbs.twimg.com/media/HWj5c1TbUAAEhn2.jpg"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "25th Anniversary tour opening / Mana Birthday Celebration Day 1. Times & ticket details TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "moidixmois.net / vk.gy",
+  "url_verified": false
+ },
+ {
+  "id": "0318-sick",
+  "date": "2027-03-18",
+  "dow": "Thu",
+  "band": "Sick²",
+  "band_jp": "Sick²",
+  "title": "2027ジェネ☆バースデーONEMAN TOUR「誕生日に自分を殺しました。」(Osaka)",
+  "venue_id": "shinsaibashi-juza",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://sick2.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sick2.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vo. Gene☆ Birthday Oneman Tour Osaka stop. Times & ticket pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "sick2.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0319-blaze",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "BLAZE",
+  "band_jp": "BLAZE",
+  "title": "東名阪単独救難行脚「流転」TOUR FINAL 特別単独公演「BLAZE」",
+  "venue_id": "blaze-gotanda",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "VIP ¥10,000 / Adv ¥5,000 / Door ¥6,000 / Promo ¥1,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4597620001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4597620001"
+   },
+   {
+    "label": "Official",
+    "url": "https://blaze-official.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tomeihan solo tour final special oneman at BLAZE GOTANDA; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "blaze-official.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0319-dennou-himeca",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "Dennou Himeca",
+  "band_jp": "電脳ヒメカ",
+  "title": "ONEMAN LIVE「エターナルダンジョン極 Lv.4」",
+  "venue_id": "akabane-reny-alpha",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv A ¥5,000 / Adv B ¥2,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/3888170001-P0030005P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/3888170001-P0030005P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://dennou-himeca.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo oneman series Lv.4 at Akabane ReNY alpha; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "dennou-himeca.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0319-xanvala-codomo-d",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "XANVALA × Codomo Dragon",
+  "band_jp": "XANVALA × コドモドラゴン",
+  "title": "clubasia 31st Anniversary XANVALA 2MAN LIVE SERIES \"XANVALA VERSUS\"",
+  "venue_id": "shibuya-clubasia",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥6,000 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://www.codomokai.com/posts/schedule/pxchap",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.codomokai.com/posts/schedule/pxchap"
+   },
+   {
+    "label": "Official",
+    "url": "https://xanvala.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "2-man live in XANVALA's clubasia 31st Anniversary versus series.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "xanvala.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0319-arlequin",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "Arlequin",
+  "band_jp": "アルルカン",
+  "title": "アルルカン LIVE TOUR 2027「WORLD IS MINE」-FC only-",
+  "venue_id": "spotify-o-crest",
+  "open": "18:30",
+  "start": "19:00",
+  "price": "Adv ¥6,000 / Student ¥3,000 / Door ¥6,500 (+1D)",
+  "ticket_url": "https://arlequin-web.com/schedule/5059.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arlequin-web.com/schedule/5059.html"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Official Fan Club 'アバタモエクボ' members-only kickoff night of 'WORLD IS MINE' tour.",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "arlequin-web.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0319-kuromitsu",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "47都道府県ONEMAN TOUR「2回目の告白」～大阪～",
+  "venue_id": "shinsaibashi-clapper",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Osaka stop of Kuromitsu's 47-prefecture oneman tour. Exact OPEN/START TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "kuromitsu.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0319-moi-dix-mois",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "Moi dix Mois",
+  "band_jp": "Moi dix Mois",
+  "title": "25e anniversaire「生誕典礼祭 Mana様 BirthDay Tour 2027」(Day 2)",
+  "venue_id": "shibuya-ongakudo",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://moidixmois.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://moidixmois.net/"
+   },
+   {
+    "label": "Poster",
+    "url": "https://pbs.twimg.com/media/HWj5c1TbUAAEhn2.jpg"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "25th Anniversary tour / Mana Birthday Celebration Day 2 (Mana's actual birthday). Times & ticket details TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "moidixmois.net / vk.gy",
+  "url_verified": false
+ },
+ {
+  "id": "0319-sick",
+  "date": "2027-03-19",
+  "dow": "Fri",
+  "band": "Sick²",
+  "band_jp": "Sick²",
+  "title": "2027ジェネ☆バースデーONEMAN TOUR「誕生日に自分を殺しました。」(Nagoya)",
+  "venue_id": "nagoya-music-farm",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://sick2.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sick2.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vo. Gene☆ Birthday Oneman Tour Nagoya stop. Times & ticket pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "sick2.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-vinyl-unplugged",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "VINYL unplugged",
+  "band_jp": "VINYL unplugged",
+  "title": "VINYL unplugged TOUR 2027『BLOSSOM & STRINGS』＝神戸公演＝",
+  "venue_id": "acoustic-cabin-kakuredani",
+  "open": "14:00",
+  "start": "14:30",
+  "price": "Adv ¥4,000 / Door ¥4,500 (+1D)",
+  "ticket_url": "https://tiget.net/",
+  "ticket_label": "TIGET",
+  "ticket_links": [
+   {
+    "label": "TIGET",
+    "url": "https://tiget.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Acoustic tour Kobe stop by VINYL unplugged (Yoshifumi Fukui & Shin Suzuki); tickets via TIGET.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "tiget.net / natalie.mu",
+  "url_verified": false
+ },
+ {
+  "id": "0320-hero",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "HERO",
+  "band_jp": "HERO",
+  "title": "最初で最後の47都道府県ツアー「俺たちがHEROです。」",
+  "venue_id": "kochi-ri-ver",
+  "open": "14:30",
+  "start": "15:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 / Student ¥1,000 / Local ¥0 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4597950001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4597950001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Rescheduled Kochi stop of HERO's 47-prefecture nationwide tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "hero-izm.bitfan.id (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-nicori-light-tou",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "Nicori Light Tours",
+  "band_jp": "Nicori Light Tours",
+  "title": "Nicori Light Tours ~ Tour 2027 ~『TRI-COLOR』",
+  "venue_id": "spice-sapporo",
+  "open": "15:30",
+  "start": "16:00",
+  "price": "Standing ¥7,000 (+1D)",
+  "ticket_url": "https://tiget.net/events/529024",
+  "ticket_label": "TIGET",
+  "ticket_links": [
+   {
+    "label": "TIGET",
+    "url": "https://tiget.net/events/529024"
+   },
+   {
+    "label": "Official",
+    "url": "https://nicorilighttours.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Band led by ex-Janne Da Arc members you & kiyo, with support Dr. shuji. Sapporo tour stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "nicorilighttours.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-fake",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "FAKE?",
+  "band_jp": "FAKE?",
+  "title": "FAKE? LIVE 2027『Full Circle』Breathe Out... ～Setlist by INORAN～",
+  "venue_id": "ex-theater-roppongi",
+  "open": "16:00",
+  "start": "17:00",
+  "price": "VIP ¥22,000 / Standing ¥8,800 / Seated ¥9,900 (+¥600 D)",
+  "ticket_url": "https://www.hedfuc.com/en/upcoming-lives",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.hedfuc.com/en/upcoming-lives"
+   },
+   {
+    "label": "Official",
+    "url": "https://inoran.org/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Revival",
+  "notes": "KEN LLOYD & INORAN (LUNA SEA) reunion live with support: KOKI (The BONEZ), Aki (SID), Nobuaki Kaneko (RIZE/RED ORCA), DJ BASS, d-kiku.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "inoran.org (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-cali-gari",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "cali≠gari",
+  "band_jp": "cali≠gari",
+  "title": "cali≠gari TOUR「Re(member):16」",
+  "venue_id": "shibuya-www-x",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Standing ¥8,000 (+1D) [SOLD OUT]",
+  "ticket_url": "https://eplus.jp/sf/detail/0025530001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0025530001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.kyakusitsu.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "sold_out",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "SOLD OUT. Day 1 of Tokyo 2-day run on farewell-era tour (Support: Dr. Hiroshi Sasabuchi, Manip. Motohisa Shiraishi).",
+  "fc_only": false,
+  "sold_out": true,
+  "source_label": "kyakusitsu.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-nocturnal-bloodl",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "NOCTURNAL BLOODLUST × I to Rito no Musyozoku",
+  "band_jp": "NOCTURNAL BLOODLUST × 哀と凛人の無所属",
+  "title": "NOCTURNAL BLOODLUST presents \"THE OMEN TOUR\"",
+  "venue_id": "nagoya-club-3star-imaike",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://livepocket.jp/e/fdset",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/e/fdset"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.nocturnalbloodlust.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "2-man tour Nagoya stop hosted by NOCTURNAL BLOODLUST (confirmed at Imaike 3STAR on official/gekirock; vk.gy notes Kurumamichi branch — verify venue on ticket).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "nocturnalbloodlust.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-cazqui",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "Cazqui",
+  "band_jp": "Cazqui",
+  "title": "Cazqui 3rd ONEMAN LIVE「Rewired.」",
+  "venue_id": "shibuya-rex",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4623670001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4623670001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "3rd solo oneman live by guitarist Cazqui (ex-NOCTURNAL BLOODLUST); tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "eplus.jp",
+  "url_verified": false
+ },
+ {
+  "id": "0320-arlequin",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "Arlequin",
+  "band_jp": "アルルカン",
+  "title": "アルルカン LIVE TOUR 2027「WORLD IS MINE」",
+  "venue_id": "spotify-o-crest",
+  "open": "18:30",
+  "start": "19:00",
+  "price": "Adv ¥6,000 / Student ¥3,000 / Door ¥6,500 (+1D)",
+  "ticket_url": "https://arlequin-web.com/schedule/5060.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arlequin-web.com/schedule/5060.html"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "General public Day 2 at Spotify O-Crest on 'WORLD IS MINE' nationwide tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "arlequin-web.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-kuromitsu",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "47都道府県ONEMAN TOUR「2回目の告白」～和歌山～",
+  "venue_id": "wakayama-live-space-moments",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Wakayama stop of Kuromitsu's 47-prefecture oneman tour. Exact OPEN/START TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "kuromitsu.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0320-neth-priere-cain",
+  "date": "2027-03-20",
+  "dow": "Sat",
+  "band": "NETH PRIERE CAIN",
+  "band_jp": "NETH PRIERE CAIN",
+  "title": "単独公演TOUR「旅路之翼」",
+  "venue_id": "shin-yokohama-new-side-beach",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://n-p-cain.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://n-p-cain.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour opener of nationwide oneman tour '旅路之翼' (inside Yokohama Arena 1F). Times & pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "n-p-cain.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-shazna-penicilli",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "SHAZNA / PENICILLIN / Plastic Tree / FANTASTIC◇CIRCUS / wyse / D'espairsRay",
+  "band_jp": "SHAZNA / PENICILLIN / Plastic Tree / FANTASTIC◇CIRCUS / wyse / D'espairsRay",
+  "title": "OSAKA MUSE 40th Anniversary Special DAY2 “GRATITUDE”",
+  "venue_id": "sgc-hall-ariake",
+  "open": "13:00",
+  "start": "14:00",
+  "price": "Reserved ¥13,000",
+  "ticket_url": "https://eplus.jp/osakamuse-40th/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/osakamuse-40th/"
+   },
+   {
+    "label": "Official",
+    "url": "https://muse-40th.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Festival",
+  "notes": "Vernal Equinox Day national holiday. Major 6-band 90s/00s Visual Kei legend festival celebrating OSAKA MUSE's 40th anniversary in Tokyo (all-seated).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0321-cali-gari",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "cali≠gari",
+  "band_jp": "cali≠gari",
+  "title": "cali≠gari TOUR「Re(member):17」",
+  "venue_id": "shibuya-www-x",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Standing ¥8,000 (+1D) [SOLD OUT]",
+  "ticket_url": "https://eplus.jp/sf/detail/0025530001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0025530001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.kyakusitsu.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "sold_out",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox Day. SOLD OUT. Day 2 of Tokyo 2-day run on farewell-era tour (Support: Dr. Hiroshi Sasabuchi, Manip. Motohisa Shiraishi).",
+  "fc_only": false,
+  "sold_out": true,
+  "source_label": "kyakusitsu.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-sadie",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "Sadie",
+  "band_jp": "Sadie",
+  "title": "Sadie 22nd Anniversary Live「DEVIL'S TABOO」",
+  "venue_id": "zepp-shinjuku",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "Adv ¥7,700 (+1D)",
+  "ticket_url": "https://sadierevival.com/news/30916",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sadierevival.com/news/30916"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox Day. Sadie 22nd Anniversary milestone oneman & TOUR 'THE BLEEDING BLACK MASS' Final at Zepp Shinjuku.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "sadierevival.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-verde-azavana",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "Verde/ × Azavana",
+  "band_jp": "Verde/ × Azavana",
+  "title": "Verde/ 2MAN LIVE「TWIN RESONANCE」",
+  "venue_id": "shibuya-rex",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,600 (+1D)",
+  "ticket_url": "https://livepocket.jp/",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Vernal Equinox Day. 2-man live featuring Verde/ (Shou of A9) and Azavana; tickets via LivePocket.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "livepocket.jp",
+  "url_verified": false
+ },
+ {
+  "id": "0321-nocturnal-bloodl",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "NOCTURNAL BLOODLUST × I to Rito no Musyozoku",
+  "band_jp": "NOCTURNAL BLOODLUST × 哀と凛人の無所属",
+  "title": "NOCTURNAL BLOODLUST presents \"THE OMEN TOUR\"",
+  "venue_id": "shinsaibashi-live-house-pangea",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+¥600 D)",
+  "ticket_url": "https://livepocket.jp/t/theomentour",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/t/theomentour"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.nocturnalbloodlust.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Vernal Equinox Day. 2-man tour Osaka stop hosted by NOCTURNAL BLOODLUST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "nocturnalbloodlust.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-kuromitsu",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "47都道府県ONEMAN TOUR「2回目の告白」～奈良～",
+  "venue_id": "ikoma-rhebgate",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox Day. Nara stop of Kuromitsu's 47-prefecture oneman tour. Exact OPEN/START TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "kuromitsu.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-neth-priere-cain",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "NETH PRIERE CAIN",
+  "band_jp": "NETH PRIERE CAIN",
+  "title": "単独公演TOUR「旅路之翼」",
+  "venue_id": "tower-records-shibuya",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://n-p-cain.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://n-p-cain.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox Day. Tower Records Shibuya live / in-store stop on '旅路之翼' tour; times & details TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "n-p-cain.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-splendid-god-gir",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "SPLENDID GOD GIRAFFE",
+  "band_jp": "SPLENDID GOD GIRAFFE",
+  "title": "SPLENDID GOD GIRAFFE 5th Anniversary Oneman Tour 2027「麒麟五年搾り」",
+  "venue_id": "kobe-live-music-club-padoma",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://splendidgodgiraffe.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://splendidgodgiraffe.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox Day. Kobe stop of 5th Anniversary nationwide tour (ex-LEZARD members). Times & price TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "splendidgodgiraffe.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0321-wednesday",
+  "date": "2027-03-21",
+  "dow": "Sun",
+  "band": "Wednesday",
+  "band_jp": "ウェンズデー",
+  "title": "ウェンズデー27thアニバ修羅場",
+  "venue_id": "hitachi-systems-hall-sendai-theater-hall",
+  "open": "",
+  "start": "",
+  "price": "Free admission (完全入場無料)",
+  "ticket_url": "https://www.visunavi.com/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox Day. Sendai Visual Kei veteran band Wednesday's 27th Anniversary completely free hall oneman. Times TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI",
+  "url_verified": false
+ },
+ {
+  "id": "0322-hero",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "HERO",
+  "band_jp": "HERO",
+  "title": "最初で最後の47都道府県ツアー「俺たちがHEROです。」",
+  "venue_id": "kofu-kazoo-hall",
+  "open": "14:30",
+  "start": "15:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4597960001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4597960001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox substitute holiday. Yamanashi stop of HERO's 47-prefecture nationwide tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "hero-izm.bitfan.id (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0322-sophia-la-cryma",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "SOPHIA × La'cryma Christi",
+  "band_jp": "SOPHIA × La'cryma Christi",
+  "title": "OSAKA MUSE 40th Anniversary Special DAY3 “LEGEND 2MAN”",
+  "venue_id": "sgc-hall-ariake",
+  "open": "15:30",
+  "start": "16:30",
+  "price": "S Seat ¥13,000 / Reserved ¥11,000",
+  "ticket_url": "https://eplus.jp/osakamuse-40th/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/osakamuse-40th/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Vernal Equinox substitute holiday. Historic 90s Visual Kei 2-man closing OSAKA MUSE's 40th Anniversary 3-day Ariake festival.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0322-lynch",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "lynch.",
+  "band_jp": "lynch.",
+  "title": "ZEPP TOUR'27「IGNITE THE CLIMAX」#2 -ZONKED ZEALOT-",
+  "venue_id": "zepp-sapporo",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "All Reserved ¥8,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/0146610001-P0030888P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0146610001-P0030888P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://pc.lynch.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox substitute holiday. Zepp tour Sapporo stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "pc.lynch.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0322-verde-feat-jui",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "Verde/ (feat. Jui)",
+  "band_jp": "Verde/ (Guest Vo. 樹威)",
+  "title": "COLLABORATION ONE-MAN LIVE SERIES 2027「NEO TOKYO TRIBE®︎」",
+  "venue_id": "shibuya-rex",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,600 (+1D)",
+  "ticket_url": "https://www.gotcharocka.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.gotcharocka.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox substitute holiday. Collaboration oneman by Verde/ (Shou of A9) featuring guest vocalist Jui (GOTCHAROCKA) + support Yusuke & Yo (Matenrou Opera), KEN'ICHI, KAZAMI (DaizyStripper).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "gotcharocka.com / LivePocket",
+  "url_verified": false
+ },
+ {
+  "id": "0322-i-to-rito-no-mus",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "I to Rito no Musyozoku",
+  "band_jp": "哀と凛人の無所属",
+  "title": "無所属単独営利目的ライヴ『関西怪奇珍道中-大阪編-』",
+  "venue_id": "shinsaibashi-live-house-pangea",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "",
+  "ticket_url": "https://eplus.jp/sf/detail/4641610001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4641610001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo show. General sale through Mar 21 at 18:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0322-luna-sea",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "LUNA SEA",
+  "band_jp": "LUNA SEA",
+  "title": "LUNA SEA SLAVE 35th ANNIVERSARY SLAVE限定GIG TOUR -DEAR SLAVES 2027-",
+  "venue_id": "aichi-prefectural-art-theater-main-hall",
+  "open": "17:00",
+  "start": "18:00",
+  "price": "Reserved B ¥12,100 / Reserved A (w/ goods) ¥16,500",
+  "ticket_url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.lunasea.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Vernal Equinox substitute holiday. Official Fan Club 'SLAVE' members only. Nagoya stop of 5-city FC tour.",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "lunasea.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0322-vivarush-screw",
+  "date": "2027-03-22",
+  "dow": "Mon",
+  "band": "Vivarush × SCREW",
+  "band_jp": "ビバラッシュ × SCREW",
+  "title": "ビバラッシュ PRESENTS 2MAN LIVE「VIVA LOVER」",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥4,500 / Door ¥5,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4648080001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4648080001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://vivarush.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Vernal Equinox substitute holiday. 2-man live presented by Vivarush featuring revived V-kei veterans SCREW.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "vivarush.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0323-senketsu-akochan",
+  "date": "2027-03-23",
+  "dow": "Tue",
+  "band": "Senketsu Akochan",
+  "band_jp": "鮮血A子ちゃん",
+  "title": "単独ツアー「死んだ奴から帰りの会」",
+  "venue_id": "ikebukuro-edge",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "",
+  "ticket_url": "https://eplus.jp/sf/detail/4630470001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4630470001-P0030001P021001"
+   },
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tokyo stop of solo tour '死んだ奴から帰りの会'; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI / e+",
+  "url_verified": false
+ },
+ {
+  "id": "0323-kumorinochi",
+  "date": "2027-03-23",
+  "dow": "Tue",
+  "band": "Kumorinochi,",
+  "band_jp": "曇りのち、",
+  "title": "曇りのち、1.5周年単独公演",
+  "venue_id": "blaze-gotanda",
+  "open": "",
+  "start": "",
+  "price": "Door Free (+1D)",
+  "ticket_url": "https://kumorinochi.tokyo/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kumorinochi.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "1.5th Anniversary free-door solo oneman at BLAZE GOTANDA. Exact OPEN/START TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "kumorinochi.tokyo (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0324-dennou-himeca",
+  "date": "2027-03-24",
+  "dow": "Wed",
+  "band": "Dennou Himeca",
+  "band_jp": "電脳ヒメカ",
+  "title": "楽生誕ONEMAN LIVE「不思議の国のアンバースデー」",
+  "venue_id": "spotify-o-west",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv w/ perk ¥4,000 / Door ¥0 (+1D)",
+  "ticket_url": "https://livepocket.jp/e/c4pq2",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/e/c4pq2"
+   },
+   {
+    "label": "Official",
+    "url": "https://dennou-himeca.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Member Raku birthday oneman live (free door admission +1D, or ¥4,000 advance with bonus).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "dennou-himeca.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0324-zera",
+  "date": "2027-03-24",
+  "dow": "Wed",
+  "band": "ZERA",
+  "band_jp": "ゼラ",
+  "title": "7周年記念無料ワンマンツアー「VII -THE LEGACY-」",
+  "venue_id": "yokohama-reny-beta",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Bonus Adv ¥5,000 / Free Entry (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4643650001-P0030001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4643650001-P0030001"
+   },
+   {
+    "label": "Official",
+    "url": "https://planet-child.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "7th Anniversary free oneman tour Yokohama stop (Support Dr. Hibiki of Matenrou Opera).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "planet-child.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0324-kuromitsu",
+  "date": "2027-03-24",
+  "dow": "Wed",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "47 Prefecture Oneman Tour「2回目の告白」– Saitama",
+  "venue_id": "urawa-narciss",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official",
+  "url_verified": true
+ },
+ {
+  "id": "0325-zera",
+  "date": "2027-03-25",
+  "dow": "Thu",
+  "band": "ZERA",
+  "band_jp": "ゼラ",
+  "title": "7周年記念無料ワンマンツアー「VII -THE LEGACY-」",
+  "venue_id": "shibuya-www",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Bonus Adv ¥5,000 / Free Entry (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4643410001-P0030003P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4643410001-P0030003P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://planet-child.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "7th Anniversary free oneman tour Tokyo stop (Support Dr. Hibiki of Matenrou Opera).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "planet-child.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0325-ibitsu-maru-my-l",
+  "date": "2027-03-25",
+  "dow": "Thu",
+  "band": "Ibitsu Maru × My Lonely Vacation",
+  "band_jp": "イビツ マル × My Lonely Vacation",
+  "title": "Naki Birthday 2-Man Live「イビツな明日を生かしてしまう」",
+  "venue_id": "shinsaibashi-clapper",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥4,500",
+  "ticket_url": "https://livepocket.jp/e/0325clapper",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/e/0325clapper"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Two-band show celebrating Naki’s birthday. General sale from Feb 13 at 12:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "LivePocket",
+  "url_verified": true
+ },
+ {
+  "id": "0325-merry-metronome",
+  "date": "2027-03-25",
+  "dow": "Thu",
+  "band": "MERRY / Metronome / deadman",
+  "band_jp": "メリー / メトロノーム / deadman",
+  "title": "スプリットツアー『M.M.D2027 桜と雨 不機嫌な羊』",
+  "venue_id": "heaven-s-rock-saitama-shintoshin-vj-3",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://merryweb.jp/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://merryweb.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Opening night of 3-band veteran Visual Kei split tour (MERRY, Metronome, deadman). Times & price TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "merryweb.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0325-rurunone",
+  "date": "2027-03-25",
+  "dow": "Thu",
+  "band": "Rurunone",
+  "band_jp": "ルルノネ",
+  "title": "ルルノネ 単独公演",
+  "venue_id": "akabane-reny-alpha",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.visunavi.com/2026-12-12/58760/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-12-12/58760/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo oneman live at Akabane ReNY alpha. Times & ticket pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI",
+  "url_verified": false
+ },
+ {
+  "id": "0326-xaaxaa",
+  "date": "2027-03-26",
+  "dow": "Fri",
+  "band": "XAAXAA",
+  "band_jp": "ザアザア",
+  "title": "亞ん生誕ワンマン～殻を破り、新たな伝説へ～",
+  "venue_id": "shibuya-eggman",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://xaa-xaa.site/2026/11/25/2454/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://xaa-xaa.site/2026/11/25/2454/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Dr. An birthday oneman live at shibuya eggman.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "xaa-xaa.site (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0326-mucc",
+  "date": "2027-03-26",
+  "dow": "Fri",
+  "band": "MUCC",
+  "band_jp": "MUCC",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "namba-hatch",
+  "open": "17:30",
+  "start": "18:30",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://www.55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.55-69.com/news/31538"
+   },
+   {
+    "label": "Official",
+    "url": "https://55-69.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour opening night of 30th Anniversary tour supporting 18th album 'LOTUS'.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "55-69.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0326-dueljewel",
+  "date": "2027-03-26",
+  "dow": "Fri",
+  "band": "DuelJewel",
+  "band_jp": "デュエルジュエル",
+  "title": "DuelJewel 25/30 Anniversary 47-Prefecture Tour「INFINITY」",
+  "venue_id": "fukuoka-insa",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.visunavi.com/2026-09-03/55124/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-09-03/55124/"
+   },
+   {
+    "label": "News",
+    "url": "https://gekirock.com/news/2026/10/dueljewel_anniversary_tour_final.php"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Tour Announcement",
+  "url_verified": true
+ },
+ {
+  "id": "0326-kuromitsu",
+  "date": "2027-03-26",
+  "dow": "Fri",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "47 Prefecture Oneman Tour「2回目の告白」– Gifu",
+  "venue_id": "yanagase-ants",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official",
+  "url_verified": true
+ },
+ {
+  "id": "0327-dennou-himeca",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "Dennou Himeca",
+  "band_jp": "電脳ヒメカ",
+  "title": "深夜ONEMAN LIVE「不眠症ドパガキの集い」東京編",
+  "venue_id": "shibuya-rex",
+  "open": "00:30",
+  "start": "01:30",
+  "price": "S ¥5,000 / A ¥1,000 / Door ¥0 (+1D)",
+  "ticket_url": "https://livepocket.jp/e/8rez3",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/e/8rez3"
+   },
+   {
+    "label": "Official",
+    "url": "https://dennou-himeca.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Midnight following Fri Mar 26 (24:30 / 25:30 JST); 18+ photo ID required (no high school students). Tickets via LivePocket.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "dennou-himeca.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-fantastic-circus",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "FANTASTIC◇CIRCUS",
+  "band_jp": "FANTASTIC◇CIRCUS",
+  "title": "Debut 30th ANNIVERSARY LIVE TOUR 2027【Truth】ーFAN REQUEST LIVEー",
+  "venue_id": "sendai-darwin",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Adv ¥8,800 (+1D)",
+  "ticket_url": "https://fantasticcircus.com/contents/475044",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://fantasticcircus.com/contents/475044"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "FANATIC◇CRISIS members' 30th Anniversary fan-request tour Sendai stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "fantasticcircus.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-arlequin",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "Arlequin",
+  "band_jp": "アルルカン",
+  "title": "アルルカン LIVE TOUR 2027「WORLD IS MINE」",
+  "venue_id": "kashiwa-palooza",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥6,000 / Student ¥3,000 / Door ¥6,500 (+1D)",
+  "ticket_url": "https://arlequin-web.com/schedule/5061.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arlequin-web.com/schedule/5061.html"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Chiba stop of 'WORLD IS MINE' nationwide tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "arlequin-web.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-nicori-light-tou",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "Nicori Light Tours",
+  "band_jp": "Nicori Light Tours",
+  "title": "Nicori Light Tours ~ Tour 2027 ~『TRI-COLOR』",
+  "venue_id": "shimokitazawa-reg",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Standing ¥7,000 (+1D)",
+  "ticket_url": "https://nicorilighttours.com/news/30799",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://nicorilighttours.com/news/30799"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Band led by ex-Janne Da Arc members you & kiyo, with support Dr. shuji (ex-Janne Da Arc) & Ba. Tenji Nagano.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "nicorilighttours.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-chanty",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "Chanty",
+  "band_jp": "Chanty",
+  "title": "ONE MAN TOUR 2027「アンコンテンポラリー」-Tour final-",
+  "venue_id": "koriyama-club-9",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥4,500 / Door ¥5,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4628190001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4628190001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://chanty.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour final of Chanty's 2027 nationwide oneman tour in Fukushima.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "chanty.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-acme",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "ACME",
+  "band_jp": "ACME",
+  "title": "ACME 10th Anniversary OneMan Live Tour 2027 -I'll be your super hero-",
+  "venue_id": "heaven-s-rock-saitama-shintoshin-vj-3",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 (+1D)",
+  "ticket_url": "https://acme-official.com/news/6302/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://acme-official.com/news/6302/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "10th Anniversary & Dr. HAL farewell nationwide tour Saitama stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "acme-official.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-luna-sea",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "LUNA SEA",
+  "band_jp": "LUNA SEA",
+  "title": "LUNA SEA SLAVE 35th ANNIVERSARY SLAVE限定GIG TOUR -DEAR SLAVES 2027-",
+  "venue_id": "fukuoka-sunpalace-hotel-hall",
+  "open": "17:00",
+  "start": "18:00",
+  "price": "Reserved B ¥12,100 / Reserved A (w/ goods) ¥16,500",
+  "ticket_url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.lunasea.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Official Fan Club 'SLAVE' members only. Fukuoka stop of 5-city FC tour.",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "lunasea.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-mama",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "MAMA.",
+  "band_jp": "MAMA.",
+  "title": "MAMA. 東名阪×3 RELEASE TOUR@2027「MANTRA」-spirit of 人間失格-",
+  "venue_id": "osaka-ruido",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4616240001-P0030003P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4616240001-P0030003P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://ruido.org/osaka/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Osaka stop of MAMA.'s Tomeihan release tour 'MANTRA'; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "ruido.org / e+",
+  "url_verified": false
+ },
+ {
+  "id": "0327-nein",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "NEiN",
+  "band_jp": "NEiN",
+  "title": "NEiN ONEMAN GIG「[S]AVAGE - SURRENDER IS DEAD -」",
+  "venue_id": "higashi-koenji-niman-denatsu",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,000 / Door ¥4,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4612100001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4612100001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://nein-web.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo oneman gig at Higashi-Koenji Niman Denatsu; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "nein-web.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0327-dueljewel",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "DuelJewel",
+  "band_jp": "デュエルジュエル",
+  "title": "DuelJewel 25/30 Anniversary 47-Prefecture Tour「INFINITY」",
+  "venue_id": "kumamoto-django",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.visunavi.com/2026-09-03/55124/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-09-03/55124/"
+   },
+   {
+    "label": "News",
+    "url": "https://gekirock.com/news/2026/10/dueljewel_anniversary_tour_final.php"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Tour Announcement",
+  "url_verified": true
+ },
+ {
+  "id": "0327-neth-priere-cain",
+  "date": "2027-03-27",
+  "dow": "Sat",
+  "band": "NETH PRIERE CAIN",
+  "band_jp": "NETH PRIERE CAIN",
+  "title": "単独公演TOUR「旅路之翼」",
+  "venue_id": "okayama-crazymama-2nd-room",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://n-p-cain.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://n-p-cain.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Okayama stop of nationwide oneman tour '旅路之翼'. Times & pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "n-p-cain.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-d-out",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "D=OUT",
+  "band_jp": "ダウト",
+  "title": "19〜20周年記念47都道府県TOUR「ダウト鬼念火」",
+  "venue_id": "shiga-ustone",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Adv ¥5,500 / Local ¥3,900 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://eplus.jp/d-out/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/d-out/"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.d-out.info/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Shiga stop of 47-prefecture anniversary tour; includes discounted ¥3,900 local-resident ticket (ID required).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "d-out.info (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-zeke-deux-z-clea",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "Zeke Deux / Z CLEAR / Cyber Dope / 9th core paradox / NoiR",
+  "band_jp": "Zeke Deux / Z CLEAR / Cyber Dope / 9th core paradox / NoiR",
+  "title": "Zeke Deux TOUR 2027「Salvation」石川編",
+  "venue_id": "kanazawa-gateblack",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "",
+  "ticket_url": "https://eplus.jp/sf/detail/4455470001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4455470001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.zekedeux.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Kanazawa 5-band stop of Zeke Deux's 'Salvation' tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "zekedeux.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-unite",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "UNiTE.",
+  "band_jp": "ユナイト",
+  "title": "UNiTE. 16th Anniversary oneman live [U&U's -Anima-]",
+  "venue_id": "zepp-shinjuku",
+  "open": "16:00",
+  "start": "16:45",
+  "price": "Beginner ¥16 / Normal ¥5,000 / FC Elite ¥15,000–¥30,000 (+1D)",
+  "ticket_url": "https://www.unite-jp.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.unite-jp.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "16th Anniversary milestone oneman at Zepp Shinjuku featuring special ¥16 beginner tickets (livestream ¥4,000 also available).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "unite-jp.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-arlequin",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "Arlequin",
+  "band_jp": "アルルカン",
+  "title": "アルルカン LIVE TOUR 2027「WORLD IS MINE」",
+  "venue_id": "f-a-d-yokohama",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥6,000 / Student ¥3,000 / Door ¥6,500 (+1D)",
+  "ticket_url": "https://arlequin-web.com/schedule/5062.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arlequin-web.com/schedule/5062.html"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Yokohama stop of 'WORLD IS MINE' nationwide tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "arlequin-web.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-mucc",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "MUCC",
+  "band_jp": "MUCC",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "niigata-lots",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://www.55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.55-69.com/news/31538"
+   },
+   {
+    "label": "Official",
+    "url": "https://55-69.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary tour Niigata stop supporting 18th album 'LOTUS'.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "55-69.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-diaura",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "DIAURA",
+  "band_jp": "DIAURA",
+  "title": "DIAURA 達也生誕祭「Joie de Vivre 2027」",
+  "venue_id": "blaze-gotanda",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,000 (+1D)",
+  "ticket_url": "https://diaura.net/contents/1107197",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://diaura.net/contents/1107197"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Dr. Tatsuya birthday oneman live at BLAZE GOTANDA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "diaura.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-kuromitsu",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "47 Prefecture Oneman Tour「2回目の告白」– Mie",
+  "venue_id": "club-chaos",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "",
+  "ticket_url": "https://eplus.jp/sf/detail/4645450001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4645450001"
+   },
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "General sale Feb 21 at 10:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0328-mama",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "MAMA.",
+  "band_jp": "MAMA.",
+  "title": "MAMA. 東名阪×3 RELEASE TOUR@2027「MANTRA」-spirit of 人間失格-",
+  "venue_id": "nagoya-rad-hall",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4616240001-P0030002P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4616240001-P0030002P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nagoya stop of MAMA.'s Tomeihan release tour 'MANTRA'; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "eplus.jp",
+  "url_verified": false
+ },
+ {
+  "id": "0328-the-gallo-nogod",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "THE GALLO × NoGoD",
+  "band_jp": "ギャロ × NoGoD",
+  "title": "THE GALLO 17th Anniversary — WORLD’S END 2-MAN",
+  "venue_id": "yokohama-baysis",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 / Door ¥6,000 (+1D)",
+  "ticket_url": "https://ticketdive.com/event/world-end-16",
+  "ticket_label": "TicketDive",
+  "ticket_links": [
+   {
+    "label": "TicketDive",
+    "url": "https://ticketdive.com/event/world-end-16"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "General sale Jan 18 at 10:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "TicketDive",
+  "url_verified": true
+ },
+ {
+  "id": "0328-dueljewel",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "DuelJewel",
+  "band_jp": "デュエルジュエル",
+  "title": "DuelJewel 25/30 Anniversary 47-Prefecture Tour「INFINITY」",
+  "venue_id": "kagoshima-sr-hall",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.visunavi.com/2026-09-03/55124/",
+  "ticket_label": "VISUNAVI",
+  "ticket_links": [
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/2026-09-03/55124/"
+   },
+   {
+    "label": "News",
+    "url": "https://gekirock.com/news/2026/10/dueljewel_anniversary_tour_final.php"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour date announced. Check the event source for times and ticket details.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI Tour Announcement",
+  "url_verified": true
+ },
+ {
+  "id": "0328-merry-metronome",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "MERRY / Metronome / deadman",
+  "band_jp": "メリー / メトロノーム / deadman",
+  "title": "スプリットツアー『M.M.D2027 桜と雨 不機嫌な羊』",
+  "venue_id": "maebashi-dyver",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://merryweb.jp/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://merryweb.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Gunma stop of 3-band veteran Visual Kei split tour (MERRY, Metronome, deadman). Times & price TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "merryweb.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0328-neth-priere-cain",
+  "date": "2027-03-28",
+  "dow": "Sun",
+  "band": "NETH PRIERE CAIN",
+  "band_jp": "NETH PRIERE CAIN",
+  "title": "単独公演TOUR「旅路之翼」",
+  "venue_id": "takamatsu-sound-space-rizin",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://n-p-cain.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://n-p-cain.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Kagawa/Shikoku stop of nationwide oneman tour '旅路之翼'. Times & pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "n-p-cain.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0329-zeke-deux-z-clea",
+  "date": "2027-03-29",
+  "dow": "Mon",
+  "band": "Zeke Deux / Z CLEAR / TOXIGA / Azurite glacia / Meimei",
+  "band_jp": "Zeke Deux / Z CLEAR / TOXIGA / Azurite glacia / メイメイ",
+  "title": "Zeke Deux TOUR2027 \"Salvation\" 新潟編",
+  "venue_id": "niigata-club-riverst",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Adv ¥4,500 / Door ¥5,000 (+¥500 D)",
+  "ticket_url": "https://www.fmniigata.com/concert/3304",
+  "ticket_label": "Promoter",
+  "ticket_links": [
+   {
+    "label": "Promoter",
+    "url": "https://www.fmniigata.com/concert/3304"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.zekedeux.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Niigata 5-band stop of Zeke Deux's 'Salvation' tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "zekedeux.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0329-unite",
+  "date": "2027-03-29",
+  "dow": "Mon",
+  "band": "UNiTE.",
+  "band_jp": "ユナイト",
+  "title": "UNiTE. 裏 16th Anniversary oneman live [U&U's -Mania-]",
+  "venue_id": "tokyo-venue-tba",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.unite-jp.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.unite-jp.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Official Fan Club 'elite U's' members-only secret-venue anniversary after-live (exact Tokyo venue disclosed to FC ticket holders; map pin is approximate central Tokyo).",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "unite-jp.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0330-redo-dazzlingbad",
+  "date": "2027-03-30",
+  "dow": "Tue",
+  "band": "Redo × DazzlingBAD",
+  "band_jp": "Redo × DazzlingBAD",
+  "title": "CROW MUSIC 30th ANNIVERSARY LIVE Redo vs DazzlingBAD TOKYO×OSAKA 2MAN「GENESIS OF THE TWO GREAT CROWNS」",
+  "venue_id": "shibuya-star-lounge",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+¥700 D)",
+  "ticket_url": "https://ruiza.jp/2026/11/30/2-146/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://ruiza.jp/2026/11/30/2-146/"
+   },
+   {
+    "label": "Official",
+    "url": "https://crowmusic.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "CROW MUSIC 30th Anniversary Tokyo 2-man clash between Redo and DazzlingBAD.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "crowmusic.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0330-damned",
+  "date": "2027-03-30",
+  "dow": "Tue",
+  "band": "DAMNED",
+  "band_jp": "DAMNED",
+  "title": "ONEMAN TOUR 2026-2027「Cure」TOUR FINAL",
+  "venue_id": "ebisu-liquidroom",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥4,500 (+1D)",
+  "ticket_url": "https://eplus.tickets/damned/",
+  "ticket_label": "e+ Overseas",
+  "ticket_links": [
+   {
+    "label": "e+ Overseas",
+    "url": "https://eplus.tickets/damned/"
+   },
+   {
+    "label": "LIQUIDROOM",
+    "url": "https://www.liquidroom.net/schedule/damned_20270330"
+   }
+  ],
+  "overseas": true,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour final oneman at Ebisu LIQUIDROOM.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "liquidroom.net (Venue)",
+  "url_verified": false
+ },
+ {
+  "id": "0330-mucc",
+  "date": "2027-03-30",
+  "dow": "Tue",
+  "band": "MUCC",
+  "band_jp": "MUCC",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "nagano-club-junk-box",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://www.55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.55-69.com/news/31538"
+   },
+   {
+    "label": "Official",
+    "url": "https://55-69.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary tour Nagano stop (Support: Dr. Satoyasu Shomura, Key. Toru Yoshida).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "55-69.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0330-sick",
+  "date": "2027-03-30",
+  "dow": "Tue",
+  "band": "Sick²",
+  "band_jp": "Sick²",
+  "title": "2027祭-まつり-バースデー2DAYS「祭-まつり-さぁぁぁん！凱旋の巻」",
+  "venue_id": "matsumoto-alecx",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://sick2.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sick2.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Gt. Matsuri hometown birthday 2DAYS Day 1 at Matsumoto ALECX. Times & pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "sick2.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0331-dennou-himeca",
+  "date": "2027-03-31",
+  "dow": "Wed",
+  "band": "Dennou Himeca",
+  "band_jp": "電脳ヒメカ",
+  "title": "電脳ヒメカ NAOCHI生誕ONEMAN LIVE「電脳郷」",
+  "venue_id": "ebisu-liquidroom",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥4,000 (+1D)",
+  "ticket_url": "https://livepocket.jp/e/b9k-v",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/e/b9k-v"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.liquidroom.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Member NAOCHI birthday oneman live at Ebisu LIQUIDROOM.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "liquidroom.net / dennou-himeca.com",
+  "url_verified": false
+ },
+ {
+  "id": "0331-sick",
+  "date": "2027-03-31",
+  "dow": "Wed",
+  "band": "Sick²",
+  "band_jp": "Sick²",
+  "title": "2027祭-まつり-バースデー2DAYS「マツリマニマニ3」",
+  "venue_id": "matsumoto-alecx",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://sick2.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://sick2.net/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Gt. Matsuri hometown birthday 2DAYS Day 2 at Matsumoto ALECX. Times & pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "sick2.net (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0419-gotcharocka",
+  "date": "2027-04-19",
+  "dow": "Mon",
+  "band": "GOTCHAROCKA",
+  "band_jp": "GOTCHAROCKA",
+  "title": "GOTCHAROCKA Monthly series CLUB PHASE 26th Anniversary企画「甘」-スウィートリベンジ-",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,600 / Door ¥7,700 (+1D)",
+  "ticket_url": "https://eplus.jp/gotcharocka/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/gotcharocka/"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.gotcharocka.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "CLUB PHASE 26th Anniversary monthly series solo show.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "GOTCHAROCKA Official (gotcharocka.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0420-mucc",
+  "date": "2027-04-20",
+  "dow": "Tue",
+  "band": "MUCC",
+  "band_jp": "ムック",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "kashiwa-palooza",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://55-69.com/news/31538"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary Tour Vol.1 (Day 1 of 2 in Kashiwa; Support Dr. Satoyasu Shomura). Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "MUCC Official (55-69.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0421-arlequin-nicolas",
+  "date": "2027-04-21",
+  "dow": "Wed",
+  "band": "Arlequin / NICOLAS / Mamireta",
+  "band_jp": "アルルカン / NICOLAS / まみれた",
+  "title": "Arlequin Presents「friend & fiend 2027 〜INTO THE FRONTIER〜」",
+  "venue_id": "ikebukuro-edge",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥6,000 / Door ¥6,500 (+1D)",
+  "ticket_url": "https://arlequin-web.com/schedule/5036.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arlequin-web.com/schedule/5036.html"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Sponsored 3-man live.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Arlequin Official (arlequin-web.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0421-mucc",
+  "date": "2027-04-21",
+  "dow": "Wed",
+  "band": "MUCC",
+  "band_jp": "ムック",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "kashiwa-palooza",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://55-69.com/news/31538"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary Tour Vol.1 (Day 2 of 2 in Kashiwa; Support Dr. Satoyasu Shomura). Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "MUCC Official (55-69.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0421-neth-priere-cain",
+  "date": "2027-04-21",
+  "dow": "Wed",
+  "band": "NETH PRIERE CAIN",
+  "band_jp": "NETH PRIERE CAIN",
+  "title": "単独公演TOUR「旅路之翼」",
+  "venue_id": "nishikawaguchi-hearts",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://n-p-cain.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://n-p-cain.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Nationwide oneman tour Saitama stop (times & pricing TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "NETH PRIERE CAIN Official (n-p-cain.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0422-zeke-deux",
+  "date": "2027-04-22",
+  "dow": "Thu",
+  "band": "Zeke Deux",
+  "band_jp": "Zeke Deux",
+  "title": "Zeke Deux TOUR 2027「Salvation」TOUR FINAL ONEMAN",
+  "venue_id": "blaze-gotanda",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥2,000 / Door ¥0 / VIP SS ¥15,000 (+1D)",
+  "ticket_url": "https://starwave.official.ec/items/157252247",
+  "ticket_label": "Official Shop",
+  "ticket_links": [
+   {
+    "label": "Official Shop",
+    "url": "https://starwave.official.ec/items/157252247"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.zekedeux.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Tour Final (Starwave Records); bonus CD for all attendees.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Zeke Deux Official (zekedeux.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0422-kuromitsu",
+  "date": "2027-04-22",
+  "dow": "Thu",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜千葉〜",
+  "venue_id": "kashiwa-thumb-up",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Chiba stop. Tickets via e+; exact stop times TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0424-strawberry-song",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "Strawberry Song Orchestra / Otsuki Kenji to Zetsubou Ichigo Gakudan / Kubifuri Dolls / kokeshi / Mercuro / Oni no Migiude",
+  "band_jp": "ストロベリーソングオーケストラ / 大槻ケンヂと絶望苺楽團 / 首振りDolls / kokeshi / マーキュロ / 鬼の右腕",
+  "title": "ストロベリーソングオーケストラ主催『怪帰大作戦 -ゴリラにあらわる！-』",
+  "venue_id": "gorilla-hall-osaka",
+  "open": "14:00",
+  "start": "15:00",
+  "price": "Adv ¥6,800 / Door ¥7,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4645960001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4645960001-P0030001P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://gorillahall.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Festival",
+  "notes": "Angura-kei / theatrical V-kei & subculture rock festival. Tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "GORILLA HALL OSAKA (gorillahall.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0424-golden-bomber",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "Golden Bomber",
+  "band_jp": "ゴールデンボンバー",
+  "title": "ゴールデンボンバー全国ツアー2027",
+  "venue_id": "ycc-kenmin-bunka-hall",
+  "open": "15:15",
+  "start": "16:00",
+  "price": "Reserved ¥8,800 (FC「マルキン」only)",
+  "ticket_url": "https://pc.goldenbomber.jp/contents/1118697",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://pc.goldenbomber.jp/contents/1118697"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Fan club「マルキン」members-only show (no general sale).",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "Golden Bomber Official (goldenbomber.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0424-j-luna-sea",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "J (LUNA SEA)",
+  "band_jp": "J",
+  "title": "J Solo Debut 30th Anniversary Project 【PHASE 1】 J LIVE 2027 – IGNITION",
+  "venue_id": "shibuya-club-quattro",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Standing ¥7,700 / Rear Seats ¥9,900 (+1D)",
+  "ticket_url": "https://www.lunasea-wumf.com/live.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-wumf.com/live.html"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.j-wumf.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo debut 30th Anniversary Phase 1 (Day 1 general sale).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "J Official (j-wumf.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0424-nicori-light-tou",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "Nicori Light Tours",
+  "band_jp": "Nicori Light Tours",
+  "title": "Nicori Light Tours ~ Tour 2027 ~『TRI-COLOR』",
+  "venue_id": "sendai-live-house-enn-2nd",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Standing ¥7,000 (+1D)",
+  "ticket_url": "https://tiget.net/events/529059",
+  "ticket_label": "TIGET",
+  "ticket_links": [
+   {
+    "label": "TIGET",
+    "url": "https://tiget.net/events/529059"
+   },
+   {
+    "label": "Official",
+    "url": "https://nicorilighttours.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Project by ex-Janne Da Arc members you & kiyo (Support: Ba. Tenji Nagano, Dr. KEN'ICHI). Tickets via TIGET/e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Nicori Light Tours Official (nicorilighttours.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0424-matenrou-opera",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "Matenrou Opera",
+  "band_jp": "摩天楼オペラ",
+  "title": "摩天楼オペラ TOUR2027",
+  "venue_id": "fukuoka-drum-be-1",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Standing ¥7,000 / U-20 ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.tickets/matenrou-opera/",
+  "ticket_label": "e+ Overseas",
+  "ticket_links": [
+   {
+    "label": "e+ Overseas",
+    "url": "https://eplus.tickets/matenrou-opera/"
+   }
+  ],
+  "overseas": true,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "20th Anniversary Year nationwide tour (Day 1 of 2 in Fukuoka). Overseas ticket sales open Dec 19 at 10:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ Overseas Tickets",
+  "url_verified": true
+ },
+ {
+  "id": "0424-acme",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "ACME",
+  "band_jp": "アクメ",
+  "title": "ACME 10th Anniversary OneMan Live Tour 2027 -I'll be your super hero-",
+  "venue_id": "nagoya-ell-size",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥5,000 (+1D)",
+  "ticket_url": "https://acme-official.com/news/6302/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://acme-official.com/news/6302/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "10th Anniversary & Dr. HAL farewell tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "ACME Official (acme-official.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0424-moi-dix-mois",
+  "date": "2027-04-24",
+  "dow": "Sat",
+  "band": "Moi dix Mois",
+  "band_jp": "Moi dix Mois",
+  "title": "25th Anniversary Tour 2027「25e anniversaire ~The World…」",
+  "venue_id": "sendai-macana",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://moidixmois.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://moidixmois.net/"
+   },
+   {
+    "label": "Poster",
+    "url": "https://pbs.twimg.com/media/HWj5c1TbUAAEhn2.jpg"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "25th Anniversary nationwide tour (Day 1 of 2 in Sendai; times & pricing TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Moi dix Mois Official (moidixmois.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-hero",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "HERO",
+  "band_jp": "HERO",
+  "title": "HERO 最初で最後の47都道府県ツアー「俺たちがHEROです。」",
+  "venue_id": "oita-at-hall",
+  "open": "14:30",
+  "start": "15:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://bitfan.id/users/hero",
+  "ticket_label": "Bitfan",
+  "ticket_links": [
+   {
+    "label": "Bitfan",
+    "url": "https://bitfan.id/users/hero"
+   },
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4598670001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Tour Oita stop (Part 1 live 15:00–17:00; Part 2 afterparty follows). Tickets via e+/TIGET.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "HERO Official (Bitfan)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-matenrou-opera",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "Matenrou Opera",
+  "band_jp": "摩天楼オペラ",
+  "title": "摩天楼オペラ TOUR2027",
+  "venue_id": "fukuoka-drum-be-1",
+  "open": "16:00",
+  "start": "16:30",
+  "price": "Standing ¥7,000 / U-20 ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.tickets/matenrou-opera/",
+  "ticket_label": "e+ Overseas",
+  "ticket_links": [
+   {
+    "label": "e+ Overseas",
+    "url": "https://eplus.tickets/matenrou-opera/"
+   }
+  ],
+  "overseas": true,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "20th Anniversary Year nationwide tour (Day 2 of 2 in Fukuoka). Overseas ticket sales open Dec 19 at 10:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ Overseas Tickets",
+  "url_verified": true
+ },
+ {
+  "id": "0425-acme",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "ACME",
+  "band_jp": "アクメ",
+  "title": "ACME 10th Anniversary OneMan Live Tour 2027 -I'll be your super hero-",
+  "venue_id": "shinsaibashi-clapper",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥5,000 (+1D)",
+  "ticket_url": "https://acme-official.com/news/6302/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://acme-official.com/news/6302/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "10th Anniversary & Dr. HAL farewell tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "ACME Official (acme-official.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-j-luna-sea",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "J (LUNA SEA)",
+  "band_jp": "J",
+  "title": "J Solo Debut 30th Anniversary Project 【PHASE 1】 J LIVE 2027 – IGNITION (F.C.Pyro.NIGHT vol.22)",
+  "venue_id": "shibuya-club-quattro",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Standing ¥7,700 / Rear Seats ¥9,900 (+1D)",
+  "ticket_url": "https://www.lunasea-wumf.com/live.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-wumf.com/live.html"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.j-wumf.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Fan club「F.C.Pyro.」members-only performance.",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "J Official (j-wumf.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-vinyl-unplugged",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "VINYL unplugged x Shinjuku Shinnonkai Itaya Tasuku",
+  "band_jp": "VINYL unplugged × 新宿心音会板谷祐",
+  "title": "真春の夜の夢 -A MIDSPRING NIGHT'S DREAM-",
+  "venue_id": "hoshigaoka-rock-bar-uk",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥4,500 / Door ¥5,000 (+1D)",
+  "ticket_url": "https://vijuttoke.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://vijuttoke.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Acoustic 2-man live (~60 min each) featuring Yoshifumi Fukui (ex-D'ERLANGER/STRAWBERRY FIELDS) & Shin Suzuki (ex-Kuroyume) with Tasuku Itaya (THE SLUT BANKS/Zi:KILL). Tickets via TIGET.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Vijuttoke",
+  "url_verified": true
+ },
+ {
+  "id": "0425-screw",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "SCREW",
+  "band_jp": "SCREW",
+  "title": "21st Anniversary TOUR SCREW LIVE 2027",
+  "venue_id": "blaze-gotanda",
+  "open": "17:00",
+  "start": "17:45",
+  "price": "Adv ¥6,000 / Door ¥6,500 / VIP ¥20,000 (+1D)",
+  "ticket_url": "https://livepocket.jp/e/screw21st-tokyo",
+  "ticket_label": "LivePocket",
+  "ticket_links": [
+   {
+    "label": "LivePocket",
+    "url": "https://livepocket.jp/e/screw21st-tokyo"
+   },
+   {
+    "label": "News",
+    "url": "https://vk.gy/artists/screw/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Revival",
+  "notes": "21st Anniversary revival tour final. Tickets via LivePocket.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "vk.gy (SCREW)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-asagao",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "Asagao",
+  "band_jp": "アサガオ",
+  "title": "アサガオ Live (Title/Details TBD)",
+  "venue_id": "holiday-shinjuku",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://asagaofficial.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://asagaofficial.com/"
+   },
+   {
+    "label": "X",
+    "url": "https://x.com/asagaofficial/status/2128456966343188985"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Indie V-kei live house show announced for 2027-04-25 (exact event title, lineup, times & pricing TBD).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Asagao Official (asagaofficial.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-kuromitsu",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜福島〜",
+  "venue_id": "koriyama-peak-action",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Fukushima stop. Tickets via e+; exact stop times TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0425-moi-dix-mois",
+  "date": "2027-04-25",
+  "dow": "Sun",
+  "band": "Moi dix Mois",
+  "band_jp": "Moi dix Mois",
+  "title": "25th Anniversary Tour 2027「25e anniversaire ~The World…」",
+  "venue_id": "sendai-macana",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://moidixmois.net/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://moidixmois.net/"
+   },
+   {
+    "label": "Poster",
+    "url": "https://pbs.twimg.com/media/HWj5c1TbUAAEhn2.jpg"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "25th Anniversary nationwide tour (Day 2 of 2 in Sendai; times & pricing TBA).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Moi dix Mois Official (moidixmois.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0426-kuromitsu",
+  "date": "2027-04-26",
+  "dow": "Mon",
+  "band": "Kuromitsu",
+  "band_jp": "黒蜜",
+  "title": "黒蜜 47都道府県ONEMAN TOUR「2回目の告白」〜新潟〜",
+  "venue_id": "niigata-club-riverst",
+  "open": "",
+  "start": "",
+  "price": "Adv ¥3,500 / Door pay-what-you-want (+1D)",
+  "ticket_url": "https://kuromitsu.net/news/nidome-tour-release",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kuromitsu.net/news/nidome-tour-release"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "47-Prefecture Oneman Tour Niigata stop. Tickets via e+; exact stop times TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Kuromitsu Official (kuromitsu.net)",
+  "url_verified": true
+ },
+ {
+  "id": "0427-valhalla-unite-m",
+  "date": "2027-04-27",
+  "dow": "Tue",
+  "band": "VALHALLA / UNiTE. / mitsu / the Raid.",
+  "band_jp": "VALHALLA / ユナイト / mitsu / the Raid.",
+  "title": "VALHALLA主催ライブ「-RAGNAROCK-」",
+  "venue_id": "shibuya-www-x",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥5,000 / Door ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4647120001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4647120001"
+   },
+   {
+    "label": "Official",
+    "url": "https://unite-jp.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Taiban",
+  "notes": "Sponsored 4-man live. e+ pre-order Jan 14–21, 2027; general sale Feb 3, 2027.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "UNiTE. Official (unite-jp.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0427-mucc",
+  "date": "2027-04-27",
+  "dow": "Tue",
+  "band": "MUCC",
+  "band_jp": "ムック",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "sapporo-penny-lane-24",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://55-69.com/news/31538"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary Tour Vol.1 (Day 1 of 2 in Sapporo; Day 2 is Apr 28; Support Dr. Satoyasu Shomura).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "MUCC Official (55-69.com)",
+  "url_verified": true
+ },
+ {
+  "id": "0428-dennou-himeca",
+  "date": "2027-04-28",
+  "dow": "Wed",
+  "band": "Dennou Himeca",
+  "band_jp": "電脳ヒメカ",
+  "title": "ONEMAN LIVE「エターナルダンジョン極 Lv.5」",
+  "venue_id": "spotify-o-west",
+  "open": "17:15",
+  "start": "18:00",
+  "price": "Adv A ¥5,000 (+1D)",
+  "ticket_url": "https://diskgarage.com/ticket/detail/102726",
+  "ticket_label": "DISK GARAGE",
+  "ticket_links": [
+   {
+    "label": "DISK GARAGE",
+    "url": "https://diskgarage.com/ticket/detail/102726"
+   },
+   {
+    "label": "Official",
+    "url": "https://dennou-himeca.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Solo oneman live. Adv A ticket includes bonus; tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "dennou-himeca.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0428-orseas",
+  "date": "2027-04-28",
+  "dow": "Wed",
+  "band": "ORSEAS",
+  "band_jp": "ORSEAS",
+  "title": "ORSEAS 4th ONEMAN『Re.AQUARIUM』",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "17:30",
+  "start": "18:00",
+  "price": "Adv ¥4,000 / Door ¥4,500 (+1D)",
+  "ticket_url": "https://ticketdive.com/event/ReAQUARIUM",
+  "ticket_label": "TicketDive",
+  "ticket_links": [
+   {
+    "label": "TicketDive",
+    "url": "https://ticketdive.com/event/ReAQUARIUM"
+   },
+   {
+    "label": "Official",
+    "url": "https://orseas-official.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "New single release commemorative 4th oneman by ORSEAS (formerly GrimAqua). Tickets on sale via TicketDive (t-dv.com/ReAQUARIUM).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "orseas-official.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0428-mucc",
+  "date": "2027-04-28",
+  "dow": "Wed",
+  "band": "MUCC",
+  "band_jp": "MUCC",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "sapporo-penny-lane-24",
+  "open": "18:00",
+  "start": "18:30",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://55-69.com/news/31538",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://55-69.com/news/31538"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": false,
+  "event_type": "Oneman",
+  "notes": "Day 2 of 2-night Sapporo run (Support Dr. Satoyasu Shomura). Supporting 18th album 'LOTUS'. Note: non-concert Sapporo release in-store event also scheduled Apr 29.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "55-69.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0429-arlequin",
+  "date": "2027-04-29",
+  "dow": "Thu",
+  "band": "Arlequin",
+  "band_jp": "アルルカン",
+  "title": "アルルカン LIVE TOUR 2027「WORLD IS MINE」TOUR FINAL",
+  "venue_id": "blaze-gotanda",
+  "open": "15:45",
+  "start": "16:30",
+  "price": "Adv ¥6,000 / Student ¥3,000 / Door ¥6,500 (+¥700 D)",
+  "ticket_url": "https://arlequin-web.com/schedule/5068.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://arlequin-web.com/schedule/5068.html"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Showa Day national holiday. Tour Final; FC presale Feb 2027, general sale via Lawson Ticket & e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "arlequin-web.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0429-dennou-himeca",
+  "date": "2027-04-29",
+  "dow": "Thu",
+  "band": "Dennou Himeca",
+  "band_jp": "電脳ヒメカ",
+  "title": "Dennou Himeca Oneman (Evening)",
+  "venue_id": "shibuya-rex",
+  "open": "19:00",
+  "start": "19:30",
+  "price": "Adv ¥5,000 / Door ¥0 (+1D)",
+  "ticket_url": "https://ruido.org/rex/2027/sche-4/4-29-2.html",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://ruido.org/rex/2027/sche-4/4-29-2.html"
+   },
+   {
+    "label": "Official",
+    "url": "https://dennou-himeca.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "The separate 15:30 performance requires a stamp card.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "Shibuya REX",
+  "url_verified": true
+ },
+ {
+  "id": "0429-splendid-god-gir",
+  "date": "2027-04-29",
+  "dow": "Thu",
+  "band": "SPLENDID GOD GIRAFFE",
+  "band_jp": "SPLENDID GOD GIRAFFE",
+  "title": "SPLENDID GOD GIRAFFE 5th Anniversary Oneman Tour 2027「麒麟五年搾り」TOUR FINAL",
+  "venue_id": "asakusa-kagekijo",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://splendidgodgiraffe.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://splendidgodgiraffe.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Showa Day national holiday. Tour final of 16-date 5th Anniversary nationwide tour (ex-LEZARD members Shuto, Kosuke, TACC) at Asakusa Hanayashiki Kagekijo. Times & ticket price TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "splendidgodgiraffe.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0430-luna-sea",
+  "date": "2027-04-30",
+  "dow": "Fri",
+  "band": "LUNA SEA",
+  "band_jp": "LUNA SEA",
+  "title": "LUNA SEA SLAVE 35th ANNIVERSARY SLAVE限定GIG TOUR -DEAR SLAVES 2027-",
+  "venue_id": "sgc-hall-ariake",
+  "open": "17:30",
+  "start": "18:30",
+  "price": "Reserved B ¥12,100 / Reserved A (w/ goods) ¥16,500",
+  "ticket_url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.lunasea.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Official Fan Club 'SLAVE' members only. Day 1 at SGC HALL ARIAKE (Tokyo Dream Park).",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "lunasea.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0430-acid-android",
+  "date": "2027-04-30",
+  "dow": "Fri",
+  "band": "ACID ANDROID",
+  "band_jp": "ACID ANDROID",
+  "title": "ACID ANDROID LIVE 2027",
+  "venue_id": "nagoya-club-upset",
+  "open": "18:15",
+  "start": "19:00",
+  "price": "Standing ¥7,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/0067650001-P0030120P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0067650001-P0030120P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.tracksondrugs.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Solo project of yukihiro (L'Arc-en-Ciel). Tomeihan spring tour Nagoya stop.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "tracksondrugs.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0430-blaze",
+  "date": "2027-04-30",
+  "dow": "Fri",
+  "band": "BLAZE",
+  "band_jp": "BLAZE",
+  "title": "BLAZE Live (Title TBA)",
+  "venue_id": "tokyo-venue-tba",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://blaze-official.jp/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://blaze-official.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Taiban",
+  "notes": "Listed on official schedule as 'BLAZE 他' (with other acts) at a Tokyo venue TBA (map pin placed at central Tokyo approximate coordinates). Lineup: Vo. Mio, Gt. NERO, Gt. Kururu, Dr. Hotaruchan.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "blaze-official.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0501-luna-sea",
+  "date": "2027-05-01",
+  "dow": "Sat",
+  "band": "LUNA SEA",
+  "band_jp": "LUNA SEA",
+  "title": "LUNA SEA SLAVE 35th ANNIVERSARY SLAVE限定GIG TOUR -DEAR SLAVES 2027-",
+  "venue_id": "sgc-hall-ariake",
+  "open": "15:00",
+  "start": "16:00",
+  "price": "Reserved B ¥12,100 / Reserved A (w/ goods) ¥16,500",
+  "ticket_url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.lunasea.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Official Fan Club 'SLAVE' members only. Day 2 at SGC HALL ARIAKE (Tokyo Dream Park).",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "lunasea.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0501-mucc",
+  "date": "2027-05-01",
+  "dow": "Sat",
+  "band": "MUCC",
+  "band_jp": "MUCC",
+  "title": "MUCC 30th Anniversary TOUR Vol.1「LOTUS」",
+  "venue_id": "sendai-rensa",
+  "open": "15:30",
+  "start": "16:00",
+  "price": "Adv ¥8,500 / Door ¥9,500 (+1D)",
+  "ticket_url": "https://www.kyodo-tohoku.com/artist/405/",
+  "ticket_label": "Promoter",
+  "ticket_links": [
+   {
+    "label": "Promoter",
+    "url": "https://www.kyodo-tohoku.com/artist/405/"
+   },
+   {
+    "label": "Official",
+    "url": "https://55-69.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "30th Anniversary tour Sendai stop (1 night only; Support Dr. Satoyasu Shomura). Tatsuro & Miya appear at hide Memorial Day Budokan on May 2.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "55-69.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0501-r-shitei",
+  "date": "2027-05-01",
+  "dow": "Sat",
+  "band": "R-Shitei",
+  "band_jp": "R指定",
+  "title": "3DAYS ONEMAN LIVE「脈拍」DAY.1「静脈」",
+  "venue_id": "blaze-gotanda",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "Adv ¥7,000 / Door ¥7,500 (+¥700 D)",
+  "ticket_url": "https://eplus.jp/r-shitei/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/r-shitei/"
+   },
+   {
+    "label": "Official",
+    "url": "https://r-shitei.online/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Day 1 of 3-day Golden Week residency. Standing tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "r-shitei.online (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0501-acid-android",
+  "date": "2027-05-01",
+  "dow": "Sat",
+  "band": "ACID ANDROID",
+  "band_jp": "ACID ANDROID",
+  "title": "ACID ANDROID LIVE 2027",
+  "venue_id": "shinsaibashi-anima",
+  "open": "17:15",
+  "start": "18:00",
+  "price": "Standing ¥7,500 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/0067650001-P0030121P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/0067650001-P0030121P021001"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.tracksondrugs.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Solo project of yukihiro (L'Arc-en-Ciel). Osaka stop of Tomeihan spring tour.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "tracksondrugs.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0501-jiluka-ensoku",
+  "date": "2027-05-01",
+  "dow": "Sat",
+  "band": "JILUKA × Ensoku",
+  "band_jp": "JILUKA × えんそく",
+  "title": "JILUKA presents「DUALDOPE: JILUKA × えんそく」",
+  "venue_id": "takadanobaba-club-phase",
+  "open": "18:30",
+  "start": "19:00",
+  "price": "Adv ¥5,000 (+tax and drink)",
+  "ticket_url": "https://jiluka-web.com/event/jlk270501/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://jiluka-web.com/event/jlk270501/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Taiban",
+  "notes": "Two-band show presented by JILUKA. Ticket sale details pending.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "JILUKA Official",
+  "url_verified": true
+ },
+ {
+  "id": "0501-lm-c",
+  "date": "2027-05-01",
+  "dow": "Sat",
+  "band": "LM.C",
+  "band_jp": "LM.C",
+  "title": "LM.C Tour 2027「Empowerment I」",
+  "venue_id": "nagano-club-junk-box",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.lovely-mocochang.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lovely-mocochang.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Nationwide tour supporting new album 'POWER' (released Jan 27, 2027). Nagano stop; OPEN/START times and ticket pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "lovely-mocochang.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0502-nicori-light-tou",
+  "date": "2027-05-02",
+  "dow": "Sun",
+  "band": "Nicori Light Tours",
+  "band_jp": "Nicori Light Tours",
+  "title": "Nicori Light Tours ~ Tour 2027 ~『TRI-COLOR』",
+  "venue_id": "umeda-zeela",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Standing ¥7,000 (+¥700 D)",
+  "ticket_url": "https://tiget.net/events/529065",
+  "ticket_label": "TIGET",
+  "ticket_links": [
+   {
+    "label": "TIGET",
+    "url": "https://tiget.net/events/529065"
+   },
+   {
+    "label": "Official",
+    "url": "https://nicorilighttours.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Band led by ex-Janne Da Arc members you & kiyo, with support Dr. shuji (ex-Janne Da Arc) & Ba. Tenji Nagano.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "nicorilighttours.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0502-r-shitei",
+  "date": "2027-05-02",
+  "dow": "Sun",
+  "band": "R-Shitei",
+  "band_jp": "R指定",
+  "title": "3DAYS ONEMAN LIVE「脈拍」DAY.2「動脈」",
+  "venue_id": "blaze-gotanda",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "Adv ¥7,000 / Door ¥7,500 (+¥700 D)",
+  "ticket_url": "https://eplus.jp/r-shitei/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/r-shitei/"
+   },
+   {
+    "label": "Official",
+    "url": "https://r-shitei.online/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Day 2 of 3-day Golden Week residency. Standing tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "r-shitei.online (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0502-scissor",
+  "date": "2027-05-02",
+  "dow": "Sun",
+  "band": "SCISSOR",
+  "band_jp": "SCISSOR",
+  "title": "限定復活ワンマンライブ「PHANTOM CUT」",
+  "venue_id": "shibuya-rex",
+  "open": "17:00",
+  "start": "17:30",
+  "price": "Adv ¥6,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4637270001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4637270001"
+   },
+   {
+    "label": "VISUNAVI",
+    "url": "https://www.visunavi.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Revival",
+  "notes": "Limited revival oneman via e+. Live reports also teased May 1 as part of a 2-day run (see TBD section for May 1 status).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "VISUNAVI / e+",
+  "url_verified": false
+ },
+ {
+  "id": "0502-hide-with-spread",
+  "date": "2027-05-02",
+  "dow": "Sun",
+  "band": "hide with Spread Beaver",
+  "band_jp": "hide with Spread Beaver",
+  "title": "hide Memorial Day 2027 hide with Spread Beaver 〜Sing along Live \"Hi-Ho!\"〜 日本武道館",
+  "venue_id": "nippon-budokan",
+  "open": "16:30",
+  "start": "17:30",
+  "price": "Gen ¥14,500 / U18 ¥6,600 / VIP ¥39,000 (FC)",
+  "ticket_url": "https://www.hide-city.com/feature/specialsite_mday2027_SB_ticket",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.hide-city.com/feature/specialsite_mday2027_SB_ticket"
+   }
+  ],
+  "overseas": true,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Memorial",
+  "notes": "Special Guests: PATA (X JAPAN/Ra:IN), Mitsuru Matsuoka (SOPHIA), Juichi Morishige (ZIGGY), kyo & Tetsu (D'ERLANGER), Tatsuro & Miya (MUCC), TAKA (defspiral), CUTT (SPEED OF LIGHTS/shame), Seiji Kimura (ZEPPET STORE), w-shun (KNOCK OUT MONKEY), EXILE SHOKICHI, KOHSHI/KEIGO/TAKE (FLOW), and more. General/overseas sale opens 2027-02-27 10:00 JST; VIP is FC 'JETS' only.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "hide Memorial Day Ticket Information",
+  "url_verified": true
+ },
+ {
+  "id": "0502-k-in",
+  "date": "2027-05-02",
+  "dow": "Sun",
+  "band": "Kαin",
+  "band_jp": "Kαin",
+  "title": "YUKIYA Birthday Oneman Live 2027 (Title TBD)",
+  "venue_id": "shinjuku-reny",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://yukiya.tokyo/20270502reny/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://yukiya.tokyo/20270502reny/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Annual May 2 birthday oneman live led by YUKIYA (Fujita Yukiya); confirmed for 2027-05-02 at Shinjuku ReNY, full subtitle, times & ticket schedule TBD.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "yukiya.tokyo (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0502-lm-c",
+  "date": "2027-05-02",
+  "dow": "Sun",
+  "band": "LM.C",
+  "band_jp": "LM.C",
+  "title": "LM.C Tour 2027「Empowerment I」",
+  "venue_id": "kanazawa-az",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://www.lovely-mocochang.com/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lovely-mocochang.com/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Nationwide tour supporting new album 'POWER' (released Jan 27, 2027). Ishikawa/Kanazawa stop; OPEN/START times and ticket pricing TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "lovely-mocochang.com (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0503-r-shitei",
+  "date": "2027-05-03",
+  "dow": "Mon",
+  "band": "R-Shitei",
+  "band_jp": "R指定",
+  "title": "3DAYS ONEMAN LIVE「脈拍」DAY.3「不整脈」",
+  "venue_id": "blaze-gotanda",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "Adv ¥7,000 / Door ¥7,500 (+¥700 D)",
+  "ticket_url": "https://eplus.jp/r-shitei/",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/r-shitei/"
+   },
+   {
+    "label": "Official",
+    "url": "https://r-shitei.online/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Constitution Memorial Day national holiday. Day 3 (Final) of 3-day residency. Standing tickets via e+.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "r-shitei.online (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0503-d-sire",
+  "date": "2027-05-03",
+  "dow": "Mon",
+  "band": "D≒SIRE",
+  "band_jp": "D≒SIRE",
+  "title": "Original Lineup Revival Oneman Live 2027 (Title TBD)",
+  "venue_id": "shinjuku-reny",
+  "open": "",
+  "start": "",
+  "price": "",
+  "ticket_url": "https://yukiya.tokyo/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://yukiya.tokyo/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Revival",
+  "notes": "Constitution Memorial Day national holiday. Culmination oneman of D≒SIRE's original 1st-album lineup limited revival (Yukiya, Kiyoshi, Maimi, Hiderow, MIE). Times & ticket schedule TBD.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "yukiya.tokyo / VISUNAVI",
+  "url_verified": false
+ },
+ {
+  "id": "0504-garandou-genkaku",
+  "date": "2027-05-04",
+  "dow": "Tue",
+  "band": "Garandou × Genkaku",
+  "band_jp": "ガランドウ × 幻覚",
+  "title": "Garandou × Genkaku 2-Man",
+  "venue_id": "koenji-high",
+  "open": "16:30",
+  "start": "17:00",
+  "price": "Adv ¥6,000 / Door ¥7,000 (+1D)",
+  "ticket_url": "https://eplus.jp/sf/detail/4571090001-P0030001P021001",
+  "ticket_label": "e+",
+  "ticket_links": [
+   {
+    "label": "e+",
+    "url": "https://eplus.jp/sf/detail/4571090001-P0030001P021001"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Taiban",
+  "notes": "General sale through May 3 at 18:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ (eplus.jp)",
+  "url_verified": true
+ },
+ {
+  "id": "0504-golden-bomber",
+  "date": "2027-05-04",
+  "dow": "Tue",
+  "band": "Golden Bomber",
+  "band_jp": "ゴールデンボンバー",
+  "title": "ゴールデンボンバー全国ツアー2027",
+  "venue_id": "niterra-nippon-tokushu-togyo-civic-hall-forest-hall",
+  "open": "16:15",
+  "start": "17:00",
+  "price": "Reserved ¥8,800 / U-18 ¥5,500",
+  "ticket_url": "https://shop.mu-mo.net/avx/sv/tourDetail?jsiteid=mumo&tour_code=00005888",
+  "ticket_label": "mu-mo",
+  "ticket_links": [
+   {
+    "label": "mu-mo",
+    "url": "https://shop.mu-mo.net/avx/sv/tourDetail?jsiteid=mumo&tour_code=00005888"
+   },
+   {
+    "label": "Official",
+    "url": "https://pc.goldenbomber.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Greenery Day national holiday. Day 1 of 2 Nagoya shows (Day 2 is May 5).",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "goldenbomber.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0504-matenrou-opera",
+  "date": "2027-05-04",
+  "dow": "Tue",
+  "band": "Matenrou Opera",
+  "band_jp": "摩天楼オペラ",
+  "title": "摩天楼オペラ TOUR2027",
+  "venue_id": "tokyo-kinema-club",
+  "open": "16:45",
+  "start": "17:30",
+  "price": "Adv ¥7,000 / U-20 ¥5,500 (+1D)",
+  "ticket_url": "https://eplus.tickets/matenrou-opera/",
+  "ticket_label": "e+ Overseas",
+  "ticket_links": [
+   {
+    "label": "e+ Overseas",
+    "url": "https://eplus.tickets/matenrou-opera/"
+   }
+  ],
+  "overseas": true,
+  "status": "confirmed",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Greenery Day national holiday. Nationwide tour Tokyo stop; standing, includes U-20 discounted tickets (ID required). Overseas ticket sales open Dec 19 at 10:00 JST.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "e+ Overseas Tickets",
+  "url_verified": true
+ },
+ {
+  "id": "0504-luna-sea",
+  "date": "2027-05-04",
+  "dow": "Tue",
+  "band": "LUNA SEA",
+  "band_jp": "LUNA SEA",
+  "title": "LUNA SEA SLAVE 35th ANNIVERSARY SLAVE限定GIG TOUR -DEAR SLAVES 2027-",
+  "venue_id": "festival-hall",
+  "open": "17:00",
+  "start": "18:00",
+  "price": "Reserved B ¥12,100 / Reserved A (w/ goods) ¥16,500",
+  "ticket_url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://www.lunasea-slave.jp/news/LUN_news_20261018s"
+   },
+   {
+    "label": "Official",
+    "url": "https://www.lunasea.jp/"
+   }
+  ],
+  "overseas": false,
+  "status": "fc_only",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Greenery Day national holiday. Official Fan Club 'SLAVE' members only. Day 1 of 2 Osaka dates (Day 2 is May 5).",
+  "fc_only": true,
+  "sold_out": false,
+  "source_label": "lunasea.jp (Official)",
+  "url_verified": false
+ },
+ {
+  "id": "0504-kiyoharu",
+  "date": "2027-05-04",
+  "dow": "Tue",
+  "band": "Kiyoharu",
+  "band_jp": "清春",
+  "title": "TOUR 天使ノ詩 2026-2027『余る程に楽園』",
+  "venue_id": "nagano-club-junk-box",
+  "open": "",
+  "start": "",
+  "price": "Standing ¥10,000 (+1D)",
+  "ticket_url": "https://kiyoharu.tokyo/schedule/",
+  "ticket_label": "Official",
+  "ticket_links": [
+   {
+    "label": "Official",
+    "url": "https://kiyoharu.tokyo/schedule/"
+   }
+  ],
+  "overseas": false,
+  "status": "tba",
+  "is_gw": true,
+  "event_type": "Oneman",
+  "notes": "Greenery Day national holiday. Nationwide solo tour stop by Kiyoharu (Kuroyume / SADS vocalist). Exact Nagano OPEN/START times TBA.",
+  "fc_only": false,
+  "sold_out": false,
+  "source_label": "kiyoharu.tokyo (Official)",
+  "url_verified": false
+ }
+]

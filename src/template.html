@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>V-KEI ’27 · Japan Pocket Gig Timetable</title>
+  <meta name="description" content="Japan Visual Kei pocket gig timetable and live-house map for March 2027 and April 19 – May 5, 2027 (Golden Week), with JST times, station access, and direct ticket links.">
+  <meta property="og:title" content="V-KEI ’27 · Japan Pocket Gig Timetable">
+  <meta property="og:description" content="219 Visual Kei concerts across Japan for Mar &amp; Apr–May 2027 with JST times, station access, saved itinerary sharing, and interactive venue map.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F9F8F4">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23F9F8F4'/%3E%3Crect x='3' y='3' width='26' height='26' rx='2' fill='none' stroke='%23B8292F' stroke-width='2.5'/%3E%3Cpath d='M9 9l7 14 7-14h-3.6L16 16.5 12.6 9H9z' fill='%23B8292F'/%3E%3C/svg%3E">
+  <script>
+  try {
+    if (window.localStorage && window.localStorage.getItem('vkei27_theme') === 'dark') {
+      document.documentElement.className += ' dark';
+    }
+  } catch (e) {}
+  </script>
+  <style>
+/* __INLINE_CSS__ */
+  </style>
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="wrap topbar-inner">
+      <div class="brand-wrap">
+        <a href="#shows" class="brand" id="brand-home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-title">V-KEI ’27</span>
+        </a>
+      </div>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-tab is-active" id="tab-shows" data-view="shows">Shows</button>
+        <button type="button" class="nav-tab" id="tab-map" data-view="map">Map</button>
+        <a class="nav-link" href="guide.html">Guide</a>
+      </nav>
+      <button type="button" class="theme-toggle" id="btn-theme" aria-label="Toggle dark mode">Dark</button>
+    </div>
+  </header>
+
+  <main id="view-shows" class="view-shows">
+    <div class="wrap">
+      <div class="date-tabs" role="tablist" aria-label="Schedule window">
+        <button type="button" class="date-tab is-active" role="tab" aria-selected="true" data-date-tab="all">All</button>
+        <button type="button" class="date-tab" role="tab" aria-selected="false" data-date-tab="mar">Mar</button>
+        <button type="button" class="date-tab" role="tab" aria-selected="false" data-date-tab="aprmay">Apr–May</button>
+        <button type="button" class="date-tab" role="tab" aria-selected="false" data-date-tab="gw">GW</button>
+        <button type="button" class="date-tab" role="tab" aria-selected="false" data-date-tab="saved">Saved <span class="tab-star" aria-hidden="true">★</span> <span class="tab-count" id="saved-count">0</span></button>
+      </div>
+
+      <div class="search-row">
+        <div class="search-field">
+          <input type="search" id="search-input" class="search-input" placeholder="Band, venue, city, station..." aria-label="Search concerts" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+        </div>
+        <button type="button" id="btn-filters" class="filters-btn" aria-expanded="false" aria-controls="filters-drawer">Filters<span id="filter-badge" class="filter-badge" hidden></span></button>
+      </div>
+
+      <div id="filters-drawer" class="filters-drawer" hidden>
+        <div class="filters-grid">
+          <div class="filter-item">
+            <label for="filter-region" class="filter-label">Region</label>
+            <select id="filter-region" class="filter-select">
+              <option value="">All regions</option>
+            </select>
+          </div>
+          <div class="filter-item">
+            <label for="filter-city" class="filter-label">City</label>
+            <select id="filter-city" class="filter-select">
+              <option value="">All cities</option>
+            </select>
+          </div>
+          <div class="filter-item">
+            <label for="filter-ticket" class="filter-label">Ticket / Access</label>
+            <select id="filter-ticket" class="filter-select">
+              <option value="">All tickets</option>
+              <option value="overseas">Overseas-friendly</option>
+              <option value="direct">Direct ticket link</option>
+              <option value="public">General / Public</option>
+              <option value="fc">FC / Lottery / Pending</option>
+            </select>
+          </div>
+          <div class="filter-item">
+            <label for="filter-type" class="filter-label">Format</label>
+            <select id="filter-type" class="filter-select">
+              <option value="">All formats</option>
+            </select>
+          </div>
+        </div>
+        <div class="filters-actions">
+          <span id="drawer-venue-slot"></span>
+          <button type="button" id="btn-clear-filters" class="clear-btn">Clear filters</button>
+        </div>
+      </div>
+
+      <div id="saved-bar" class="saved-bar" hidden>
+        <span id="saved-bar-text" class="saved-bar-text">0 saved shows</span>
+        <div class="saved-bar-actions">
+          <button type="button" id="btn-copy-share" class="action-btn action-btn-accent">Copy share link</button>
+          <button type="button" id="btn-clear-saved" class="action-btn">Clear</button>
+        </div>
+      </div>
+
+      <div class="results-bar" id="results-bar">
+        <span id="results-summary" class="results-summary"></span>
+        <span id="venue-chip" class="venue-chip" hidden>
+          <span id="venue-chip-text"></span>
+          <button type="button" id="venue-chip-clear" class="venue-chip-clear" aria-label="Clear venue filter">×</button>
+        </span>
+      </div>
+
+      <div id="schedule-list" class="schedule-list" aria-live="polite"></div>
+
+      <section id="tbd-section" class="tbd-section" aria-labelledby="tbd-heading">
+        <h2 id="tbd-heading" class="section-heading">Announced / TBD Dates &amp; Tours</h2>
+        <div id="tbd-list" class="tbd-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <section id="view-map" class="view-map" hidden aria-label="Venue map">
+    <div class="wrap">
+      <div class="map-toolbar">
+        <div class="city-pills" id="city-pills" role="group" aria-label="Jump to city">
+          <button type="button" class="city-pill is-active" data-city="all">All</button>
+          <button type="button" class="city-pill" data-city="Tokyo">Tokyo</button>
+          <button type="button" class="city-pill" data-city="Osaka">Osaka</button>
+          <button type="button" class="city-pill" data-city="Nagoya">Nagoya</button>
+          <button type="button" class="city-pill" data-city="Yokohama">Yokohama</button>
+          <button type="button" class="city-pill" data-city="Sendai">Sendai</button>
+          <button type="button" class="city-pill" data-city="Fukuoka">Fukuoka</button>
+          <button type="button" class="city-pill" data-city="Sapporo">Sapporo</button>
+        </div>
+        <div class="map-meta-controls">
+          <span id="map-count" class="map-count"></span>
+          <button type="button" id="btn-tile-source" class="tile-pill" title="Switch map tile provider">OSM</button>
+        </div>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-stage" id="map-stage">
+          <div id="map-canvas" class="map-canvas">
+            <div class="map-loading" id="map-loading">Loading map…</div>
+          </div>
+          <div id="map-fallback" class="map-fallback" hidden></div>
+        </div>
+
+        <aside id="venue-sheet" class="venue-sheet" hidden aria-label="Selected venue details">
+          <div class="sheet-head">
+            <div class="sheet-titles">
+              <h2 id="sheet-name" class="sheet-name"></h2>
+              <div id="sheet-sub" class="sheet-sub"></div>
+            </div>
+            <button type="button" id="btn-close-sheet" class="sheet-close" aria-label="Close venue details">×</button>
+          </div>
+          <div id="sheet-meta" class="sheet-meta"></div>
+          <div class="sheet-actions" id="sheet-actions"></div>
+          <div id="sheet-shows" class="sheet-shows"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Times in JST · Most live houses charge ¥600 drink fee at door</span>
+      <span><a href="guide.html">Printable Guide (No-JS)</a></span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>
+/* __INLINE_DATA__ */
+  </script>
+  <script>
+/* __INLINE_JS__ */
+  </script>
+</body>
+</html>
